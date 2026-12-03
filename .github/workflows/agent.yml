@@ -1,0 +1,23 @@
+name: agent
+on:
+  schedule:
+    - cron: "3-58/5 * * * *"
+  workflow_dispatch:
+  push:
+    paths: [agent.py, .github/workflows/agent.yml]
+permissions:
+  contents: write
+concurrency:
+  group: agent
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 agent.py
+      - run: |
+          git config user.name agent
+          git config user.email agent@users.noreply.github.com
+          git add data.json
+          git commit -m "mise à jour" || exit 0
+          git pull --rebase && git push

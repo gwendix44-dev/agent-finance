@@ -1,0 +1,30 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agent finance (fictif)</title>
+<style>:root{color-scheme:light dark}body{font:16px system-ui;max-width:640px;margin:auto;padding:16px}
+.big{font-size:40px;font-weight:700}.card{border:1px solid #8886;border-radius:12px;padding:12px;margin:8px 0}
+.up{color:#1a9e55}.down{color:#d9483b}small{opacity:.7}h2{font-size:18px}progress{width:100%}</style>
+<h1>Agent finance</h1><small>Argent fictif. Aucun ordre réel. Pas un conseil financier.</small>
+<div id="app">Chargement…</div>
+<script>
+const URL_="https://api.github.com/repos/gwendix44-dev/agent-finance/contents/data.json";
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const eur=v=>v.toFixed(2)+" €", when=t=>new Date(t*1000).toLocaleString("fr-FR",{timeZone:"Europe/Paris",day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"});
+const sign=v=>`<span class="${v<0?'down':'up'}">${v>0?'+':''}${eur(v)}</span>`;
+const list=(a,f,e)=>a.length?a.map(x=>`<div class="card">${f(x)}</div>`).join(""):`<small>${e}</small>`;
+async function load(){try{
+const r=await fetch(URL_,{headers:{Accept:"application/vnd.github.raw+json"},cache:"no-store"});
+if(!r.ok)throw Error("données indisponibles ("+r.status+")");
+const d=await r.json(),late=Date.now()/1000-d.updated>900;
+document.getElementById("app").innerHTML=`
+<div class="card"><div class="big">${eur(d.equity)}</div>${sign(d.equity-200)} depuis le départ · aujourd'hui (réalisé) ${sign(d.day_pnl)}
+<progress max="400" value="${d.equity}"></progress><small>Défi : 400 € · plancher : 100 €${d.halted?" · AGENT ARRÊTÉ":""}</small><br>
+<small class="${late?'down':''}">Mis à jour le ${when(d.updated)}${late?" — EN RETARD":""}</small></div>
+<h2>Alertes</h2>${list(d.log.slice(0,15),x=>`<small>${when(x.t)}</small><br>${esc(x.msg)}`,"Aucune alerte.")}
+<h2>Positions ouvertes</h2>${list(Object.values(d.positions),p=>`<b>${esc(p.name)}</b> ${eur(p.cost)}<br>Entrée ${p.entry.toFixed(2)} · stop ${p.stop.toFixed(2)} · objectif ${p.target.toFixed(2)}`,"Aucune.")}
+<h2>Cours</h2>${list(Object.values(d.prices),p=>`<b>${esc(p.name)}</b> ${eur(p.eur)}<br><small>cours du ${when(p.t)}</small>`,"Aucun.")}
+<h2>Trades fermés (${d.trades.length})</h2>${list(d.trades.slice(0,20),t=>`<b>${esc(t.name)}</b> ${sign(t.pnl)}<br><small>${when(t.closed)} · ${esc(t.why)}</small>`,"Aucun.")}
+<h2>Actualités (en anglais)</h2>${list(d.news,n=>`<a href="${/^https:/.test(n.link)?esc(n.link):'#'}">${esc(n.title)}</a>`,"Pas encore.")}
+${Object.keys(d.errors).length?`<h2 class="down">Erreurs</h2>${list(Object.entries(d.errors),e=>esc(e.join(" : ")),"")}`:""}`;
+}catch(e){document.getElementById("app").textContent="Erreur : "+e.message}}
+load();setInterval(load,120000);
+</script></html>
