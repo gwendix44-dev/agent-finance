@@ -1,0 +1,102 @@
+{
+ "cash": 200.0,
+ "positions": {},
+ "trades": [],
+ "log": [],
+ "last": {
+  "SPY": 1796245200,
+  "CW8.PA": 1796302205,
+  "IMAE.AS": 1796302212,
+  "URTH": 1796245200,
+  "VGK": 1796245200,
+  "BTC-EUR": 1796302800
+ },
+ "prices": {
+  "SPY": {
+   "name": "S&P 500 (SPY)",
+   "eur": 682.1894254591098,
+   "t": 1796245500
+  },
+  "CW8.PA": {
+   "name": "MSCI World (CW8)",
+   "eur": 702.72998046875,
+   "t": 1796302505
+  },
+  "IMAE.AS": {
+   "name": "MSCI Europe (IMAE)",
+   "eur": 107.0199966430664,
+   "t": 1796302512
+  },
+  "URTH": {
+   "name": "MSCI World (URTH, US)",
+   "eur": 185.16781808478004,
+   "t": 1796245500
+  },
+  "VGK": {
+   "name": "Europe (VGK, US)",
+   "eur": 79.88391301577035,
+   "t": 1796245500
+  },
+  "BTC-EUR": {
+   "name": "Bitcoin",
+   "eur": 47820.53125,
+   "t": 1796303100
+  }
+ },
+ "done": {},
+ "day": "2026-12-03",
+ "day_pnl": 0.0,
+ "halted": false,
+ "history": [
+  [
+   1796303140,
+   200.0
+  ]
+ ],
+ "news": [
+  {
+   "title": "Trump’s Team Is Weighing an Investor Tax Break That Could Cost $1 Trillion",
+   "link": "https://247wallst.com/investing/2026/12/03/trumps-team-is-weighing-an-investor-tax-break-that-could-cost-1-trillion/?.tsrc=rss"
+  },
+  {
+   "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
+   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63819133/stock-market-will-sp-500-open-up-or-down-today-87?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
+  },
+  {
+   "title": "George Kamel to a 70-Year-Old Who Wants Out: “Time in the Market Beats Timing the Market”",
+   "link": "https://247wallst.com/investing/2026/12/02/george-kamel-to-a-70-year-old-who-wants-out-time-in-the-market-beats-timing-the-market/?.tsrc=rss"
+  },
+  {
+   "title": "The World’s Greatest Stock Picker’s Lasting Lesson: Don’t Pick Stocks",
+   "link": "https://finance.yahoo.com/m/59803b87-9d2a-3493-9099-f481165953d3/the-world%E2%80%99s-greatest-stock.html?.tsrc=rss"
+  },
+  {
+   "title": "Crypto stocks slide as quantum and cybersecurity shares rally on encryption fears",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/crypto-stocks-slide-quantum-cybersecurity-130119769.html?.tsrc=rss"
+  },
+  {
+   "title": "Bitcoin Slumps 13%. Big Tech’s AI Warning Is a Grave Threat to Cryptos.",
+   "link": "https://finance.yahoo.com/m/5a4e1c6f-b3c6-3b29-8cb5-5d65b9150956/bitcoin-slumps-13%25.-big.html?.tsrc=rss"
+  },
+  {
+   "title": "Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing",
+   "link": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html?.tsrc=rss"
+  },
+  {
+   "title": "The Stock Market Has a New AI Threat It Can’t Ignore",
+   "link": "https://finance.yahoo.com/m/291ed6d8-c5db-35ef-b4b4-065c8b006587/the-stock-market-has-a-new-ai.html?.tsrc=rss"
+  },
+  {
+   "title": "Bitcoin selloff drives haven demand into gold, silver, bonds and yen",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-selloff-drives-haven-demand-124715312.html?.tsrc=rss"
+  },
+  {
+   "title": "Crypto and its Related Stocks Plummet Over AI Cryptography Fears. Bitcoin Plummets.",
+   "link": "https://www.ibtimes.com/bitcoin-ether-fall-cryptography-fears-crypto-market-3810456?.tsrc=rss"
+  }
+ ],
+ "news_slot": "2026-12-03 matin",
+ "errors": {},
+ "equity": 200.0,
+ "updated": 1796303140
+}
