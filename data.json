@@ -4,18 +4,18 @@
  "trades": [],
  "log": [],
  "last": {
-  "SPY": 1796319300,
+  "SPY": 1796325900,
   "CW8.PA": 1796315400,
   "IMAE.AS": 1796315400,
-  "URTH": 1796319300,
-  "VGK": 1796319300,
-  "BTC-EUR": 1796319300
+  "URTH": 1796325900,
+  "VGK": 1796325900,
+  "BTC-EUR": 1796325900
  },
  "prices": {
   "SPY": {
    "name": "S&P 500 (SPY)",
-   "eur": 683.6538630902871,
-   "t": 1796319600
+   "eur": 681.7087535715938,
+   "t": 1796326200
   },
   "CW8.PA": {
    "name": "MSCI World (CW8)",
@@ -29,18 +29,18 @@
   },
   "URTH": {
    "name": "MSCI World (URTH, US)",
-   "eur": 185.5963975257674,
-   "t": 1796319600
+   "eur": 185.19731499860112,
+   "t": 1796326200
   },
   "VGK": {
    "name": "Europe (VGK, US)",
-   "eur": 79.8173161901966,
-   "t": 1796319600
+   "eur": 79.87518047976666,
+   "t": 1796326200
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 49222.578125,
-   "t": 1796319600
+   "eur": 47484.23046875,
+   "t": 1796326200
   }
  },
  "done": {},
@@ -59,52 +59,56 @@
   [
    1796319798,
    200.0
+  ],
+  [
+   1796326270,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "Trump’s Team Is Weighing an Investor Tax Break That Could Cost $1 Trillion",
-   "link": "https://247wallst.com/investing/2026/12/03/trumps-team-is-weighing-an-investor-tax-break-that-could-cost-1-trillion/?.tsrc=rss"
+   "title": "Holding Nvidia At $152? Some Recoveries Took Years",
+   "link": "https://www.trefis.com/stock/nvda/articles/630828/holding-nvidia-at-152-some-recoveries-took-years/2026-12-03?.tsrc=rss"
   },
   {
-   "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
-   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63819133/stock-market-will-sp-500-open-up-or-down-today-87?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
+   "title": "S&P 500 Today: What Investors Need to Know After the Stock Market Opened",
+   "link": "https://247wallst.com/investing/2026/12/03/sp-500-today-what-investors-need-to-know-after-the-stock-market-opened/?.tsrc=rss"
   },
   {
-   "title": "George Kamel to a 70-Year-Old Who Wants Out: “Time in the Market Beats Timing the Market”",
-   "link": "https://247wallst.com/investing/2026/12/02/george-kamel-to-a-70-year-old-who-wants-out-time-in-the-market-beats-timing-the-market/?.tsrc=rss"
+   "title": "Bitcoin's Quantum Computing Threat Is Back in Focus. Experts Are Urging the Sector to Prepare and Calling for Caution.",
+   "link": "https://www.ibtimes.com/nsa-quantum-warning-bitcoin-security-3810486?.tsrc=rss"
   },
   {
-   "title": "The World’s Greatest Stock Picker’s Lasting Lesson: Don’t Pick Stocks",
-   "link": "https://finance.yahoo.com/m/59803b87-9d2a-3493-9099-f481165953d3/the-world%E2%80%99s-greatest-stock.html?.tsrc=rss"
+   "title": "Why fears over quantum computing are tanking crypto token prices",
+   "link": "https://finance.yahoo.com/markets/article/why-fears-over-quantum-computing-are-tanking-crypto-token-prices-174059536.html?.tsrc=rss"
   },
   {
-   "title": "Crypto stocks slide as quantum and cybersecurity shares rally on encryption fears",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/crypto-stocks-slide-quantum-cybersecurity-130119769.html?.tsrc=rss"
+   "title": "Is the Quantum Scare a Reason to Sell Bitcoin?",
+   "link": "https://www.fool.com/investing/2026/12/03/is-the-quantum-scare-a-reason-to-sell-bitcoin/?.tsrc=rss"
   },
   {
-   "title": "Bitcoin Slumps 13%. Big Tech’s AI Warning Is a Grave Threat to Cryptos.",
-   "link": "https://finance.yahoo.com/m/5a4e1c6f-b3c6-3b29-8cb5-5d65b9150956/bitcoin-slumps-13%25.-big.html?.tsrc=rss"
+   "title": "BTC sell pressure is ‘gone,’ says Glassnode Co-Founder after NSA, Cloudflare warnings",
+   "link": "http://videos.coindesk.com/previews/zNh7kTsW?.tsrc=rss"
   },
   {
-   "title": "Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing",
-   "link": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html?.tsrc=rss"
+   "title": "What Could $1,000 Each in XRP, Ethereum and Solana Be Worth by 2031?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/03/what-could-1000-each-in-xrp-ethereum-and-solana-be-worth-by-2031/?.tsrc=rss"
   },
   {
-   "title": "The Stock Market Has a New AI Threat It Can’t Ignore",
-   "link": "https://finance.yahoo.com/m/291ed6d8-c5db-35ef-b4b4-065c8b006587/the-stock-market-has-a-new-ai.html?.tsrc=rss"
+   "title": "Stock Market Today: Dow Slips as Nasdaq Rebounds; Bitcoin Slides While Nvidia Rivals Rally (Live Coverage)",
+   "link": "https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow-slips.html?.tsrc=rss"
   },
   {
-   "title": "Bitcoin selloff drives haven demand into gold, silver, bonds and yen",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-selloff-drives-haven-demand-124715312.html?.tsrc=rss"
+   "title": "Sector Update: Financial Stocks Retreat Thursday Afternoon",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-retreat-thursday-184011554.html?.tsrc=rss"
   },
   {
-   "title": "Crypto and its Related Stocks Plummet Over AI Cryptography Fears. Bitcoin Plummets.",
-   "link": "https://www.ibtimes.com/bitcoin-ether-fall-cryptography-fears-crypto-market-3810456?.tsrc=rss"
+   "title": "Quantum warning sends Bitcoin to $52K",
+   "link": "http://videos.coindesk.com/previews/MZP1ak46?.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-03 matin",
+ "news_slot": "2026-12-03 soir",
  "errors": {},
  "equity": 200.0,
- "updated": 1796319798
+ "updated": 1796326270
 }
