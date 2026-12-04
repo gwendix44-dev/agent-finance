@@ -5,42 +5,42 @@
  "log": [],
  "last": {
   "SPY": 1796331600,
-  "CW8.PA": 1796315400,
-  "IMAE.AS": 1796315400,
+  "CW8.PA": 1796371444,
+  "IMAE.AS": 1796371449,
   "URTH": 1796331600,
   "VGK": 1796331600,
-  "BTC-EUR": 1796366400
+  "BTC-EUR": 1796371800
  },
  "prices": {
   "SPY": {
    "name": "S&P 500 (SPY)",
-   "eur": 683.8154190907702,
+   "eur": 683.8893303649962,
    "t": 1796331900
   },
   "CW8.PA": {
    "name": "MSCI World (CW8)",
-   "eur": 711.2000122070312,
-   "t": 1796315700
+   "eur": 704.5999755859375,
+   "t": 1796371744
   },
   "IMAE.AS": {
    "name": "MSCI Europe (IMAE)",
-   "eur": 107.33499908447266,
-   "t": 1796315700
+   "eur": 107.16000366210938,
+   "t": 1796371749
   },
   "URTH": {
    "name": "MSCI World (URTH, US)",
-   "eur": 185.6860752653487,
+   "eur": 185.7061454393251,
    "t": 1796331900
   },
   "VGK": {
    "name": "Europe (VGK, US)",
-   "eur": 79.95639420211221,
+   "eur": 79.96503641580469,
    "t": 1796331900
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 48532.76171875,
-   "t": 1796366700
+   "eur": 46741.4609375,
+   "t": 1796372100
   }
  },
  "done": {},
@@ -91,52 +91,56 @@
   [
    1796366911,
    200.0
+  ],
+  [
+   1796372382,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "Holding Nvidia At $152? Some Recoveries Took Years",
-   "link": "https://www.trefis.com/stock/nvda/articles/630828/holding-nvidia-at-152-some-recoveries-took-years/2026-12-03?.tsrc=rss"
+   "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
+   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63861647/stock-market-will-sp-500-open-up-or-down-today-88?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
   },
   {
-   "title": "S&P 500 Today: What Investors Need to Know After the Stock Market Opened",
-   "link": "https://247wallst.com/investing/2026/12/03/sp-500-today-what-investors-need-to-know-after-the-stock-market-opened/?.tsrc=rss"
+   "title": "Asian tech sinks as ChatGPT report sparks fresh AI panic",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/most-asian-stocks-build-gains-024809051.html?.tsrc=rss"
   },
   {
-   "title": "Bitcoin's Quantum Computing Threat Is Back in Focus. Experts Are Urging the Sector to Prepare and Calling for Caution.",
-   "link": "https://www.ibtimes.com/nsa-quantum-warning-bitcoin-security-3810486?.tsrc=rss"
+   "title": "Metaplanet May Sell 6,600 Bitcoin: Is It Following Strategy's Playbook or Panicking?",
+   "link": "https://beincrypto.com/metaplanet-may-sell-bitcoin-strategy/?.tsrc=rss"
   },
   {
-   "title": "Why fears over quantum computing are tanking crypto token prices",
-   "link": "https://finance.yahoo.com/markets/article/why-fears-over-quantum-computing-are-tanking-crypto-token-prices-174059536.html?.tsrc=rss"
+   "title": "Trump Hails ‘Monumental’ Law Making AI Giants, Bitcoin Miners Pay More for Grid Upgrades",
+   "link": "https://finance.yahoo.com/economy/policy/articles/trump-hails-monumental-law-making-061030170.html?.tsrc=rss"
   },
   {
-   "title": "Is the Quantum Scare a Reason to Sell Bitcoin?",
-   "link": "https://www.fool.com/investing/2026/12/03/is-the-quantum-scare-a-reason-to-sell-bitcoin/?.tsrc=rss"
+   "title": "Bitcoin price outlook: How will quantum cryptography concerns play out?",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-price-outlook-quantum-cryptography-061020920.html?.tsrc=rss"
   },
   {
-   "title": "BTC sell pressure is ‘gone,’ says Glassnode Co-Founder after NSA, Cloudflare warnings",
-   "link": "http://videos.coindesk.com/previews/zNh7kTsW?.tsrc=rss"
+   "title": "Bitcoin slumps to 28-mth low as AI security risks, rate fears weigh",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slumps-28-mth-low-055841608.html?.tsrc=rss"
   },
   {
-   "title": "What Could $1,000 Each in XRP, Ethereum and Solana Be Worth by 2031?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/03/what-could-1000-each-in-xrp-ethereum-and-solana-be-worth-by-2031/?.tsrc=rss"
+   "title": "Asian shares fall after US stocks zigzag, while bitcoin tumbles to a 2-year low",
+   "link": "https://finance.yahoo.com/markets/articles/asian-shares-fall-us-stocks-053600516.html?.tsrc=rss"
   },
   {
-   "title": "Stock Market Today: Dow Slips as Nasdaq Rebounds; Bitcoin Slides While Nvidia Rivals Rally (Live Coverage)",
-   "link": "https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow-slips.html?.tsrc=rss"
+   "title": "JPMorgan Sees Near-Term Bitcoin and Gold Recovery as Momentum Traders Cover Shorts",
+   "link": "https://www.cryptoprowl.com/releases/jpmorgan-sees-near-term-bitcoin-and-gold-recovery-as-momentum-traders-cover-shorts-8216?.tsrc=rss"
   },
   {
-   "title": "Sector Update: Financial Stocks Retreat Thursday Afternoon",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-retreat-thursday-184011554.html?.tsrc=rss"
+   "title": "Metaplanet Opens Door to $400 Million Bitcoin Sale, Drops 100,000 BTC Target",
+   "link": "https://www.cryptoprowl.com/releases/metaplanet-opens-door-to-400-million-bitcoin-sale-drops-100000-btc-target-8215?.tsrc=rss"
   },
   {
-   "title": "Quantum warning sends Bitcoin to $52K",
-   "link": "http://videos.coindesk.com/previews/MZP1ak46?.tsrc=rss"
+   "title": "3 AI Stocks With Revenue Growth Over 14%",
+   "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-051840083.html?.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-03 soir",
+ "news_slot": "2026-12-04 matin",
  "errors": {},
  "equity": 200.0,
- "updated": 1796366911
+ "updated": 1796372382
 }
