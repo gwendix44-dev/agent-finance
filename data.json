@@ -9,7 +9,7 @@
   "IMAE.AS": 1796401800,
   "URTH": 1796418000,
   "VGK": 1796418000,
-  "BTC-EUR": 1796483700
+  "BTC-EUR": 1796509200
  },
  "prices": {
   "SPY": {
@@ -39,8 +39,8 @@
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 39667.58984375,
-   "t": 1796484000
+   "eur": 40420.8515625,
+   "t": 1796509500
   }
  },
  "done": {},
@@ -183,52 +183,56 @@
   [
    1796484221,
    200.0
+  ],
+  [
+   1796509597,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "Buying SPY At Once Won 38 Of 47 Dips",
-   "link": "https://www.trefis.com/stock/spy/articles/631316/buying-spy-at-once-won-38-of-47-dips/2026-12-04?.tsrc=rss"
+   "title": "If You Had Invested $10,000 in Tesla Instead of an S&P 500 ETF, How Much Would You Have Today?",
+   "link": "https://247wallst.com/investing/2026/12/05/if-you-had-invested-10000-in-tesla-instead-of-an-sp-500-etf-how-much-would-you-have-today/?.tsrc=rss"
   },
   {
-   "title": "S&P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin —  NVDA, TSLA, IBM, ANT In Focus",
-   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN?.tsrc=rss"
+   "title": "A Government Shutdown Could Hit Dec. 11, the Same Week as the Fed Decision and CPI",
+   "link": "https://247wallst.com/investing/2026/12/05/a-government-shutdown-could-hit-dec-11-the-same-week-as-the-fed-decision-and-cpi/?.tsrc=rss"
   },
   {
-   "title": "Bitcoin languishes below $45k as security fears shake institutional confidence",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-languishes-below-45k-security-071735856.html?.tsrc=rss"
+   "title": "Bitcoin Falls to $40,833, Its Lowest Price Since January 2024",
+   "link": "https://cryptonews.com/exclusives/bitcoin-falls-40833-lowest-since-january-2024/?.tsrc=rss"
   },
   {
-   "title": "Elon Musk agrees Bitcoin can recover from crash",
-   "link": "https://www.thestreet.com/crypto/markets/elon-musk-agrees-bitcoin-can-recover-from-crash?.tsrc=rss"
+   "title": "'Big Short' Michael Burry echoes Warren Buffett amid Bitcoin crash",
+   "link": "https://www.thestreet.com/crypto/markets/big-short-michael-burry-echoes-warren-buffett-amid-bitcoin-crash?.tsrc=rss"
   },
   {
-   "title": "Saylor's paper loss on bitcoin hits $27 billion",
-   "link": "https://www.thestreet.com/crypto/markets/saylors-paper-loss-on-bitcoin-hits-27-billion?.tsrc=rss"
+   "title": "Prediction: Is 1 Bitcoin (BTC) Enough to Retire On by 2040?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/05/prediction-is-1-bitcoin-btc-enough-to-retire-on-by-2040/?.tsrc=rss"
   },
   {
-   "title": "Bitcoin crashes below $44,000 in worst week since FTX",
-   "link": "https://www.thestreet.com/crypto/markets/bitcoin-crashes-below-44000-in-worst-week-since-ftx?.tsrc=rss"
+   "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
+   "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss"
   },
   {
-   "title": "MARA Holdings (MARA) Stock Could Be Above Fair Value Despite Quantum Security Fears",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/mara-holdings-mara-stock-could-031632835.html?.tsrc=rss"
+   "title": "1,000 XRP or 16,500 Dogecoin: Which Could Be Worth More by 2031?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/05/1000-xrp-or-16500-dogecoin-which-could-be-worth-more-by-2031/?.tsrc=rss"
   },
   {
-   "title": "TeraWulf (WULF) Investors Are Losing Appetite Over This Multi-Billion-Dollar Plan",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/terawulf-wulf-investors-losing-appetite-015838396.html?.tsrc=rss"
+   "title": "XRP Is Trading Far Below Its 200-Day Average: Could History Offer Clues to a Recovery?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/05/xrp-is-trading-far-below-its-200-day-average-could-history-offer-clues-to-a-recovery/?.tsrc=rss"
   },
   {
-   "title": "MARA Holdings (MARA) is Losing Its Grip on Investor Confidence",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/mara-holdings-mara-losing-grip-014932018.html?.tsrc=rss"
+   "title": "Bitcoin Briefly Falls Below $41,000, Down About 50% in a Month on AI Encryption Fears",
+   "link": "https://www.cryptoprowl.com/releases/bitcoin-briefly-falls-below-41000-down-about-50-in-a-month-on-ai-encryption-fears-8243?.tsrc=rss"
   },
   {
-   "title": "Investors Just Can’t Stop Dumping Strive Inc. (ASST)",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/investors-just-t-stop-dumping-013458990.html?.tsrc=rss"
+   "title": "Strive (ASST) Board Reshuffle Keeps Valuation Questions Front And Center",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/strive-asst-board-reshuffle-keeps-181414519.html?.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-05 matin",
+ "news_slot": "2026-12-05 soir",
  "errors": {},
  "equity": 200.0,
- "updated": 1796484221
+ "updated": 1796509597
 }
