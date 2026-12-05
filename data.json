@@ -9,7 +9,7 @@
   "IMAE.AS": 1796401800,
   "URTH": 1796418000,
   "VGK": 1796418000,
-  "BTC-EUR": 1796451000
+  "BTC-EUR": 1796456100
  },
  "prices": {
   "SPY": {
@@ -39,8 +39,8 @@
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 41362.96875,
-   "t": 1796451300
+   "eur": 41503.76171875,
+   "t": 1796456400
   }
  },
  "done": {},
@@ -159,52 +159,56 @@
   [
    1796451581,
    200.0
+  ],
+  [
+   1796456635,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "Caterpillar Turned $1,000 Into $7,725 in 10 Years. Now It’s Cashing In on the AI Boom",
-   "link": "https://247wallst.com/investing/2026/12/04/caterpillar-turned-1000-into-7725-in-10-years-now-its-cashing-in-on-the-ai-boom/?.tsrc=rss"
+   "title": "Buying SPY At Once Won 38 Of 47 Dips",
+   "link": "https://www.trefis.com/stock/spy/articles/631316/buying-spy-at-once-won-38-of-47-dips/2026-12-04?.tsrc=rss"
   },
   {
-   "title": "Elon Musk hails Bitcoin, says its long-term future is good",
-   "link": "https://www.thestreet.com/crypto/markets/elon-musk-hails-bitcoin-says-its-long-term-future-is-good?.tsrc=rss"
+   "title": "S&P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin —  NVDA, TSLA, IBM, ANT In Focus",
+   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN?.tsrc=rss"
   },
   {
-   "title": "Trump Media And Technology Group (DJT) Stock Trades At A Discount Despite A 92% Five Year Slide",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/trump-media-technology-group-djt-191405587.html?.tsrc=rss"
+   "title": "Bitcoin languishes below $45k as security fears shake institutional confidence",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-languishes-below-45k-security-071735856.html?.tsrc=rss"
   },
   {
-   "title": "XRP ETF inflows defy crypto's quantum scare",
-   "link": "https://www.thestreet.com/crypto/markets/xrp-etf-inflows-defy-cryptos-quantum-scare?.tsrc=rss"
+   "title": "Elon Musk agrees Bitcoin can recover from crash",
+   "link": "https://www.thestreet.com/crypto/markets/elon-musk-agrees-bitcoin-can-recover-from-crash?.tsrc=rss"
   },
   {
-   "title": "Three money managers who won't touch crypto, and one who will",
-   "link": "https://finance.yahoo.com/video/three-money-managers-who-wont-touch-crypto-and-one-who-will-185205292.html?.tsrc=rss"
+   "title": "Saylor's paper loss on bitcoin hits $27 billion",
+   "link": "https://www.thestreet.com/crypto/markets/saylors-paper-loss-on-bitcoin-hits-27-billion?.tsrc=rss"
   },
   {
-   "title": "MSTR, COIN Stocks Get Upgrades On ‘Potential’ Bitcoin Bottom But Monness Crespi Says Macro Cycle 'Likely Subsumes Any Recovery'",
-   "link": "https://stocktwits.com/news-articles/markets/equity/bitcoin-crash-below-50-k-mstr-coin-stocks-upgrades-analyst-calls-bottom/cN5IdoUR9s1?.tsrc=rss"
+   "title": "Bitcoin crashes below $44,000 in worst week since FTX",
+   "link": "https://www.thestreet.com/crypto/markets/bitcoin-crashes-below-44000-in-worst-week-since-ftx?.tsrc=rss"
   },
   {
-   "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
-   "link": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low?.tsrc=rss"
+   "title": "MARA Holdings (MARA) Stock Could Be Above Fair Value Despite Quantum Security Fears",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mara-holdings-mara-stock-could-031632835.html?.tsrc=rss"
   },
   {
-   "title": "IBM CEO Says Companies Have 2 Years To Upgrade To Post-Quantum Cryptography",
-   "link": "https://stocktwits.com/news-articles/markets/equity/ibm-ceo-says-companies-have-2-years-to-upgrade-to-post-quantum-cryptography/cN5IdSiR9sK?.tsrc=rss"
+   "title": "TeraWulf (WULF) Investors Are Losing Appetite Over This Multi-Billion-Dollar Plan",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/terawulf-wulf-investors-losing-appetite-015838396.html?.tsrc=rss"
   },
   {
-   "title": "How Much Financial Cushion Does Strategy Have After Bitcoin’s Crash Below $52,000?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/04/how-much-financial-cushion-does-strategy-have-after-bitcoins-crash-below-52000/?.tsrc=rss"
+   "title": "MARA Holdings (MARA) is Losing Its Grip on Investor Confidence",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mara-holdings-mara-losing-grip-014932018.html?.tsrc=rss"
   },
   {
-   "title": "The Bull Case for Strategy Stock Is About More Than Bitcoin",
-   "link": "https://247wallst.com/investing/2026/12/04/the-bull-case-for-strategy-stock-is-about-more-than-bitcoin/?.tsrc=rss"
+   "title": "Investors Just Can’t Stop Dumping Strive Inc. (ASST)",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/investors-just-t-stop-dumping-013458990.html?.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-04 soir",
+ "news_slot": "2026-12-05 matin",
  "errors": {},
  "equity": 200.0,
- "updated": 1796451581
+ "updated": 1796456635
 }
