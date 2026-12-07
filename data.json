@@ -5,42 +5,42 @@
  "log": [],
  "last": {
   "SPY": 1796418000,
-  "CW8.PA": 1796401800,
-  "IMAE.AS": 1796401800,
+  "CW8.PA": 1796642683,
+  "IMAE.AS": 1796642489,
   "URTH": 1796418000,
   "VGK": 1796418000,
-  "BTC-EUR": 1796609100
+  "BTC-EUR": 1796643300
  },
  "prices": {
   "SPY": {
    "name": "S&P 500 (SPY)",
-   "eur": 672.7459422068209,
+   "eur": 669.3239674103932,
    "t": 1796418300
   },
   "CW8.PA": {
    "name": "MSCI World (CW8)",
-   "eur": 703.9099731445312,
-   "t": 1796402100
+   "eur": 699.1599731445312,
+   "t": 1796642983
   },
   "IMAE.AS": {
    "name": "MSCI Europe (IMAE)",
-   "eur": 107.36499786376953,
-   "t": 1796402100
+   "eur": 107.29499816894531,
+   "t": 1796642789
   },
   "URTH": {
    "name": "MSCI World (URTH, US)",
-   "eur": 183.18300174696924,
+   "eur": 182.2512270965628,
    "t": 1796418300
   },
   "VGK": {
    "name": "Europe (VGK, US)",
-   "eur": 79.69500076003075,
+   "eur": 79.28962591212378,
    "t": 1796418300
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 43336.578125,
-   "t": 1796609400
+   "eur": 43969.37890625,
+   "t": 1796643600
   }
  },
  "done": {},
@@ -203,52 +203,56 @@
   [
    1796609501,
    200.0
+  ],
+  [
+   1796643605,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "When Stocks Fell Nearly 20% in 2022, JEPI’s Monthly Check Rose More Than 50%. XYLD’s and LQD’s Rose Less",
-   "link": "https://247wallst.com/investing/etf/2026/12/06/when-stocks-fell-nearly-20-in-2022-jepis-monthly-check-rose-more-than-50-xylds-and-lqds-rose-less/?.tsrc=rss"
+   "title": "Retail Therapy: Consumer ETFs Slip But JMIA, SG, CELH Buck The Trend — M, STLA, DKS Stocks Drag",
+   "link": "https://stocktwits.com/news-articles/markets/equity/retail-therapy-consumer-et-fs-slip-but-jmia-sg-celh-buck-the-trend-m-stla-dks-stocks-drag/cN5WfUrR9ty?.tsrc=rss"
   },
   {
-   "title": "She’ll Move Her $40,000 Emergency Fund Into Stocks Because Her LTC Policy Has Her Covered. The First 90 Days Will Cost Her $27,000 in Shares",
-   "link": "https://247wallst.com/personal-finance/2026/12/06/shell-move-her-40000-emergency-fund-into-stocks-because-her-ltc-policy-has-her-covered-the-first-90-days-will-cost-her-27000-in-shares/?.tsrc=rss"
+   "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
+   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63903538/stock-market-will-sp-500-open-up-or-down-today-89?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
   },
   {
-   "title": "Annaly Capital Now Yields 16.9%, but Its 10-Year Annualized Return Is Just 4.2%",
-   "link": "https://247wallst.com/investing/2026/12/06/annaly-capital-now-yields-16-9-but-its-10-year-annualized-return-is-just-4-2/?.tsrc=rss"
+   "title": "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan",
+   "link": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan?.tsrc=rss"
   },
   {
-   "title": "Gold and Silver Have Beaten Stocks Over the Past 5 Years. Is It Time to Buy the Dip?",
-   "link": "https://www.fool.com/investing/2026/12/06/gold-and-silver-have-beaten-stocks-over-the-past-5-years-is-it-time-to-buy-the-dip/?.tsrc=rss"
+   "title": "Robert Kiyosaki surprisingly dumps all his crypto: 'I'm 100% out of crypto' as bitcoin crash deepens",
+   "link": "https://finance.yahoo.com/markets/crypto/article/robert-kiyosaki-surprisingly-dumps-all-his-crypto-im-100-out-of-crypto-as-bitcoin-crash-deepens-111817601.html?.tsrc=rss"
   },
   {
-   "title": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
-   "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-due-with.html?.tsrc=rss"
+   "title": "Stock market today: Dow, S&P 500, Nasdaq futures mixed ahead of busy week, bitcoin stabilizes",
+   "link": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html?.tsrc=rss"
   },
   {
-   "title": "Tether’s Safety Buffer Has Shrunk 68%. Is USDT Now at Risk?",
-   "link": "https://beincrypto.com/tether-safety-buffer-drops-68-percent-usdt-risk/?.tsrc=rss"
+   "title": "Why Did Robinhood Stock Fall?",
+   "link": "https://www.trefis.com/stock/hood/articles/631864/why-did-robinhood-stock-fall-2/2026-12-07?.tsrc=rss"
   },
   {
-   "title": "Bitcoin Climbs 8% as Trump Calls for a “Giant” Rate Cut: Will the Fed Comply?",
-   "link": "https://beincrypto.com/trump-giant-rate-cut-fed-hike/?.tsrc=rss"
+   "title": "Why Did Coinbase Stock Fall On Friday?",
+   "link": "https://www.trefis.com/stock/coin/articles/631859/why-did-coinbase-stock-fall-on-friday/2026-12-07?.tsrc=rss"
   },
   {
-   "title": "Michael Saylor Just Weighed In on Bitcoin's \"Quantum Leap.\" Here's What Investors Should Know.",
-   "link": "https://www.fool.com/investing/2026/12/06/michael-saylor-just-weighed-in-on-bitcoin-s-quantum-leap-here-s-what-investors-should-know/?.tsrc=rss"
+   "title": "Bitcoin crash: Deutsche Bank says watch these 3 things before the sell-off ends",
+   "link": "https://finance.yahoo.com/markets/crypto/article/bitcoin-crash-deutsche-bank-says-watch-these-3-things-before-the-sell-off-ends-110546147.html?.tsrc=rss"
   },
   {
-   "title": "Could Bitcoin Go to Zero? Gemini Neon Responds to Peter Schiff",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/06/could-bitcoin-go-to-zero-gemini-neon-responds-to-peter-schiff/?.tsrc=rss"
+   "title": "Deep Bitcoin Crashes Kept Falling 11 Of 13 Times",
+   "link": "https://www.trefis.com/stock/btcusd/articles/631647/deep-bitcoin-crashes-kept-falling-11-of-13-times/2026-12-07?.tsrc=rss"
   },
   {
-   "title": "Strategy Has $4.5 Billion to Ride Out Bitcoin’s Quantum Scare. Monday’s Filing Shows the Burn Rate",
-   "link": "https://www.tikr.com/blog/strategy-has-4-5-billion-to-ride-out-bitcoins-quantum-scare-mondays-filing-shows-the-burn-rate?ref=yahoofinance&tlnk=yf-261206-qgh7rcmc&.tsrc=rss"
+   "title": "DDC Enterprise: 3 Key Takeaways for Long-Term Investors",
+   "link": "https://www.fool.com/earnings/takeaways/2026/12/07/ddc-enterprise-3-key-takeaways-for-long-term-investors/?.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-06 soir",
+ "news_slot": "2026-12-07 matin",
  "errors": {},
  "equity": 200.0,
- "updated": 1796609501
+ "updated": 1796643605
 }
