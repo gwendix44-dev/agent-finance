@@ -5,42 +5,42 @@
  "log": [],
  "last": {
   "SPY": 1796677200,
-  "CW8.PA": 1796661000,
-  "IMAE.AS": 1796661000,
+  "CW8.PA": 1796728068,
+  "IMAE.AS": 1796728065,
   "URTH": 1796677200,
   "VGK": 1796677200,
-  "BTC-EUR": 1796690400
+  "BTC-EUR": 1796728500
  },
  "prices": {
   "SPY": {
    "name": "S&P 500 (SPY)",
-   "eur": 663.2325021329838,
+   "eur": 664.2420802175167,
    "t": 1796677500
   },
   "CW8.PA": {
    "name": "MSCI World (CW8)",
-   "eur": 693.8099975585938,
-   "t": 1796661300
+   "eur": 696.5599975585938,
+   "t": 1796728368
   },
   "IMAE.AS": {
    "name": "MSCI Europe (IMAE)",
-   "eur": 106.98999786376953,
-   "t": 1796661300
+   "eur": 107.30500030517578,
+   "t": 1796728365
   },
   "URTH": {
    "name": "MSCI World (URTH, US)",
-   "eur": 180.95098336524862,
+   "eur": 181.2264284717425,
    "t": 1796677500
   },
   "VGK": {
    "name": "Europe (VGK, US)",
-   "eur": 79.88514625437972,
+   "eur": 80.00674809487872,
    "t": 1796677500
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 43170.69140625,
-   "t": 1796690700
+   "eur": 44111.80078125,
+   "t": 1796728800
   }
  },
  "done": {},
@@ -211,52 +211,56 @@
   [
    1796690904,
    200.0
+  ],
+  [
+   1796729004,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "Retail Therapy: Consumer ETFs Slip But JMIA, SG, CELH Buck The Trend — M, STLA, DKS Stocks Drag",
-   "link": "https://stocktwits.com/news-articles/markets/equity/retail-therapy-consumer-et-fs-slip-but-jmia-sg-celh-buck-the-trend-m-stla-dks-stocks-drag/cN5WfUrR9ty?.tsrc=rss"
-  },
-  {
    "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
-   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63903538/stock-market-will-sp-500-open-up-or-down-today-89?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
+   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63942003/stock-market-will-sp-500-open-up-or-down-today-90?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
   },
   {
-   "title": "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan",
-   "link": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan?.tsrc=rss"
+   "title": "BlackRock, Coinbase and Seven Other Firms Back Bitcoin Developers’ Post-Quantum Signature Plan",
+   "link": "https://unchainedcrypto.com/blackrock-coinbase-and-seven-other-firms-back-bitcoin-developers-post-quantum-signature-plan/?.tsrc=rss"
   },
   {
-   "title": "Robert Kiyosaki surprisingly dumps all his crypto: 'I'm 100% out of crypto' as bitcoin crash deepens",
-   "link": "https://finance.yahoo.com/markets/crypto/article/robert-kiyosaki-surprisingly-dumps-all-his-crypto-im-100-out-of-crypto-as-bitcoin-crash-deepens-111817601.html?.tsrc=rss"
+   "title": "Update: Market Chatter: Trump Media Transfers $25 Million After Bitcoin-Backed Loan Margin Call",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/market-chatter-trump-media-transfers-110803345.html?.tsrc=rss"
   },
   {
-   "title": "Stock market today: Dow, S&P 500, Nasdaq futures mixed ahead of busy week, bitcoin stabilizes",
-   "link": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html?.tsrc=rss"
+   "title": "Anthropic's Latest Announcement Set Off a Crypto Panic. Here's What to Buy.",
+   "link": "https://www.fool.com/investing/2026/12/08/anthropic-s-latest-announcement-sent-crypto-into-a-fearful-frenzy-here-s-what-to-buy/?.tsrc=rss"
   },
   {
-   "title": "Why Did Robinhood Stock Fall?",
-   "link": "https://www.trefis.com/stock/hood/articles/631864/why-did-robinhood-stock-fall-2/2026-12-07?.tsrc=rss"
+   "title": "Stock market today: Dow, S&P 500, Nasdaq futures creep higher as chip stocks recover, Fed meeting looms",
+   "link": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html?.tsrc=rss"
   },
   {
-   "title": "Why Did Coinbase Stock Fall On Friday?",
-   "link": "https://www.trefis.com/stock/coin/articles/631859/why-did-coinbase-stock-fall-on-friday/2026-12-07?.tsrc=rss"
+   "title": "Strategy is more than $20 billion underwater on bitcoin: Chart of the Day",
+   "link": "https://finance.yahoo.com/markets/crypto/article/strategy-is-more-than-20-billion-underwater-on-bitcoin-chart-of-the-day-110000013.html?.tsrc=rss"
   },
   {
-   "title": "Bitcoin crash: Deutsche Bank says watch these 3 things before the sell-off ends",
-   "link": "https://finance.yahoo.com/markets/crypto/article/bitcoin-crash-deutsche-bank-says-watch-these-3-things-before-the-sell-off-ends-110546147.html?.tsrc=rss"
+   "title": "Why Did Bitcoin Miner Ionic Digital Sell All Its BTC?",
+   "link": "https://beincrypto.com/why-bitcoin-miner-sold-all-its-btc/?.tsrc=rss"
   },
   {
-   "title": "Deep Bitcoin Crashes Kept Falling 11 Of 13 Times",
-   "link": "https://www.trefis.com/stock/btcusd/articles/631647/deep-bitcoin-crashes-kept-falling-11-of-13-times/2026-12-07?.tsrc=rss"
+   "title": "‘At $50,000, Miners Would Go Bankrupt and Be Forced to Sell Their BTC Reserves,’ Michael Burry Warned in February. Bitcoin Is Now Below That Price. Here’s What the Fall Has Cost a 62-Year-Old With $80,000 in a Bitcoin ETF",
+   "link": "https://247wallst.com/investing/2026/12/08/at-50000-miners-would-go-bankrupt-and-be-forced-to-sell-their-btc-reserves-michael-burry-warned-in-february-bitcoin-is-now-below-that-price-heres-what-the-fall-has-cost-a-62-year-old-with/?.tsrc=rss"
   },
   {
-   "title": "DDC Enterprise: 3 Key Takeaways for Long-Term Investors",
-   "link": "https://www.fool.com/earnings/takeaways/2026/12/07/ddc-enterprise-3-key-takeaways-for-long-term-investors/?.tsrc=rss"
+   "title": "Bitcoin Just Fell to a 35-Month Low on Quantum and AI Security Fears. Here's the Contrarian Case for Buying Now.",
+   "link": "https://www.fool.com/investing/2026/12/08/bitcoin-just-fell-to-a-35-month-low-on-quantum-and-ai-security-fears-here-s-the-contrarian-case-for-buying-btc-now/?.tsrc=rss"
+  },
+  {
+   "title": "Deutsche Bank Calls AI An 'Existential Threat' To Bitcoin, Says Quantum Fears Are Testing Its Core Promise: Report",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/deutsche-bank-calls-ai-an-existential-threat-to-bitcoin-says-quantum-fears-are-testing-its-core-promise-report/cN50mLLR9HR?.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-07 matin",
+ "news_slot": "2026-12-08 matin",
  "errors": {},
  "equity": 200.0,
- "updated": 1796690904
+ "updated": 1796729004
 }
