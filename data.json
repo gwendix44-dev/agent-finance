@@ -4,43 +4,43 @@
  "trades": [],
  "log": [],
  "last": {
-  "SPY": 1796677200,
-  "CW8.PA": 1796728068,
-  "IMAE.AS": 1796728065,
-  "URTH": 1796677200,
-  "VGK": 1796677200,
-  "BTC-EUR": 1796728500
+  "SPY": 1796763600,
+  "CW8.PA": 1796747400,
+  "IMAE.AS": 1796747400,
+  "URTH": 1796763600,
+  "VGK": 1796763600,
+  "BTC-EUR": 1796768700
  },
  "prices": {
   "SPY": {
    "name": "S&P 500 (SPY)",
-   "eur": 664.2420802175167,
-   "t": 1796677500
+   "eur": 666.5560160731526,
+   "t": 1796763900
   },
   "CW8.PA": {
    "name": "MSCI World (CW8)",
-   "eur": 696.5599975585938,
-   "t": 1796728368
+   "eur": 692.6699829101562,
+   "t": 1796747700
   },
   "IMAE.AS": {
    "name": "MSCI Europe (IMAE)",
-   "eur": 107.30500030517578,
-   "t": 1796728365
+   "eur": 106.76499938964844,
+   "t": 1796747700
   },
   "URTH": {
    "name": "MSCI World (URTH, US)",
-   "eur": 181.2264284717425,
-   "t": 1796677500
+   "eur": 181.81310610678656,
+   "t": 1796763900
   },
   "VGK": {
    "name": "Europe (VGK, US)",
-   "eur": 80.00674809487872,
-   "t": 1796677500
+   "eur": 79.84574582624467,
+   "t": 1796763900
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 44111.80078125,
-   "t": 1796728800
+   "eur": 43646.078125,
+   "t": 1796769000
   }
  },
  "done": {},
@@ -215,52 +215,56 @@
   [
    1796729004,
    200.0
+  ],
+  [
+   1796769138,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
-   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63942003/stock-market-will-sp-500-open-up-or-down-today-90?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
+   "title": "The Stock Market Now Trades Almost Around the Clock. 3 Ways to Prepare Your Portfolio.",
+   "link": "https://www.fool.com/investing/2026/12/08/the-stock-market-now-trades-almost-around-the-clock-3-ways-to-prepare-your-portfolio/?.tsrc=rss"
   },
   {
-   "title": "BlackRock, Coinbase and Seven Other Firms Back Bitcoin Developers’ Post-Quantum Signature Plan",
-   "link": "https://unchainedcrypto.com/blackrock-coinbase-and-seven-other-firms-back-bitcoin-developers-post-quantum-signature-plan/?.tsrc=rss"
+   "title": "He Hits Sell on His $900,000 401(k) at 10 p.m. Sunday, Now That Stocks Trade Overnight. His Plan Fills the Order at Monday’s 4 p.m. Close, and a 2% Slide by Then Costs Him $18,000",
+   "link": "https://247wallst.com/personal-finance/2026/12/08/he-hits-sell-on-his-900000-401k-at-10-p-m-sunday-now-that-stocks-trade-overnight-his-plan-fills-the-order-at-mondays-4-p-m-close-and-a-2-slide-by-then-costs-him-18000/?.tsrc=rss"
   },
   {
-   "title": "Update: Market Chatter: Trump Media Transfers $25 Million After Bitcoin-Backed Loan Margin Call",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/market-chatter-trump-media-transfers-110803345.html?.tsrc=rss"
+   "title": "Norfolk Southern Has Paid Dividends Since 1982. Here’s What $1,000 Invested 10 Years Ago Is Worth Today",
+   "link": "https://247wallst.com/investing/2026/12/08/norfolk-southern-has-paid-dividends-since-1982-heres-what-1000-invested-10-years-ago-is-worth-today/?.tsrc=rss"
   },
   {
-   "title": "Anthropic's Latest Announcement Set Off a Crypto Panic. Here's What to Buy.",
-   "link": "https://www.fool.com/investing/2026/12/08/anthropic-s-latest-announcement-sent-crypto-into-a-fearful-frenzy-here-s-what-to-buy/?.tsrc=rss"
+   "title": "Crypto founder warns an AI lab could grab Satoshi's Bitcoin first",
+   "link": "https://www.thestreet.com/crypto/markets/crypto-founder-warns-an-ai-lab-could-grab-satoshis-bitcoin-first?.tsrc=rss"
   },
   {
-   "title": "Stock market today: Dow, S&P 500, Nasdaq futures creep higher as chip stocks recover, Fed meeting looms",
-   "link": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html?.tsrc=rss"
+   "title": "Has Bitcoin Ever Lost Money 3 Years After a 65% Crash?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/08/has-bitcoin-ever-lost-money-3-years-after-a-65-crash/?.tsrc=rss"
   },
   {
-   "title": "Strategy is more than $20 billion underwater on bitcoin: Chart of the Day",
-   "link": "https://finance.yahoo.com/markets/crypto/article/strategy-is-more-than-20-billion-underwater-on-bitcoin-chart-of-the-day-110000013.html?.tsrc=rss"
+   "title": "Quantum Fears Are Rattling Bitcoin. Is It a Buying Opportunity or a Warning Sign Heading Into 2027?",
+   "link": "https://www.fool.com/investing/2026/12/08/quantum-fears-are-rattling-bitcoin-is-it-a-buying-opportunity-or-a-warning-sign-heading-into-2027/?.tsrc=rss"
   },
   {
-   "title": "Why Did Bitcoin Miner Ionic Digital Sell All Its BTC?",
-   "link": "https://beincrypto.com/why-bitcoin-miner-sold-all-its-btc/?.tsrc=rss"
+   "title": "Anthropic bans Claude from breaking cryptography",
+   "link": "https://www.thestreet.com/crypto/artificial-intelligence/anthropic-bans-claude-from-breaking-cryptography?.tsrc=rss"
   },
   {
-   "title": "‘At $50,000, Miners Would Go Bankrupt and Be Forced to Sell Their BTC Reserves,’ Michael Burry Warned in February. Bitcoin Is Now Below That Price. Here’s What the Fall Has Cost a 62-Year-Old With $80,000 in a Bitcoin ETF",
-   "link": "https://247wallst.com/investing/2026/12/08/at-50000-miners-would-go-bankrupt-and-be-forced-to-sell-their-btc-reserves-michael-burry-warned-in-february-bitcoin-is-now-below-that-price-heres-what-the-fall-has-cost-a-62-year-old-with/?.tsrc=rss"
+   "title": "Strategy (MSTR) Is Not an Easy Buy After Bitcoin’s Latest Sell-Off",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/strategy-mstr-not-easy-buy-213300317.html?.tsrc=rss"
   },
   {
-   "title": "Bitcoin Just Fell to a 35-Month Low on Quantum and AI Security Fears. Here's the Contrarian Case for Buying Now.",
-   "link": "https://www.fool.com/investing/2026/12/08/bitcoin-just-fell-to-a-35-month-low-on-quantum-and-ai-security-fears-here-s-the-contrarian-case-for-buying-btc-now/?.tsrc=rss"
+   "title": "Man behind BitTorrent finds 41% lighter quantum shield for Bitcoin",
+   "link": "https://www.thestreet.com/crypto/markets/man-behind-bittorrent-finds-41-lighter-quantum-shield-for-bitcoin?.tsrc=rss"
   },
   {
-   "title": "Deutsche Bank Calls AI An 'Existential Threat' To Bitcoin, Says Quantum Fears Are Testing Its Core Promise: Report",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/deutsche-bank-calls-ai-an-existential-threat-to-bitcoin-says-quantum-fears-are-testing-its-core-promise-report/cN50mLLR9HR?.tsrc=rss"
+   "title": "Strive becomes the second-largest bitcoin holder",
+   "link": "https://finance.yahoo.com/video/strive-becomes-second-largest-bitcoin-210000747.html?.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-08 matin",
+ "news_slot": "2026-12-08 soir",
  "errors": {},
  "equity": 200.0,
- "updated": 1796729004
+ "updated": 1796769138
 }
