@@ -9,12 +9,12 @@
   "IMAE.AS": 1796747400,
   "URTH": 1796763600,
   "VGK": 1796763600,
-  "BTC-EUR": 1796768700
+  "BTC-EUR": 1796799600
  },
  "prices": {
   "SPY": {
    "name": "S&P 500 (SPY)",
-   "eur": 666.5560160731526,
+   "eur": 667.0631147327723,
    "t": 1796763900
   },
   "CW8.PA": {
@@ -29,22 +29,22 @@
   },
   "URTH": {
    "name": "MSCI World (URTH, US)",
-   "eur": 181.81310610678656,
+   "eur": 181.9514248379732,
    "t": 1796763900
   },
   "VGK": {
    "name": "Europe (VGK, US)",
-   "eur": 79.84574582624467,
+   "eur": 79.906490414409,
    "t": 1796763900
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 43646.078125,
-   "t": 1796769000
+   "eur": 43888.25,
+   "t": 1796799900
   }
  },
  "done": {},
- "day": "2026-12-08",
+ "day": "2026-12-09",
  "day_pnl": 0.0,
  "halted": false,
  "history": [
@@ -219,52 +219,56 @@
   [
    1796769138,
    200.0
+  ],
+  [
+   1796799957,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "The Stock Market Now Trades Almost Around the Clock. 3 Ways to Prepare Your Portfolio.",
-   "link": "https://www.fool.com/investing/2026/12/08/the-stock-market-now-trades-almost-around-the-clock-3-ways-to-prepare-your-portfolio/?.tsrc=rss"
+   "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
+   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63982008/stock-market-will-sp-500-open-up-or-down-today-91?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
   },
   {
-   "title": "He Hits Sell on His $900,000 401(k) at 10 p.m. Sunday, Now That Stocks Trade Overnight. His Plan Fills the Order at Monday’s 4 p.m. Close, and a 2% Slide by Then Costs Him $18,000",
-   "link": "https://247wallst.com/personal-finance/2026/12/08/he-hits-sell-on-his-900000-401k-at-10-p-m-sunday-now-that-stocks-trade-overnight-his-plan-fills-the-order-at-mondays-4-p-m-close-and-a-2-slide-by-then-costs-him-18000/?.tsrc=rss"
+   "title": "'Disaster Should Not Be an Option': Trump Presses Fed Board for Lower Rates Even as Markets Price Another Hike",
+   "link": "https://finance.yahoo.com/economy/policy/articles/disaster-not-option-trump-presses-030627723.html?.tsrc=rss"
   },
   {
-   "title": "Norfolk Southern Has Paid Dividends Since 1982. Here’s What $1,000 Invested 10 Years Ago Is Worth Today",
-   "link": "https://247wallst.com/investing/2026/12/08/norfolk-southern-has-paid-dividends-since-1982-heres-what-1000-invested-10-years-ago-is-worth-today/?.tsrc=rss"
+   "title": "SEC Proposes New Rules That Could Let Brokerages Hold Bitcoin, Ethereum And Crypto Alongside Stocks",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/sec-proposes-crypto-custody-rules-bitcoin-ethereum-brokerages/cN5jVb8R9vn?.tsrc=rss"
   },
   {
-   "title": "Crypto founder warns an AI lab could grab Satoshi's Bitcoin first",
-   "link": "https://www.thestreet.com/crypto/markets/crypto-founder-warns-an-ai-lab-could-grab-satoshis-bitcoin-first?.tsrc=rss"
+   "title": "Bitcoin's Oldest Holders Stayed Put While 2024-2025 Buyers Sold the Crash",
+   "link": "https://beincrypto.com/bitcoin-holders-who-sold-the-crash/?.tsrc=rss"
   },
   {
-   "title": "Has Bitcoin Ever Lost Money 3 Years After a 65% Crash?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/08/has-bitcoin-ever-lost-money-3-years-after-a-65-crash/?.tsrc=rss"
+   "title": "BlackRock Bitcoin ETF Filing Flags Quantum Risk Its CFO Did Not Mention",
+   "link": "https://beincrypto.com/blackrock-bitcoin-etf-quantum-risk/?.tsrc=rss"
   },
   {
-   "title": "Quantum Fears Are Rattling Bitcoin. Is It a Buying Opportunity or a Warning Sign Heading Into 2027?",
-   "link": "https://www.fool.com/investing/2026/12/08/quantum-fears-are-rattling-bitcoin-is-it-a-buying-opportunity-or-a-warning-sign-heading-into-2027/?.tsrc=rss"
+   "title": "Is This a Bitcoin Accumulation Phase? Whales Stock Up as Bitcoin Tests $48,000",
+   "link": "https://beincrypto.com/bitcoin-accumulation-phase-whales-48000/?.tsrc=rss"
   },
   {
-   "title": "Anthropic bans Claude from breaking cryptography",
-   "link": "https://www.thestreet.com/crypto/artificial-intelligence/anthropic-bans-claude-from-breaking-cryptography?.tsrc=rss"
+   "title": "Robinhood Brings Crypto Perpetual Futures To US Users With Up To 10X Bitcoin And Ethereum Leverage Limit",
+   "link": "https://stocktwits.com/news-articles/markets/equity/hood-stock-robinhood-crypto-perpetual-futures-us-launch-bitcoin/cN5j1f4R9vB?.tsrc=rss"
   },
   {
-   "title": "Strategy (MSTR) Is Not an Easy Buy After Bitcoin’s Latest Sell-Off",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/strategy-mstr-not-easy-buy-213300317.html?.tsrc=rss"
+   "title": "Bitcoin steadies at $47k with Fed rate hike in focus; GameStop dumps all its coins",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-steadies-47k-fed-rate-034437983.html?.tsrc=rss"
   },
   {
-   "title": "Man behind BitTorrent finds 41% lighter quantum shield for Bitcoin",
-   "link": "https://www.thestreet.com/crypto/markets/man-behind-bittorrent-finds-41-lighter-quantum-shield-for-bitcoin?.tsrc=rss"
+   "title": "Arthur Hayes Says AI Labs Stoked Bitcoin Panic to Win a Bailout",
+   "link": "https://beincrypto.com/arthur-hayes-bitcoin-ai-fed-bailout/?.tsrc=rss"
   },
   {
-   "title": "Strive becomes the second-largest bitcoin holder",
-   "link": "https://finance.yahoo.com/video/strive-becomes-second-largest-bitcoin-210000747.html?.tsrc=rss"
+   "title": "Stop Trying to Call the Bitcoin Bottom, Benjamin Cowen Says: Here Is His Plan",
+   "link": "https://beincrypto.com/benjamin-cowen-bitcoin-bottom-dca/?.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-08 soir",
+ "news_slot": "2026-12-09 matin",
  "errors": {},
  "equity": 200.0,
- "updated": 1796769138
+ "updated": 1796799957
 }
