@@ -4,43 +4,43 @@
  "trades": [],
  "log": [],
  "last": {
-  "SPY": 1796763600,
-  "CW8.PA": 1796747400,
-  "IMAE.AS": 1796747400,
-  "URTH": 1796763600,
-  "VGK": 1796763600,
-  "BTC-EUR": 1796799600
+  "SPY": 1796850000,
+  "CW8.PA": 1796833800,
+  "IMAE.AS": 1796833800,
+  "URTH": 1796850000,
+  "VGK": 1796850000,
+  "BTC-EUR": 1796854500
  },
  "prices": {
   "SPY": {
    "name": "S&P 500 (SPY)",
-   "eur": 667.0631147327723,
-   "t": 1796763900
+   "eur": 665.7553950153899,
+   "t": 1796850300
   },
   "CW8.PA": {
    "name": "MSCI World (CW8)",
-   "eur": 692.6699829101562,
-   "t": 1796747700
+   "eur": 696.9199829101562,
+   "t": 1796834100
   },
   "IMAE.AS": {
    "name": "MSCI Europe (IMAE)",
-   "eur": 106.76499938964844,
-   "t": 1796747700
+   "eur": 107.16999816894531,
+   "t": 1796834100
   },
   "URTH": {
    "name": "MSCI World (URTH, US)",
-   "eur": 181.9514248379732,
-   "t": 1796763900
+   "eur": 181.57967259559516,
+   "t": 1796850300
   },
   "VGK": {
    "name": "Europe (VGK, US)",
-   "eur": 79.906490414409,
-   "t": 1796763900
+   "eur": 79.85390367969683,
+   "t": 1796850300
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 43888.25,
-   "t": 1796799900
+   "eur": 46116.109375,
+   "t": 1796854800
   }
  },
  "done": {},
@@ -223,52 +223,56 @@
   [
    1796799957,
    200.0
+  ],
+  [
+   1796855011,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
-   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63982008/stock-market-will-sp-500-open-up-or-down-today-91?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
+   "title": "Was JEPI's Calm 2022 Worth About $242,000?",
+   "link": "https://www.trefis.com/stock/jepi/articles/632339/was-jepi-s-calm-2022-worth-about-242-000/2026-12-09?.tsrc=rss"
   },
   {
-   "title": "'Disaster Should Not Be an Option': Trump Presses Fed Board for Lower Rates Even as Markets Price Another Hike",
-   "link": "https://finance.yahoo.com/economy/policy/articles/disaster-not-option-trump-presses-030627723.html?.tsrc=rss"
+   "title": "Wall Street Just Got 3x Bitcoin ETFs After a Regulatory Loophole",
+   "link": "https://beincrypto.com/3x-bitcoin-etfs-1933-act-loophole/?.tsrc=rss"
   },
   {
-   "title": "SEC Proposes New Rules That Could Let Brokerages Hold Bitcoin, Ethereum And Crypto Alongside Stocks",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/sec-proposes-crypto-custody-rules-bitcoin-ethereum-brokerages/cN5jVb8R9vn?.tsrc=rss"
+   "title": "Google's new quantum research looks very bad for bitcoin. Here's why.",
+   "link": "https://finance.yahoo.com/video/googles-new-quantum-research-looks-very-bad-for-bitcoin-heres-why-215439309.html?.tsrc=rss"
   },
   {
-   "title": "Bitcoin's Oldest Holders Stayed Put While 2024-2025 Buyers Sold the Crash",
-   "link": "https://beincrypto.com/bitcoin-holders-who-sold-the-crash/?.tsrc=rss"
+   "title": "Stock Market Today: Nasdaq Reverses Higher As U.S. Shutdown Looms; Nvidia 10-Q On Watch",
+   "link": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss"
   },
   {
-   "title": "BlackRock Bitcoin ETF Filing Flags Quantum Risk Its CFO Did Not Mention",
-   "link": "https://beincrypto.com/blackrock-bitcoin-etf-quantum-risk/?.tsrc=rss"
+   "title": "Bitcoin Pares Surge On Fed Decision, ETFs Rebound. GameStop Sells BTC Holdings.",
+   "link": "https://finance.yahoo.com/m/f4bc51d6-645c-32fe-bf42-50f0d6660b08/bitcoin-pares-surge-on-fed.html?.tsrc=rss"
   },
   {
-   "title": "Is This a Bitcoin Accumulation Phase? Whales Stock Up as Bitcoin Tests $48,000",
-   "link": "https://beincrypto.com/bitcoin-accumulation-phase-whales-48000/?.tsrc=rss"
+   "title": "Strategy, Coinbase stocks rally on Google's new research",
+   "link": "https://www.thestreet.com/crypto/markets/strategy-coinbase-stocks-rally-on-googles-new-research?.tsrc=rss"
   },
   {
-   "title": "Robinhood Brings Crypto Perpetual Futures To US Users With Up To 10X Bitcoin And Ethereum Leverage Limit",
-   "link": "https://stocktwits.com/news-articles/markets/equity/hood-stock-robinhood-crypto-perpetual-futures-us-launch-bitcoin/cN5j1f4R9vB?.tsrc=rss"
+   "title": "Bitcoin Just Dropped Again. Is It Going To Zero?",
+   "link": "https://247wallst.com/videos/bitcoin-just-dropped-again-is-it-going-to-zero/?.tsrc=rss"
   },
   {
-   "title": "Bitcoin steadies at $47k with Fed rate hike in focus; GameStop dumps all its coins",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-steadies-47k-fed-rate-034437983.html?.tsrc=rss"
+   "title": "Sector Update: Financial Stocks Fall Late Afternoon",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-fall-afternoon-205856891.html?.tsrc=rss"
   },
   {
-   "title": "Arthur Hayes Says AI Labs Stoked Bitcoin Panic to Win a Bailout",
-   "link": "https://beincrypto.com/arthur-hayes-bitcoin-ai-fed-bailout/?.tsrc=rss"
+   "title": "Bitcoin faces perfect storm as gold benefits from AI fears: Sprott",
+   "link": "https://www.proactiveinvestors.com/companies/news/1103274/bitcoin-faces-perfect-storm-as-gold-benefits-from-ai-fears-sprott-1103274.html?.tsrc=rss"
   },
   {
-   "title": "Stop Trying to Call the Bitcoin Bottom, Benjamin Cowen Says: Here Is His Plan",
-   "link": "https://beincrypto.com/benjamin-cowen-bitcoin-bottom-dca/?.tsrc=rss"
+   "title": "GameStop makes a stunning $328 million U-turn on Bitcoin",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/gamestop-makes-stunning-328-million-204201257.html?.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-09 matin",
+ "news_slot": "2026-12-09 soir",
  "errors": {},
  "equity": 200.0,
- "updated": 1796799957
+ "updated": 1796855011
 }
