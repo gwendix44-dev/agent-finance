@@ -5,46 +5,46 @@
  "log": [],
  "last": {
   "SPY": 1796850000,
-  "CW8.PA": 1796833800,
-  "IMAE.AS": 1796833800,
+  "CW8.PA": 1796898116,
+  "IMAE.AS": 1796898120,
   "URTH": 1796850000,
   "VGK": 1796850000,
-  "BTC-EUR": 1796854500
+  "BTC-EUR": 1796898600
  },
  "prices": {
   "SPY": {
    "name": "S&P 500 (SPY)",
-   "eur": 665.7553950153899,
+   "eur": 666.6975523637733,
    "t": 1796850300
   },
   "CW8.PA": {
    "name": "MSCI World (CW8)",
-   "eur": 696.9199829101562,
-   "t": 1796834100
+   "eur": 692.6099853515625,
+   "t": 1796898416
   },
   "IMAE.AS": {
    "name": "MSCI Europe (IMAE)",
-   "eur": 107.16999816894531,
-   "t": 1796834100
+   "eur": 106.55000305175781,
+   "t": 1796898420
   },
   "URTH": {
    "name": "MSCI World (URTH, US)",
-   "eur": 181.57967259559516,
+   "eur": 181.83663877887187,
    "t": 1796850300
   },
   "VGK": {
    "name": "Europe (VGK, US)",
-   "eur": 79.85390367969683,
+   "eur": 79.96691056287376,
    "t": 1796850300
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 46116.109375,
-   "t": 1796854800
+   "eur": 44066.109375,
+   "t": 1796898900
   }
  },
  "done": {},
- "day": "2026-12-09",
+ "day": "2026-12-10",
  "day_pnl": 0.0,
  "halted": false,
  "history": [
@@ -227,52 +227,56 @@
   [
    1796855011,
    200.0
+  ],
+  [
+   1796899066,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "Was JEPI's Calm 2022 Worth About $242,000?",
-   "link": "https://www.trefis.com/stock/jepi/articles/632339/was-jepi-s-calm-2022-worth-about-242-000/2026-12-09?.tsrc=rss"
+   "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
+   "link": "https://www.benzinga.com/markets/equities/26/12/64022042/stock-market-will-sp-500-open-up-or-down-today-92?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
   },
   {
-   "title": "Wall Street Just Got 3x Bitcoin ETFs After a Regulatory Loophole",
-   "link": "https://beincrypto.com/3x-bitcoin-etfs-1933-act-loophole/?.tsrc=rss"
+   "title": "Bitcoin Drops Under $50,000 Again After Fed Hike and Nscale Data Center Pause",
+   "link": "https://unchainedcrypto.com/bitcoin-drops-under-50000-again-after-fed-hike-and-nscale-data-center-pause/?.tsrc=rss"
   },
   {
-   "title": "Google's new quantum research looks very bad for bitcoin. Here's why.",
-   "link": "https://finance.yahoo.com/video/googles-new-quantum-research-looks-very-bad-for-bitcoin-heres-why-215439309.html?.tsrc=rss"
+   "title": "“Trading Turds”: Charlie Munger Was Never Shy About Bashing Bitcoin, Calling It “Noxious Poison.” Will The Latest Fed Hike Prove Munger Right With BTC Already About 60% Below Its Record?",
+   "link": "https://247wallst.com/investing/2026/12/10/trading-turds-charlie-munger-was-never-shy-about-bashing-bitcoin-calling-it-noxious-poison-will-the-latest-fed-hike-prove-munger-right-with-btc-already-about-60-below-its-record/?.tsrc=rss"
   },
   {
-   "title": "Stock Market Today: Nasdaq Reverses Higher As U.S. Shutdown Looms; Nvidia 10-Q On Watch",
-   "link": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss"
+   "title": "Bitcoin’s Quantum Risk: 35% of BTC Supply Has Exposed Public Keys",
+   "link": "https://www.ccn.com/news/crypto/bitcoins-quantum-risk-35-percent-btc-supply-exposed-public-keys/?.tsrc=rss"
   },
   {
-   "title": "Bitcoin Pares Surge On Fed Decision, ETFs Rebound. GameStop Sells BTC Holdings.",
-   "link": "https://finance.yahoo.com/m/f4bc51d6-645c-32fe-bf42-50f0d6660b08/bitcoin-pares-surge-on-fed.html?.tsrc=rss"
+   "title": "Fed Dot Plot Flips From Pause to Two More Hikes in 2027",
+   "link": "https://beincrypto.com/fed-dot-plot-two-hikes-2027/?.tsrc=rss"
   },
   {
-   "title": "Strategy, Coinbase stocks rally on Google's new research",
-   "link": "https://www.thestreet.com/crypto/markets/strategy-coinbase-stocks-rally-on-googles-new-research?.tsrc=rss"
+   "title": "Bitcoin Fails To Hold $50,000: Speculative Long Positioning In BTC Futures Near Record High Despite Crypto Downturn",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-fails-to-hold-50-000-speculative-long-positioning-in-btc-futures-near-record-high-despite-crypto-downturn/cN5ZHbRR9DM?.tsrc=rss"
   },
   {
-   "title": "Bitcoin Just Dropped Again. Is It Going To Zero?",
-   "link": "https://247wallst.com/videos/bitcoin-just-dropped-again-is-it-going-to-zero/?.tsrc=rss"
+   "title": "Bitcoin technical outlook after short-lived bounce above $50k",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-technical-outlook-short-lived-051128787.html?.tsrc=rss"
   },
   {
-   "title": "Sector Update: Financial Stocks Fall Late Afternoon",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-fall-afternoon-205856891.html?.tsrc=rss"
+   "title": "Core Scientific Stock Turns To AI Data Centers With $1.125b Bridge Loan",
+   "link": "https://finance.yahoo.com/technology/ai/articles/core-scientific-stock-turns-ai-042927535.html?.tsrc=rss"
   },
   {
-   "title": "Bitcoin faces perfect storm as gold benefits from AI fears: Sprott",
-   "link": "https://www.proactiveinvestors.com/companies/news/1103274/bitcoin-faces-perfect-storm-as-gold-benefits-from-ai-fears-sprott-1103274.html?.tsrc=rss"
+   "title": "Trump Says Fed Is Killing Economy After Rate Hike While Bitcoin Holds Near $50,000",
+   "link": "https://beincrypto.com/trump-fed-killing-economy-rate-hike/?.tsrc=rss"
   },
   {
-   "title": "GameStop makes a stunning $328 million U-turn on Bitcoin",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/gamestop-makes-stunning-328-million-204201257.html?.tsrc=rss"
+   "title": "Bitcoin slips back below $50k as post-Fed rebound stalls; CPI data in focus",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-back-below-50k-035250210.html?.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-09 soir",
+ "news_slot": "2026-12-10 matin",
  "errors": {},
  "equity": 200.0,
- "updated": 1796855011
+ "updated": 1796899066
 }
