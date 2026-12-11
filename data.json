@@ -4,43 +4,43 @@
  "trades": [],
  "log": [],
  "last": {
-  "SPY": 1796936400,
-  "CW8.PA": 1796920200,
-  "IMAE.AS": 1796920200,
-  "URTH": 1796936400,
-  "VGK": 1796936400,
-  "BTC-EUR": 1796960700
+  "SPY": 1797020400,
+  "CW8.PA": 1797006600,
+  "IMAE.AS": 1797006600,
+  "URTH": 1797020400,
+  "VGK": 1797020400,
+  "BTC-EUR": 1797020400
  },
  "prices": {
   "SPY": {
    "name": "S&P 500 (SPY)",
-   "eur": 653.129374026208,
-   "t": 1796936700
+   "eur": 654.070571348266,
+   "t": 1797020700
   },
   "CW8.PA": {
    "name": "MSCI World (CW8)",
-   "eur": 689.6599731445312,
-   "t": 1796920500
+   "eur": 687.8300170898438,
+   "t": 1797006900
   },
   "IMAE.AS": {
    "name": "MSCI Europe (IMAE)",
-   "eur": 105.87000274658203,
-   "t": 1796920500
+   "eur": 105.16000366210938,
+   "t": 1797006900
   },
   "URTH": {
    "name": "MSCI World (URTH, US)",
-   "eur": 178.01141402065662,
-   "t": 1796936700
+   "eur": 178.11706266782394,
+   "t": 1797020700
   },
   "VGK": {
    "name": "Europe (VGK, US)",
-   "eur": 78.14342319242407,
-   "t": 1796936700
+   "eur": 77.96705303369117,
+   "t": 1797020700
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 43240.12890625,
-   "t": 1796961000
+   "eur": 43109.30078125,
+   "t": 1797020700
   }
  },
  "done": {},
@@ -235,52 +235,56 @@
   [
    1796961180,
    200.0
+  ],
+  [
+   1797020830,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
-   "link": "https://www.benzinga.com/markets/equities/26/12/64022042/stock-market-will-sp-500-open-up-or-down-today-92?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
+   "title": "Skydance Stock Was the S&P 500’s Best on a Brutal Day, and an Insider Is Buying",
+   "link": "https://247wallst.com/investing/2026/12/11/skydance-stock-was-the-sp-500s-best-on-a-brutal-day-and-an-insider-is-buying/?.tsrc=rss"
   },
   {
-   "title": "Bitcoin Drops Under $50,000 Again After Fed Hike and Nscale Data Center Pause",
-   "link": "https://unchainedcrypto.com/bitcoin-drops-under-50000-again-after-fed-hike-and-nscale-data-center-pause/?.tsrc=rss"
+   "title": "Goldman Sachs Sells a Four-Factor Stock ETF for 0.09%, About What SPY Charges for the Plain S&P 500",
+   "link": "https://247wallst.com/investing/etf/2026/12/11/goldman-sachs-sells-a-four-factor-stock-etf-for-0-09-about-what-spy-charges-for-the-plain-sp-500/?.tsrc=rss"
   },
   {
-   "title": "“Trading Turds”: Charlie Munger Was Never Shy About Bashing Bitcoin, Calling It “Noxious Poison.” Will The Latest Fed Hike Prove Munger Right With BTC Already About 60% Below Its Record?",
-   "link": "https://247wallst.com/investing/2026/12/10/trading-turds-charlie-munger-was-never-shy-about-bashing-bitcoin-calling-it-noxious-poison-will-the-latest-fed-hike-prove-munger-right-with-btc-already-about-60-below-its-record/?.tsrc=rss"
+   "title": "How Long Did 27 Market Sell-Offs Last?",
+   "link": "https://www.trefis.com/stock/spy/articles/633813/how-long-did-27-market-sell-offs-last/2026-12-11?.tsrc=rss"
   },
   {
-   "title": "Bitcoin’s Quantum Risk: 35% of BTC Supply Has Exposed Public Keys",
-   "link": "https://www.ccn.com/news/crypto/bitcoins-quantum-risk-35-percent-btc-supply-exposed-public-keys/?.tsrc=rss"
+   "title": "What's Happening Under The S&P 500's Nearly 10% Drop",
+   "link": "https://www.trefis.com/stock/spy/articles/634085/what-s-happening-under-the-s-p-500-s-nearly-10-drop/2026-12-11?.tsrc=rss"
   },
   {
-   "title": "Fed Dot Plot Flips From Pause to Two More Hikes in 2027",
-   "link": "https://beincrypto.com/fed-dot-plot-two-hikes-2027/?.tsrc=rss"
+   "title": "Prices Fell 0.1% In November. Gasoline Did All Of It. Here's What Stocks Did The Last 6 Times",
+   "link": "https://www.trefis.com/stock/spy/articles/633669/prices-fell-0-1-in-november-gasoline-did-all-of-it-here-s-what-stocks-did-the-last-6-times/2026-12-11?.tsrc=rss"
   },
   {
-   "title": "Bitcoin Fails To Hold $50,000: Speculative Long Positioning In BTC Futures Near Record High Despite Crypto Downturn",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-fails-to-hold-50-000-speculative-long-positioning-in-btc-futures-near-record-high-despite-crypto-downturn/cN5ZHbRR9DM?.tsrc=rss"
+   "title": "Inverse Cramer Strikes Again? Bitcoin Traders Fear the Worst After His Buy Call",
+   "link": "https://beincrypto.com/inverse-cramer-bitcoin-traders-buy-call/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
   },
   {
-   "title": "Bitcoin technical outlook after short-lived bounce above $50k",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-technical-outlook-short-lived-051128787.html?.tsrc=rss"
+   "title": "Why the Cryptocurrency XRP Is Down Today",
+   "link": "https://www.fool.com/investing/2026/12/11/why-the-cryptocurrency-xrp-is-down-today/?.tsrc=rss"
   },
   {
-   "title": "Core Scientific Stock Turns To AI Data Centers With $1.125b Bridge Loan",
-   "link": "https://finance.yahoo.com/technology/ai/articles/core-scientific-stock-turns-ai-042927535.html?.tsrc=rss"
+   "title": "Bill Gates warns Bitcoin's security is at risk",
+   "link": "https://www.thestreet.com/crypto/markets/bill-gates-warns-bitcoins-security-is-at-risk?.tsrc=rss"
   },
   {
-   "title": "Trump Says Fed Is Killing Economy After Rate Hike While Bitcoin Holds Near $50,000",
-   "link": "https://beincrypto.com/trump-fed-killing-economy-rate-hike/?.tsrc=rss"
+   "title": "Sector Update: Financial Stocks Mixed in Afternoon Trading",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-mixed-afternoon-185102030.html?.tsrc=rss"
   },
   {
-   "title": "Bitcoin slips back below $50k as post-Fed rebound stalls; CPI data in focus",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-back-below-50k-035250210.html?.tsrc=rss"
+   "title": "Lunchtime News: GameStop Dilutes, Principal Locks Out Savers, and Oil Crashes Below $85",
+   "link": "https://www.fool.com/investing/2026/12/11/lunchtime-news-gamestop-dilutes-principal-locks-out-savers-and-oil-crashes-below-usd85/?.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-10 matin",
+ "news_slot": "2026-12-11 soir",
  "errors": {},
  "equity": 200.0,
- "updated": 1796961180
+ "updated": 1797020830
 }
