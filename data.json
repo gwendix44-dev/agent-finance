@@ -4,18 +4,18 @@
  "trades": [],
  "log": [],
  "last": {
-  "SPY": 1797020400,
+  "SPY": 1797022800,
   "CW8.PA": 1797006600,
   "IMAE.AS": 1797006600,
-  "URTH": 1797020400,
-  "VGK": 1797020400,
-  "BTC-EUR": 1797020400
+  "URTH": 1797022800,
+  "VGK": 1797022800,
+  "BTC-EUR": 1797071700
  },
  "prices": {
   "SPY": {
    "name": "S&P 500 (SPY)",
-   "eur": 654.070571348266,
-   "t": 1797020700
+   "eur": 653.592226977764,
+   "t": 1797023100
   },
   "CW8.PA": {
    "name": "MSCI World (CW8)",
@@ -29,22 +29,22 @@
   },
   "URTH": {
    "name": "MSCI World (URTH, US)",
-   "eur": 178.11706266782394,
-   "t": 1797020700
+   "eur": 178.074676576085,
+   "t": 1797023100
   },
   "VGK": {
    "name": "Europe (VGK, US)",
-   "eur": 77.96705303369117,
-   "t": 1797020700
+   "eur": 77.97253795212154,
+   "t": 1797023100
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 43109.30078125,
-   "t": 1797020700
+   "eur": 44230.73828125,
+   "t": 1797072000
   }
  },
  "done": {},
- "day": "2026-12-11",
+ "day": "2026-12-12",
  "day_pnl": 0.0,
  "halted": false,
  "history": [
@@ -239,52 +239,56 @@
   [
    1797020830,
    200.0
+  ],
+  [
+   1797072196,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "Skydance Stock Was the S&P 500’s Best on a Brutal Day, and an Insider Is Buying",
-   "link": "https://247wallst.com/investing/2026/12/11/skydance-stock-was-the-sp-500s-best-on-a-brutal-day-and-an-insider-is-buying/?.tsrc=rss"
+   "title": "Bitcoin Drop Has The Bull Case Changed For Strategy Stock (MSTR)?",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-drop-bull-case-changed-101316523.html?.tsrc=rss"
   },
   {
-   "title": "Goldman Sachs Sells a Four-Factor Stock ETF for 0.09%, About What SPY Charges for the Plain S&P 500",
-   "link": "https://247wallst.com/investing/etf/2026/12/11/goldman-sachs-sells-a-four-factor-stock-etf-for-0-09-about-what-spy-charges-for-the-plain-sp-500/?.tsrc=rss"
+   "title": "Will AI Agents Ever Pay in Crypto? Brian Armstrong's Case vs. Coinbase's Data",
+   "link": "https://beincrypto.com/armstrong-ai-crypto-coinbase-bots-dollars/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
   },
   {
-   "title": "How Long Did 27 Market Sell-Offs Last?",
-   "link": "https://www.trefis.com/stock/spy/articles/633813/how-long-did-27-market-sell-offs-last/2026-12-11?.tsrc=rss"
+   "title": "Goldman Sachs Abandons Its Bitcoin Premium Income ETF, Says ‘No Plans To Proceed’ — BTC On Track To Post Second Worst Month This Year",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/goldman-sachs-abandons-bitcoin-premium-income-etf/cN5q7CtR9z9?.tsrc=rss"
   },
   {
-   "title": "What's Happening Under The S&P 500's Nearly 10% Drop",
-   "link": "https://www.trefis.com/stock/spy/articles/634085/what-s-happening-under-the-s-p-500-s-nearly-10-drop/2026-12-11?.tsrc=rss"
+   "title": "Why Did Goldman Kill Its “Boomer Candy” Bitcoin Fund? A Bloomberg Analyst Weighs In",
+   "link": "https://beincrypto.com/goldman-sachs-scraps-bitcoin-premium-income-etf/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
   },
   {
-   "title": "Prices Fell 0.1% In November. Gasoline Did All Of It. Here's What Stocks Did The Last 6 Times",
-   "link": "https://www.trefis.com/stock/spy/articles/633669/prices-fell-0-1-in-november-gasoline-did-all-of-it-here-s-what-stocks-did-the-last-6-times/2026-12-11?.tsrc=rss"
+   "title": "Tom Lee Says He's 'Very Confident' On Bitcoin, Bets Crypto Will Beat Banks To Quantum-Proof Security",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/tom-lee-says-very-confident-on-bitcoin-bets-crypto-will-beat-banks-to-quantum/cN5q4CQR9ze?.tsrc=rss"
   },
   {
-   "title": "Inverse Cramer Strikes Again? Bitcoin Traders Fear the Worst After His Buy Call",
-   "link": "https://beincrypto.com/inverse-cramer-bitcoin-traders-buy-call/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+   "title": "Bitcoin rebounds above $47k as miner distress and capital outflows weigh",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rebounds-above-47k-miner-061507294.html?.tsrc=rss"
   },
   {
-   "title": "Why the Cryptocurrency XRP Is Down Today",
-   "link": "https://www.fool.com/investing/2026/12/11/why-the-cryptocurrency-xrp-is-down-today/?.tsrc=rss"
+   "title": "Coinbase CEO Brian Armstrong Says Bitcoin Could Become AI's Preferred Currency — Echoes Elon Musk's Energy Thesis",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-could-be-the-currency-of-ai-coinbase-ceo/cN5qPKUR9zd?.tsrc=rss"
   },
   {
-   "title": "Bill Gates warns Bitcoin's security is at risk",
-   "link": "https://www.thestreet.com/crypto/markets/bill-gates-warns-bitcoins-security-is-at-risk?.tsrc=rss"
+   "title": "Breaking Bitcoin requires computing power that doesn’t exist yet",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/breaking-bitcoin-requires-computing-power-021304790.html?.tsrc=rss"
   },
   {
-   "title": "Sector Update: Financial Stocks Mixed in Afternoon Trading",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-mixed-afternoon-185102030.html?.tsrc=rss"
+   "title": "Bitcoin and Crypto ‘Belong’ to Their Users: Cynthia Lummis Introduces New Bill to Protect ETF Investors in Case of Blockchain Forks",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-crypto-belong-users-cynthia-013006862.html?.tsrc=rss"
   },
   {
-   "title": "Lunchtime News: GameStop Dilutes, Principal Locks Out Savers, and Oil Crashes Below $85",
-   "link": "https://www.fool.com/investing/2026/12/11/lunchtime-news-gamestop-dilutes-principal-locks-out-savers-and-oil-crashes-below-usd85/?.tsrc=rss"
+   "title": "Trump Media’s Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins’ Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls",
+   "link": "https://247wallst.com/investing/2026/12/11/trump-medias-bitcoin-lender-can-sell-its-collateral-without-a-margin-call-if-the-loan-reaches-87-of-the-coins-value-the-company-has-has-reportedly-already-been-issued-multiple-margin-calls/?.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-11 soir",
+ "news_slot": "2026-12-12 matin",
  "errors": {},
  "equity": 200.0,
- "updated": 1797020830
+ "updated": 1797072196
 }
