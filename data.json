@@ -9,7 +9,7 @@
   "IMAE.AS": 1797006600,
   "URTH": 1797022800,
   "VGK": 1797022800,
-  "BTC-EUR": 1797128100
+  "BTC-EUR": 1797178800
  },
  "prices": {
   "SPY": {
@@ -39,8 +39,8 @@
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 44442.94921875,
-   "t": 1797128400
+   "eur": 44300.0,
+   "t": 1797179100
   }
  },
  "done": {},
@@ -247,52 +247,56 @@
   [
    1797128631,
    200.0
+  ],
+  [
+   1797179230,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "Bitcoin Drop Has The Bull Case Changed For Strategy Stock (MSTR)?",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-drop-bull-case-changed-101316523.html?.tsrc=rss"
+   "title": "Looking Beyond Wall Street: 3 ETFs for a Potential European Stock Rebound",
+   "link": "https://www.marketbeat.com/articles/looking-beyond-wall-street-3-etfs-for-a-potential-european-stock-rebound/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
   },
   {
-   "title": "Will AI Agents Ever Pay in Crypto? Brian Armstrong's Case vs. Coinbase's Data",
-   "link": "https://beincrypto.com/armstrong-ai-crypto-coinbase-bots-dollars/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+   "title": "‘It always comes back’: Bitcoin’s crash wiped out one investor's $425,000 savings. The brutal reality of leverage",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/always-comes-back-bitcoin-crash-140000225.html?.tsrc=rss"
   },
   {
-   "title": "Goldman Sachs Abandons Its Bitcoin Premium Income ETF, Says ‘No Plans To Proceed’ — BTC On Track To Post Second Worst Month This Year",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/goldman-sachs-abandons-bitcoin-premium-income-etf/cN5q7CtR9z9?.tsrc=rss"
+   "title": "Crypto’s Quantum Crash Could Set Up Big Gains for These 3 Cryptocurrencies in 2027",
+   "link": "https://www.fool.com/investing/2026/12/13/crypto-s-quantum-crash-could-set-up-big-gains-for-these-3-cryptocurrencies-in-2027/?.tsrc=rss"
   },
   {
-   "title": "Why Did Goldman Kill Its “Boomer Candy” Bitcoin Fund? A Bloomberg Analyst Weighs In",
-   "link": "https://beincrypto.com/goldman-sachs-scraps-bitcoin-premium-income-etf/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+   "title": "BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40%",
+   "link": "https://beincrypto.com/blackrock-bitcoin-etf-ibit-death-cross/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
   },
   {
-   "title": "Tom Lee Says He's 'Very Confident' On Bitcoin, Bets Crypto Will Beat Banks To Quantum-Proof Security",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/tom-lee-says-very-confident-on-bitcoin-bets-crypto-will-beat-banks-to-quantum/cN5q4CQR9ze?.tsrc=rss"
+   "title": "Unprecedented Fear Is Gripping the Crypto Market. Here's What I'm Buying.",
+   "link": "https://www.fool.com/investing/2026/12/13/unprecedented-fear-is-gripping-the-crypto-market-here-s-what-i-m-buying/?.tsrc=rss"
   },
   {
-   "title": "Bitcoin rebounds above $47k as miner distress and capital outflows weigh",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rebounds-above-47k-miner-061507294.html?.tsrc=rss"
+   "title": "Wall Street’s Bitcoin ETF Holdings Hit Record High Before December’s Brutal Selloff: Report",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/wall-streets-bitcoin-etf-record-december-selloff-coinshares-report/cN5tmEAR9zx?.tsrc=rss"
   },
   {
-   "title": "Coinbase CEO Brian Armstrong Says Bitcoin Could Become AI's Preferred Currency — Echoes Elon Musk's Energy Thesis",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-could-be-the-currency-of-ai-coinbase-ceo/cN5qPKUR9zd?.tsrc=rss"
+   "title": "Coinbase lifts crypto borrowing caps to $15 million against Bitcoin",
+   "link": "https://www.coinspeaker.com/coinbase-raises-crypto-borrowing-limits-15m-bitcoin/?.tsrc=rss"
   },
   {
-   "title": "Breaking Bitcoin requires computing power that doesn’t exist yet",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/breaking-bitcoin-requires-computing-power-021304790.html?.tsrc=rss"
+   "title": "What Could Block (XYZ) Quantum Security Push Mean For Bitcoin And Payments?",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/could-block-xyz-quantum-security-100522613.html?.tsrc=rss"
   },
   {
-   "title": "Bitcoin and Crypto ‘Belong’ to Their Users: Cynthia Lummis Introduces New Bill to Protect ETF Investors in Case of Blockchain Forks",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-crypto-belong-users-cynthia-013006862.html?.tsrc=rss"
+   "title": "Coinbase to shield 85% of stored crypto from quantum risk by end of February",
+   "link": "https://99bitcoins.com/news/coinbase-quantum-85-percent-february/?.tsrc=rss"
   },
   {
-   "title": "Trump Media’s Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins’ Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls",
-   "link": "https://247wallst.com/investing/2026/12/11/trump-medias-bitcoin-lender-can-sell-its-collateral-without-a-margin-call-if-the-loan-reaches-87-of-the-coins-value-the-company-has-has-reportedly-already-been-issued-multiple-margin-calls/?.tsrc=rss"
+   "title": "ZachXBT Calls This Altcoin a “Pump and Dump.” It Rose 20% Anyway",
+   "link": "https://beincrypto.com/btw-token-rises-zachxbt-pump-and-dump/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-12 matin",
+ "news_slot": "2026-12-13 matin",
  "errors": {},
  "equity": 200.0,
- "updated": 1797128631
+ "updated": 1797179230
 }
