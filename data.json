@@ -4,43 +4,43 @@
  "trades": [],
  "log": [],
  "last": {
-  "SPY": 1797282000,
-  "CW8.PA": 1797265800,
-  "IMAE.AS": 1797265800,
-  "URTH": 1797282000,
-  "VGK": 1797282000,
-  "BTC-EUR": 1797302700
+  "SPY": 1797368400,
+  "CW8.PA": 1797352200,
+  "IMAE.AS": 1797352200,
+  "URTH": 1797368400,
+  "VGK": 1797368400,
+  "BTC-EUR": 1797372900
  },
  "prices": {
   "SPY": {
    "name": "S&P 500 (SPY)",
-   "eur": 649.3073293734295,
-   "t": 1797282300
+   "eur": 639.4749563111982,
+   "t": 1797368700
   },
   "CW8.PA": {
    "name": "MSCI World (CW8)",
-   "eur": 685.7899780273438,
-   "t": 1797266100
+   "eur": 675.9099731445312,
+   "t": 1797352500
   },
   "IMAE.AS": {
    "name": "MSCI Europe (IMAE)",
-   "eur": 104.90499877929688,
-   "t": 1797266100
+   "eur": 103.68499755859375,
+   "t": 1797352500
   },
   "URTH": {
    "name": "MSCI World (URTH, US)",
-   "eur": 176.85276793720976,
-   "t": 1797282300
+   "eur": 173.48116025943702,
+   "t": 1797368700
   },
   "VGK": {
    "name": "Europe (VGK, US)",
-   "eur": 77.63609017215815,
-   "t": 1797282300
+   "eur": 76.64560872879287,
+   "t": 1797368700
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 42328.98046875,
-   "t": 1797303000
+   "eur": 41999.46875,
+   "t": 1797373200
   }
  },
  "done": {},
@@ -259,52 +259,56 @@
   [
    1797303030,
    200.0
+  ],
+  [
+   1797373488,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "Looking Beyond Wall Street: 3 ETFs for a Potential European Stock Rebound",
-   "link": "https://www.marketbeat.com/articles/looking-beyond-wall-street-3-etfs-for-a-potential-european-stock-rebound/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
+   "title": "The WSJ Found a 55-Year-Old With 80% in Stocks. At 55 You Can Ride Out an AI Crash. At 63 You Can’t",
+   "link": "https://247wallst.com/investing/2026/12/15/the-wsj-found-a-55-year-old-with-80-in-stocks-at-55-you-can-ride-out-an-ai-crash-at-63-you-cant/?.tsrc=rss"
   },
   {
-   "title": "‘It always comes back’: Bitcoin’s crash wiped out one investor's $425,000 savings. The brutal reality of leverage",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/always-comes-back-bitcoin-crash-140000225.html?.tsrc=rss"
+   "title": "Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/15/crypto-prices-today-dec-15-bitcoin-slides-toward-usd45-000-as-sticky-inflation-fuels-rate-hike-fears-and-a-stronger-dollar/?.tsrc=rss"
   },
   {
-   "title": "Crypto’s Quantum Crash Could Set Up Big Gains for These 3 Cryptocurrencies in 2027",
-   "link": "https://www.fool.com/investing/2026/12/13/crypto-s-quantum-crash-could-set-up-big-gains-for-these-3-cryptocurrencies-in-2027/?.tsrc=rss"
+   "title": "Stock Market Today: Dow Wipes Out 2026 Gains As Nvidia Shares Drop On More China Chip News",
+   "link": "https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow-wipes.html?.tsrc=rss"
   },
   {
-   "title": "BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40%",
-   "link": "https://beincrypto.com/blackrock-bitcoin-etf-ibit-death-cross/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+   "title": "Michael Saylor’s Strategy reveals a troubling financing problem",
+   "link": "https://www.thestreet.com/crypto/business/michael-saylors-strategy-reveals-a-troubling-financing-problem?.tsrc=rss"
   },
   {
-   "title": "Unprecedented Fear Is Gripping the Crypto Market. Here's What I'm Buying.",
-   "link": "https://www.fool.com/investing/2026/12/13/unprecedented-fear-is-gripping-the-crypto-market-here-s-what-i-m-buying/?.tsrc=rss"
+   "title": "Does Donald Trump Support XRP? What His Public Statements Show",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/15/does-donald-trump-support-xrp-what-his-public-statements-show/?.tsrc=rss"
   },
   {
-   "title": "Wall Street’s Bitcoin ETF Holdings Hit Record High Before December’s Brutal Selloff: Report",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/wall-streets-bitcoin-etf-record-december-selloff-coinshares-report/cN5tmEAR9zx?.tsrc=rss"
+   "title": "Why Is Bitcoin Falling Again? This Time the Dollar May Be the Problem",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/15/why-is-bitcoin-falling-again-this-time-the-dollar-may-be-the-problem/?.tsrc=rss"
   },
   {
-   "title": "Coinbase lifts crypto borrowing caps to $15 million against Bitcoin",
-   "link": "https://www.coinspeaker.com/coinbase-raises-crypto-borrowing-limits-15m-bitcoin/?.tsrc=rss"
+   "title": "Bitcoin's brutal crash sends a surprising buy signal",
+   "link": "https://www.thestreet.com/crypto/markets/bitcoins-brutal-crash-sends-a-surprising-buy-signal?.tsrc=rss"
   },
   {
-   "title": "What Could Block (XYZ) Quantum Security Push Mean For Bitcoin And Payments?",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/could-block-xyz-quantum-security-100522613.html?.tsrc=rss"
+   "title": "Sector Update: Financial Stocks Retreat Late Afternoon",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-retreat-afternoon-205122647.html?.tsrc=rss"
   },
   {
-   "title": "Coinbase to shield 85% of stored crypto from quantum risk by end of February",
-   "link": "https://99bitcoins.com/news/coinbase-quantum-85-percent-february/?.tsrc=rss"
+   "title": "Strategy’s (MSTR) Bitcoin Flywheel Could Start Working Against Shareholders",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-bitcoin-flywheel-could-205000069.html?.tsrc=rss"
   },
   {
-   "title": "ZachXBT Calls This Altcoin a “Pump and Dump.” It Rose 20% Anyway",
-   "link": "https://beincrypto.com/btw-token-rises-zachxbt-pump-and-dump/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+   "title": "Research shows one Bitcoin group down 41% and still buying",
+   "link": "https://www.thestreet.com/crypto/markets/research-shows-one-bitcoin-group-down-41-and-still-buying?.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-13 matin",
+ "news_slot": "2026-12-15 soir",
  "errors": {},
  "equity": 200.0,
- "updated": 1797303030
+ "updated": 1797373488
 }
