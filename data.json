@@ -5,46 +5,46 @@
  "log": [],
  "last": {
   "SPY": 1797368400,
-  "CW8.PA": 1797352200,
-  "IMAE.AS": 1797352200,
+  "CW8.PA": 1797414014,
+  "IMAE.AS": 1797413655,
   "URTH": 1797368400,
   "VGK": 1797368400,
-  "BTC-EUR": 1797372900
+  "BTC-EUR": 1797414600
  },
  "prices": {
   "SPY": {
    "name": "S&P 500 (SPY)",
-   "eur": 639.4749563111982,
+   "eur": 642.1604371651769,
    "t": 1797368700
   },
   "CW8.PA": {
    "name": "MSCI World (CW8)",
-   "eur": 675.9099731445312,
-   "t": 1797352500
+   "eur": 675.72998046875,
+   "t": 1797414314
   },
   "IMAE.AS": {
    "name": "MSCI Europe (IMAE)",
-   "eur": 103.68499755859375,
-   "t": 1797352500
+   "eur": 103.1050033569336,
+   "t": 1797413955
   },
   "URTH": {
    "name": "MSCI World (URTH, US)",
-   "eur": 173.48116025943702,
+   "eur": 174.2096959586146,
    "t": 1797368700
   },
   "VGK": {
    "name": "Europe (VGK, US)",
-   "eur": 76.64560872879287,
+   "eur": 76.96748265481813,
    "t": 1797368700
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 41999.46875,
-   "t": 1797373200
+   "eur": 40899.23828125,
+   "t": 1797414900
   }
  },
  "done": {},
- "day": "2026-12-15",
+ "day": "2026-12-16",
  "day_pnl": 0.0,
  "halted": false,
  "history": [
@@ -263,52 +263,56 @@
   [
    1797373488,
    200.0
+  ],
+  [
+   1797414960,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "The WSJ Found a 55-Year-Old With 80% in Stocks. At 55 You Can Ride Out an AI Crash. At 63 You Can’t",
-   "link": "https://247wallst.com/investing/2026/12/15/the-wsj-found-a-55-year-old-with-80-in-stocks-at-55-you-can-ride-out-an-ai-crash-at-63-you-cant/?.tsrc=rss"
+   "title": "This S&P 500 ETF Has an Underrated Buy-the-Dip Strategy That Most Investors Don't Know Exists",
+   "link": "https://www.fool.com/investing/2026/12/16/this-sp-500-etf-has-underrated-buy-the-dip-strategy-most-investors-dont-know-exists/?.tsrc=rss"
   },
   {
-   "title": "Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/15/crypto-prices-today-dec-15-bitcoin-slides-toward-usd45-000-as-sticky-inflation-fuels-rate-hike-fears-and-a-stronger-dollar/?.tsrc=rss"
+   "title": "Tom Sosnoff Says 20 Years of Stock Market Gains May Have 'Messed Everybody Up,' Questions Whether Investors Have Forgotten How Markets Fall",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/tom-sosnoff-says-20-years-023004731.html?.tsrc=rss"
   },
   {
-   "title": "Stock Market Today: Dow Wipes Out 2026 Gains As Nvidia Shares Drop On More China Chip News",
-   "link": "https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow-wipes.html?.tsrc=rss"
+   "title": "An Unusual Market Signal Recently Flashed For Just The 3rd Time Since 2020, Per Tom Lee. The Last Two “Times You Wanted To Be Buying The Market Hand Over Fist.”",
+   "link": "https://247wallst.com/investing/2026/12/15/an-unusual-market-signal-recently-flashed-for-just-the-3rd-time-since-2020-per-tom-lee-the-last-two-times-you-wanted-to-be-buying-the-market-hand-over-fist/?.tsrc=rss"
   },
   {
-   "title": "Michael Saylor’s Strategy reveals a troubling financing problem",
-   "link": "https://www.thestreet.com/crypto/business/michael-saylors-strategy-reveals-a-troubling-financing-problem?.tsrc=rss"
+   "title": "Prediction: These 2 Popular Cryptocurrencies Will Plunge by 50% (or More) in 2027",
+   "link": "https://www.fool.com/investing/2026/12/16/prediction-2-popular-cryptocurrencies-plunge-50-more-2027/?.tsrc=rss"
   },
   {
-   "title": "Does Donald Trump Support XRP? What His Public Statements Show",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/15/does-donald-trump-support-xrp-what-his-public-statements-show/?.tsrc=rss"
+   "title": "Futures climb amid AI stock bounce; Bitcoin drops - what’s moving markets",
+   "link": "https://finance.yahoo.com/markets/articles/futures-climb-amid-ai-stock-093829905.html?.tsrc=rss"
   },
   {
-   "title": "Why Is Bitcoin Falling Again? This Time the Dollar May Be the Problem",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/15/why-is-bitcoin-falling-again-this-time-the-dollar-may-be-the-problem/?.tsrc=rss"
+   "title": "Robert Kiyosaki's New Doomsday Call Backfires as Critics Ask Where the Crash Is",
+   "link": "https://beincrypto.com/kiyosaki-historic-stock-crash-critics/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
   },
   {
-   "title": "Bitcoin's brutal crash sends a surprising buy signal",
-   "link": "https://www.thestreet.com/crypto/markets/bitcoins-brutal-crash-sends-a-surprising-buy-signal?.tsrc=rss"
+   "title": "15-Year-Old Bitcoin Is Moving at 10x the Previous Monthly Record",
+   "link": "https://beincrypto.com/bitcoin-oldest-coins-record-month/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
   },
   {
-   "title": "Sector Update: Financial Stocks Retreat Late Afternoon",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-retreat-afternoon-205122647.html?.tsrc=rss"
+   "title": "Coinbase (COIN) Raised Bitcoin Backed Borrowing Caps To $15 Million",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/coinbase-coin-raised-bitcoin-backed-080843132.html?.tsrc=rss"
   },
   {
-   "title": "Strategy’s (MSTR) Bitcoin Flywheel Could Start Working Against Shareholders",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-bitcoin-flywheel-could-205000069.html?.tsrc=rss"
+   "title": "Bill Gates Just Made A Bold Prediction About Bitcoin",
+   "link": "https://247wallst.com/videos/bill-gates-just-made-a-bold-prediction-about-bitcoin/?.tsrc=rss"
   },
   {
-   "title": "Research shows one Bitcoin group down 41% and still buying",
-   "link": "https://www.thestreet.com/crypto/markets/research-shows-one-bitcoin-group-down-41-and-still-buying?.tsrc=rss"
+   "title": "Bitcoin Could Face ‘A Bad Time Next Year’ If Developers Miss January Quantum Deadline, Anthony Scaramucci Warns",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-quantum-deadline-scaramucci-warning/cNdGbJuRaRN?.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-15 soir",
+ "news_slot": "2026-12-16 matin",
  "errors": {},
  "equity": 200.0,
- "updated": 1797373488
+ "updated": 1797414960
 }
