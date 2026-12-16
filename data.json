@@ -4,43 +4,43 @@
  "trades": [],
  "log": [],
  "last": {
-  "SPY": 1797368400,
-  "CW8.PA": 1797414014,
-  "IMAE.AS": 1797413655,
-  "URTH": 1797368400,
-  "VGK": 1797368400,
-  "BTC-EUR": 1797414600
+  "SPY": 1797450300,
+  "CW8.PA": 1797438600,
+  "IMAE.AS": 1797438600,
+  "URTH": 1797450300,
+  "VGK": 1797450300,
+  "BTC-EUR": 1797450300
  },
  "prices": {
   "SPY": {
    "name": "S&P 500 (SPY)",
-   "eur": 642.1604371651769,
-   "t": 1797368700
+   "eur": 653.0115887007457,
+   "t": 1797450600
   },
   "CW8.PA": {
    "name": "MSCI World (CW8)",
-   "eur": 675.72998046875,
-   "t": 1797414314
+   "eur": 673.989990234375,
+   "t": 1797438900
   },
   "IMAE.AS": {
    "name": "MSCI Europe (IMAE)",
-   "eur": 103.1050033569336,
-   "t": 1797413955
+   "eur": 102.75,
+   "t": 1797438900
   },
   "URTH": {
    "name": "MSCI World (URTH, US)",
-   "eur": 174.2096959586146,
-   "t": 1797368700
+   "eur": 176.44679942110693,
+   "t": 1797450600
   },
   "VGK": {
    "name": "Europe (VGK, US)",
-   "eur": 76.96748265481813,
-   "t": 1797368700
+   "eur": 77.05896933925129,
+   "t": 1797450600
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 40899.23828125,
-   "t": 1797414900
+   "eur": 41033.26953125,
+   "t": 1797450600
   }
  },
  "done": {},
@@ -267,52 +267,56 @@
   [
    1797414960,
    200.0
+  ],
+  [
+   1797450627,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "This S&P 500 ETF Has an Underrated Buy-the-Dip Strategy That Most Investors Don't Know Exists",
-   "link": "https://www.fool.com/investing/2026/12/16/this-sp-500-etf-has-underrated-buy-the-dip-strategy-most-investors-dont-know-exists/?.tsrc=rss"
+   "title": "Health Care Made 6 Of Every 10 New Jobs. Is The Job Market Weaker Than It Looks?",
+   "link": "https://www.trefis.com/stock/spy/articles/631216/health-care-made-6-of-every-10-new-jobs-is-the-job-market-weaker-than-it-looks/2026-12-16?.tsrc=rss"
   },
   {
-   "title": "Tom Sosnoff Says 20 Years of Stock Market Gains May Have 'Messed Everybody Up,' Questions Whether Investors Have Forgotten How Markets Fall",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/tom-sosnoff-says-20-years-023004731.html?.tsrc=rss"
+   "title": "Jobless Claims Went From 208,000 To 6.1 Million In 4 Weeks. What Would A Bioterror Attack Do?",
+   "link": "https://www.trefis.com/stock/spy/articles/631251/jobless-claims-went-from-208-000-to-6-1-million-in-4-weeks-what-would-a-bioterror-attack-d/2026-12-16?.tsrc=rss"
   },
   {
-   "title": "An Unusual Market Signal Recently Flashed For Just The 3rd Time Since 2020, Per Tom Lee. The Last Two “Times You Wanted To Be Buying The Market Hand Over Fist.”",
-   "link": "https://247wallst.com/investing/2026/12/15/an-unusual-market-signal-recently-flashed-for-just-the-3rd-time-since-2020-per-tom-lee-the-last-two-times-you-wanted-to-be-buying-the-market-hand-over-fist/?.tsrc=rss"
+   "title": "Low-Volatility ETFs to Navigate Market Turbulence",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/low-volatility-etfs-navigate-market-180200953.html?.tsrc=rss"
   },
   {
-   "title": "Prediction: These 2 Popular Cryptocurrencies Will Plunge by 50% (or More) in 2027",
-   "link": "https://www.fool.com/investing/2026/12/16/prediction-2-popular-cryptocurrencies-plunge-50-more-2027/?.tsrc=rss"
+   "title": "Cathie Wood buys $16 million of two tumbling crypto stocks",
+   "link": "https://www.thestreet.com/crypto/markets/cathie-wood-buys-16-million-of-two-tumbling-crypto-stocks?.tsrc=rss"
   },
   {
-   "title": "Futures climb amid AI stock bounce; Bitcoin drops - what’s moving markets",
-   "link": "https://finance.yahoo.com/markets/articles/futures-climb-amid-ai-stock-093829905.html?.tsrc=rss"
+   "title": "Riot Platforms (RIOT) Stock May Be Fully Valued Following Its 32% Five Year Fall",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/riot-platforms-riot-stock-may-191219868.html?.tsrc=rss"
   },
   {
-   "title": "Robert Kiyosaki's New Doomsday Call Backfires as Critics Ask Where the Crash Is",
-   "link": "https://beincrypto.com/kiyosaki-historic-stock-crash-critics/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+   "title": "Gold, Bitcoin Face First Triple Rate Hike on Record, and One Bank Could Still Spoil It",
+   "link": "https://beincrypto.com/triple-rate-hike-bitcoin-gold-silver/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
   },
   {
-   "title": "15-Year-Old Bitcoin Is Moving at 10x the Previous Monthly Record",
-   "link": "https://beincrypto.com/bitcoin-oldest-coins-record-month/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+   "title": "Sector Update: Financial Stocks Rise Wednesday Afternoon",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-rise-wednesday-185517513.html?.tsrc=rss"
   },
   {
-   "title": "Coinbase (COIN) Raised Bitcoin Backed Borrowing Caps To $15 Million",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/coinbase-coin-raised-bitcoin-backed-080843132.html?.tsrc=rss"
+   "title": "Stock Market Today: Dow, Nasdaq Rebounding As Nvidia Turns Up; Bitcoin, Crypto Names Drop (Live Coverage)",
+   "link": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow%2C.html?.tsrc=rss"
   },
   {
-   "title": "Bill Gates Just Made A Bold Prediction About Bitcoin",
-   "link": "https://247wallst.com/videos/bill-gates-just-made-a-bold-prediction-about-bitcoin/?.tsrc=rss"
+   "title": "Warren accuses regulator of corruption over Trump crypto bank",
+   "link": "http://videos.coindesk.com/previews/wtA9C6KC?.tsrc=rss"
   },
   {
-   "title": "Bitcoin Could Face ‘A Bad Time Next Year’ If Developers Miss January Quantum Deadline, Anthony Scaramucci Warns",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-quantum-deadline-scaramucci-warning/cNdGbJuRaRN?.tsrc=rss"
+   "title": "Bitcoin's Record Era Of Futility Nears 6 Years, Breaking Faith",
+   "link": "https://finance.yahoo.com/m/e43431cf-5ab6-3958-9463-4a10f520f36d/bitcoin%27s-record-era-of.html?.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-16 matin",
+ "news_slot": "2026-12-16 soir",
  "errors": {},
  "equity": 200.0,
- "updated": 1797414960
+ "updated": 1797450627
 }
