@@ -9,12 +9,12 @@
   "IMAE.AS": 1797438600,
   "URTH": 1797454800,
   "VGK": 1797454800,
-  "BTC-EUR": 1797469500
+  "BTC-EUR": 1797491700
  },
  "prices": {
   "SPY": {
    "name": "S&P 500 (SPY)",
-   "eur": 651.9445048972342,
+   "eur": 651.7356852854817,
    "t": 1797455100
   },
   "CW8.PA": {
@@ -29,18 +29,18 @@
   },
   "URTH": {
    "name": "MSCI World (URTH, US)",
-   "eur": 176.11818961366367,
+   "eur": 176.06177847482994,
    "t": 1797455100
   },
   "VGK": {
    "name": "Europe (VGK, US)",
-   "eur": 77.02712583100258,
+   "eur": 77.00245383148481,
    "t": 1797455100
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 41811.30078125,
-   "t": 1797469800
+   "eur": 42227.8515625,
+   "t": 1797492000
   }
  },
  "done": {},
@@ -275,52 +275,56 @@
   [
    1797469962,
    200.0
+  ],
+  [
+   1797492136,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "Health Care Made 6 Of Every 10 New Jobs. Is The Job Market Weaker Than It Looks?",
-   "link": "https://www.trefis.com/stock/spy/articles/631216/health-care-made-6-of-every-10-new-jobs-is-the-job-market-weaker-than-it-looks/2026-12-16?.tsrc=rss"
+   "title": "Your Target-Date Fund Gets Safer at 65. As the WSJ Reports, Your Brokerage Account Got Riskier Without You Touching It",
+   "link": "https://247wallst.com/investing/2026/12/16/your-target-date-fund-gets-safer-at-65-as-the-wsj-reports-your-brokerage-account-got-riskier-without-you-touching-it/?.tsrc=rss"
   },
   {
-   "title": "Jobless Claims Went From 208,000 To 6.1 Million In 4 Weeks. What Would A Bioterror Attack Do?",
-   "link": "https://www.trefis.com/stock/spy/articles/631251/jobless-claims-went-from-208-000-to-6-1-million-in-4-weeks-what-would-a-bioterror-attack-d/2026-12-16?.tsrc=rss"
+   "title": "A 44-Year-Old Put $50,000 Into Gold in January 2000, When It Cost $281.50 an Ounce. Now 71, She Has More Than $600,000 and Beat the S&P 500",
+   "link": "https://247wallst.com/personal-finance/2026/12/16/a-44-year-old-put-50000-into-gold-in-january-2000-when-it-cost-281-50-an-ounce-now-71-she-has-more-than-600000-and-beat-the-sp-500/?.tsrc=rss"
   },
   {
-   "title": "Low-Volatility ETFs to Navigate Market Turbulence",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/low-volatility-etfs-navigate-market-180200953.html?.tsrc=rss"
+   "title": "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks — META, ANT, NVDA, AVGO In Focus",
+   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-gain-amid-uptick-in-chipmaker-stocks-meta-ant-nvda-avgo-in-focus/cNdTUWSRac5?.tsrc=rss"
   },
   {
-   "title": "Cathie Wood buys $16 million of two tumbling crypto stocks",
-   "link": "https://www.thestreet.com/crypto/markets/cathie-wood-buys-16-million-of-two-tumbling-crypto-stocks?.tsrc=rss"
+   "title": "The S&P 500 Is Fighting to Stay Positive for 2026 and Joe Terranova Sees One Source of Selling Pressure Fading",
+   "link": "https://247wallst.com/investing/2026/12/16/the-sp-500-is-fighting-to-stay-positive-for-2026-and-joe-terranova-sees-one-source-of-selling-pressure-fading/?.tsrc=rss"
   },
   {
-   "title": "Riot Platforms (RIOT) Stock May Be Fully Valued Following Its 32% Five Year Fall",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/riot-platforms-riot-stock-may-191219868.html?.tsrc=rss"
+   "title": "Tom Lee Says 'Sellers Have Already Sold' After Rare 50-Year Signal, Predicts 2027 Will Be 'Really Easy' for Stocks",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/tom-lee-says-sellers-already-223007099.html?.tsrc=rss"
   },
   {
-   "title": "Gold, Bitcoin Face First Triple Rate Hike on Record, and One Bank Could Still Spoil It",
-   "link": "https://beincrypto.com/triple-rate-hike-bitcoin-gold-silver/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+   "title": "Stocks Are Down Nearly 9% in a Month and Wes Moss Explains Why Investors Need ‘Dry Powder’",
+   "link": "https://247wallst.com/investing/2026/12/16/stocks-are-down-nearly-9-in-a-month-and-wes-moss-explains-why-investors-need-dry-powder/?.tsrc=rss"
   },
   {
-   "title": "Sector Update: Financial Stocks Rise Wednesday Afternoon",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-rise-wednesday-185517513.html?.tsrc=rss"
+   "title": "BTC Rebounds Towards $45K: Strategy CEO Says ‘No Proof’ Quantum Computing Threatens Bitcoin – ‘Buy What Fear Has Put on Sale’",
+   "link": "https://stocktwits.com/news-articles/markets/equity/btc-rebounds-strategy-ceo-no-proof-quantum-computing-threat-bitcoin-cryptography/cNdcdnrRacN?.tsrc=rss"
   },
   {
-   "title": "Stock Market Today: Dow, Nasdaq Rebounding As Nvidia Turns Up; Bitcoin, Crypto Names Drop (Live Coverage)",
-   "link": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow%2C.html?.tsrc=rss"
+   "title": "Eric Trump Likens His Approach to Elon Musk’s, Shrugs Off American Bitcoin’s Nearly $1 Billion Wipeout",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/eric-trump-likens-approach-elon-043802771.html?.tsrc=rss"
   },
   {
-   "title": "Warren accuses regulator of corruption over Trump crypto bank",
-   "link": "http://videos.coindesk.com/previews/wtA9C6KC?.tsrc=rss"
+   "title": "Bitcoin recovers to above $45k with c.bank meetings in focus",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-flat-below-45k-c-041626656.html?.tsrc=rss"
   },
   {
-   "title": "Bitcoin's Record Era Of Futility Nears 6 Years, Breaking Faith",
-   "link": "https://finance.yahoo.com/m/e43431cf-5ab6-3958-9463-4a10f520f36d/bitcoin%27s-record-era-of.html?.tsrc=rss"
+   "title": "Coinbase takes on Wall Street with stock perpetuals",
+   "link": "https://finance.yahoo.com/video/coinbase-takes-wall-street-stock-040000340.html?.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-16 soir",
+ "news_slot": "2026-12-17 matin",
  "errors": {},
  "equity": 200.0,
- "updated": 1797469962
+ "updated": 1797492136
 }
