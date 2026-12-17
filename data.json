@@ -4,43 +4,43 @@
  "trades": [],
  "log": [],
  "last": {
-  "SPY": 1797454800,
-  "CW8.PA": 1797516950,
-  "IMAE.AS": 1797516906,
-  "URTH": 1797454800,
-  "VGK": 1797454800,
-  "BTC-EUR": 1797517500
+  "SPY": 1797534600,
+  "CW8.PA": 1797525000,
+  "IMAE.AS": 1797525000,
+  "URTH": 1797534600,
+  "VGK": 1797534600,
+  "BTC-EUR": 1797534600
  },
  "prices": {
   "SPY": {
    "name": "S&P 500 (SPY)",
-   "eur": 650.4960988457289,
-   "t": 1797454800
+   "eur": 668.438114423592,
+   "t": 1797534900
   },
   "CW8.PA": {
    "name": "MSCI World (CW8)",
-   "eur": 685.989990234375,
-   "t": 1797517250
+   "eur": 693.8599853515625,
+   "t": 1797525300
   },
   "IMAE.AS": {
    "name": "MSCI Europe (IMAE)",
-   "eur": 103.4800033569336,
-   "t": 1797517206
+   "eur": 103.93499755859375,
+   "t": 1797525300
   },
   "URTH": {
    "name": "MSCI World (URTH, US)",
-   "eur": 175.7420592756212,
-   "t": 1797454800
+   "eur": 179.99711582198464,
+   "t": 1797534900
   },
   "VGK": {
    "name": "Europe (VGK, US)",
-   "eur": 76.87196830327471,
-   "t": 1797454800
+   "eur": 77.58664970257054,
+   "t": 1797534900
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 42265.69921875,
-   "t": 1797517800
+   "eur": 43042.26953125,
+   "t": 1797534900
   }
  },
  "done": {},
@@ -283,52 +283,56 @@
   [
    1797517883,
    200.0
+  ],
+  [
+   1797535001,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "Your Target-Date Fund Gets Safer at 65. As the WSJ Reports, Your Brokerage Account Got Riskier Without You Touching It",
-   "link": "https://247wallst.com/investing/2026/12/16/your-target-date-fund-gets-safer-at-65-as-the-wsj-reports-your-brokerage-account-got-riskier-without-you-touching-it/?.tsrc=rss"
+   "title": "This Overlooked Semiconductor Dividend Stock Turned $1,000 Into Nearly $4,700 in 10 Years",
+   "link": "https://247wallst.com/investing/2026/12/17/this-overlooked-semiconductor-dividend-stock-turned-1000-into-nearly-4700-in-10-years/?.tsrc=rss"
   },
   {
-   "title": "A 44-Year-Old Put $50,000 Into Gold in January 2000, When It Cost $281.50 an Ounce. Now 71, She Has More Than $600,000 and Beat the S&P 500",
-   "link": "https://247wallst.com/personal-finance/2026/12/16/a-44-year-old-put-50000-into-gold-in-january-2000-when-it-cost-281-50-an-ounce-now-71-she-has-more-than-600000-and-beat-the-sp-500/?.tsrc=rss"
+   "title": "Can XRP Really Make Holders Rich Enough to Quit Their Jobs? Ripple’s David Schwartz Reacts",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/17/can-xrp-really-make-holders-rich-enough-to-quit-their-jobs-ripples-david-schwartz-reacts/?.tsrc=rss"
   },
   {
-   "title": "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks — META, ANT, NVDA, AVGO In Focus",
-   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-gain-amid-uptick-in-chipmaker-stocks-meta-ant-nvda-avgo-in-focus/cNdTUWSRac5?.tsrc=rss"
+   "title": "Bitcoin's computing power is turning into a market of its own",
+   "link": "https://www.thestreet.com/crypto/innovation/bitcoins-computing-power-is-turning-into-a-market-of-its-own?.tsrc=rss"
   },
   {
-   "title": "The S&P 500 Is Fighting to Stay Positive for 2026 and Joe Terranova Sees One Source of Selling Pressure Fading",
-   "link": "https://247wallst.com/investing/2026/12/16/the-sp-500-is-fighting-to-stay-positive-for-2026-and-joe-terranova-sees-one-source-of-selling-pressure-fading/?.tsrc=rss"
+   "title": "Sector Update: Financial Stocks Rise Thursday Afternoon",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-rise-thursday-185858317.html?.tsrc=rss"
   },
   {
-   "title": "Tom Lee Says 'Sellers Have Already Sold' After Rare 50-Year Signal, Predicts 2027 Will Be 'Really Easy' for Stocks",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/tom-lee-says-sellers-already-223007099.html?.tsrc=rss"
+   "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+   "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming?.tsrc=rss"
   },
   {
-   "title": "Stocks Are Down Nearly 9% in a Month and Wes Moss Explains Why Investors Need ‘Dry Powder’",
-   "link": "https://247wallst.com/investing/2026/12/16/stocks-are-down-nearly-9-in-a-month-and-wes-moss-explains-why-investors-need-dry-powder/?.tsrc=rss"
+   "title": "Why Is a Senator Asking Ripple About Its Donation to Trump’s Ballroom?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/17/why-is-a-senator-asking-ripple-about-its-donation-to-trumps-ballroom/?.tsrc=rss"
   },
   {
-   "title": "BTC Rebounds Towards $45K: Strategy CEO Says ‘No Proof’ Quantum Computing Threatens Bitcoin – ‘Buy What Fear Has Put on Sale’",
-   "link": "https://stocktwits.com/news-articles/markets/equity/btc-rebounds-strategy-ceo-no-proof-quantum-computing-threat-bitcoin-cryptography/cNdcdnrRacN?.tsrc=rss"
+   "title": "Nearly 1 million bitcoin moved out of quantum-exposed counts: Where did they go?",
+   "link": "https://finance.yahoo.com/video/nearly-1-million-bitcoin-moved-out-of-quantum-exposed-counts-where-did-they-go-174734502.html?.tsrc=rss"
   },
   {
-   "title": "Eric Trump Likens His Approach to Elon Musk’s, Shrugs Off American Bitcoin’s Nearly $1 Billion Wipeout",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/eric-trump-likens-approach-elon-043802771.html?.tsrc=rss"
+   "title": "Why Bitcoin Is Up Today",
+   "link": "https://www.fool.com/investing/2026/12/17/why-bitcoin-is-up-today/?.tsrc=rss"
   },
   {
-   "title": "Bitcoin recovers to above $45k with c.bank meetings in focus",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-flat-below-45k-c-041626656.html?.tsrc=rss"
+   "title": "What Does Strategy (MSTR) Moving $1.18 Billion In Bitcoin Mean Now?",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/does-strategy-mstr-moving-1-171345067.html?.tsrc=rss"
   },
   {
-   "title": "Coinbase takes on Wall Street with stock perpetuals",
-   "link": "https://finance.yahoo.com/video/coinbase-takes-wall-street-stock-040000340.html?.tsrc=rss"
+   "title": "Charles Hoskinson flags Bitcoin's biggest quantum risk",
+   "link": "https://www.thestreet.com/crypto/markets/charles-hoskinson-flags-bitcoins-biggest-quantum-risk?.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-17 matin",
+ "news_slot": "2026-12-17 soir",
  "errors": {},
  "equity": 200.0,
- "updated": 1797517883
+ "updated": 1797535001
 }
