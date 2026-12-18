@@ -4,43 +4,43 @@
  "trades": [],
  "log": [],
  "last": {
-  "SPY": 1797605400,
-  "CW8.PA": 1797604676,
-  "IMAE.AS": 1797604786,
-  "URTH": 1797605400,
-  "VGK": 1797605400,
-  "BTC-EUR": 1797605400
+  "SPY": 1797622200,
+  "CW8.PA": 1797611400,
+  "IMAE.AS": 1797611400,
+  "URTH": 1797622200,
+  "VGK": 1797622200,
+  "BTC-EUR": 1797622200
  },
  "prices": {
   "SPY": {
    "name": "S&P 500 (SPY)",
-   "eur": 672.7656840896078,
-   "t": 1797605700
+   "eur": 679.254939872987,
+   "t": 1797622500
   },
   "CW8.PA": {
    "name": "MSCI World (CW8)",
-   "eur": 698.2999877929688,
-   "t": 1797604976
+   "eur": 706.8800048828125,
+   "t": 1797611700
   },
   "IMAE.AS": {
    "name": "MSCI Europe (IMAE)",
-   "eur": 104.59500122070312,
-   "t": 1797605086
+   "eur": 105.0250015258789,
+   "t": 1797611700
   },
   "URTH": {
    "name": "MSCI World (URTH, US)",
-   "eur": 181.63615958566407,
-   "t": 1797605700
+   "eur": 183.0594926176832,
+   "t": 1797622500
   },
   "VGK": {
    "name": "Europe (VGK, US)",
-   "eur": 77.26578457803397,
-   "t": 1797605700
+   "eur": 77.45364654551294,
+   "t": 1797622500
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 41908.76171875,
-   "t": 1797605700
+   "eur": 42825.94921875,
+   "t": 1797622500
   }
  },
  "done": {},
@@ -303,52 +303,56 @@
   [
    1797605727,
    200.0
+  ],
+  [
+   1797622506,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "The Dow’s ETF Pays Monthly. Its Checks Range From $0.11 to $1.41 a Share, and That Matters for Retirees",
-   "link": "https://247wallst.com/investing/etf/2026/12/17/the-dows-etf-pays-monthly-its-checks-range-from-0-11-to-1-41-a-share-and-that-matters-for-retirees/?.tsrc=rss"
+   "title": "Defined Outcome ETF (TAPR) Hits New 52-Week High",
+   "link": "https://finance.yahoo.com/markets/options/articles/defined-outcome-etf-tapr-hits-163400554.html?.tsrc=rss"
   },
   {
-   "title": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus",
-   "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-ease-after-micron-earnings-fail-to-impress-following-strong-ai-bounce-nvda-mu-mrna-goog-in-focus/cNdd5hjRa26?.tsrc=rss"
+   "title": "QQQ Beat SPY In Five Years Despite 35% Fall",
+   "link": "https://www.trefis.com/stock/qqq/articles/635532/1-million-in-qqq-five-years-ago-what-is-it-worth-now-2/2026-12-18?.tsrc=rss"
   },
   {
-   "title": "CNBC’s Joe Terranova Says the Best Investors Can Hope for Right Now Is Market Stabilization",
-   "link": "https://247wallst.com/investing/2026/12/17/cnbcs-joe-terranova-says-the-best-investors-can-hope-for-right-now-is-market-stabilization/?.tsrc=rss"
+   "title": "The Fed’s Hammack Sees “a Few More” Rate Hikes in 2027",
+   "link": "https://247wallst.com/investing/2026/12/18/the-feds-hammack-sees-a-few-more-rate-hikes-in-2027/?.tsrc=rss"
   },
   {
-   "title": "CarMax Surged 14% After an Earnings Beat. The Stock Makes Up About 1% of the SPDR S&P Retail ETF",
-   "link": "https://247wallst.com/investing/etf/2026/12/17/carmax-surged-14-after-an-earnings-beat-the-stock-makes-up-about-1-of-the-spdr-sp-retail-etf/?.tsrc=rss"
+   "title": "CleanSpark sells $372 million in bitcoin to fund Texas AI data centers",
+   "link": "https://finance.yahoo.com/video/cleanspark-sells-372-million-bitcoin-190000725.html?.tsrc=rss"
   },
   {
-   "title": "Ex-Cisco CEO John Chambers Sees Up to 40% Odds of a 2027 Recession",
-   "link": "https://247wallst.com/investing/2026/12/17/ex-cisco-ceo-john-chambers-sees-up-to-40-odds-of-a-2027-recession/?.tsrc=rss"
+   "title": "Sector Update: Financial Stocks Advance Friday Afternoon",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-advance-friday-185708760.html?.tsrc=rss"
   },
   {
-   "title": "Balchunas Likens Bitcoin ETF Slump to QQQ in 2002 as Fed Rattles Stocks",
-   "link": "https://beincrypto.com/bitcoin-etf-slump-mirrors-qqq-2002/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+   "title": "Bitcoin developers unveil \"Waystone\" quantum defense plan",
+   "link": "http://videos.coindesk.com/previews/M8DWB3fl?.tsrc=rss"
   },
   {
-   "title": "Kevin O’Leary Warns Bitcoin Could ‘Easily’ Crash To $25,000 After Talks With Top Investors — Here’s What’s Spooking Them",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/kevin-o-leary-bitcoin-crash-25000-talks-top-investors-whats-spooking-them/cNddfUwRaPW?.tsrc=rss"
+   "title": "Bitcoin developer revises quantum defense, new plan dubbed Waystone",
+   "link": "https://finance.yahoo.com/video/bitcoin-developer-revises-quantum-defense-180000472.html?.tsrc=rss"
   },
   {
-   "title": "Fidelity's Timmer Says Bitcoin and Bonds Have Swapped Places in 3-Month Returns",
-   "link": "https://beincrypto.com/bitcoin-bonds-swap-places-timmer-ranking/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+   "title": "Your broker could hold Bitcoin, but not protect it like stocks",
+   "link": "https://www.thestreet.com/crypto/policy/your-broker-could-hold-bitcoin-but-not-protect-it-like-stocks?.tsrc=rss"
   },
   {
-   "title": "Rich TV: Four stocks to watch heading into 2027",
-   "link": "https://investorshub.advfn.com/market-news/article/42144/rich-tv-four-stocks-to-watch-heading-into-2027?.tsrc=rss"
+   "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+   "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach?.tsrc=rss"
   },
   {
-   "title": "Bitcoin pinned below $45k, set for weekly losses as crypto appetite remains dull",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-pinned-below-45k-set-032352764.html?.tsrc=rss"
+   "title": "Robinhood Wants AI Chatbots to Pick Up the Slack From Crypto",
+   "link": "https://finance.yahoo.com/m/ce16cd93-b9d0-3994-aabd-de0206fd7063/robinhood-wants-ai-chatbots.html?.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-18 matin",
+ "news_slot": "2026-12-18 soir",
  "errors": {},
  "equity": 200.0,
- "updated": 1797605727
+ "updated": 1797622506
 }
