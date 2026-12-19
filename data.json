@@ -9,7 +9,7 @@
   "IMAE.AS": 1797611400,
   "URTH": 1797627600,
   "VGK": 1797627600,
-  "BTC-EUR": 1797645300
+  "BTC-EUR": 1797666000
  },
  "prices": {
   "SPY": {
@@ -39,8 +39,8 @@
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 44037.8515625,
-   "t": 1797645600
+   "eur": 44126.3203125,
+   "t": 1797666300
   }
  },
  "done": {},
@@ -315,52 +315,56 @@
   [
    1797645756,
    200.0
+  ],
+  [
+   1797666441,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "Defined Outcome ETF (TAPR) Hits New 52-Week High",
-   "link": "https://finance.yahoo.com/markets/options/articles/defined-outcome-etf-tapr-hits-163400554.html?.tsrc=rss"
+   "title": "S&P 500 Sectors Look Mixed Heading Into Year-End — Here’s What Will Change That in Early 2027",
+   "link": "https://www.barchart.com/story/news/9357256/s-p-500-sectors-look-mixed-heading-into-year-end-heres-what-will-change-that-in-early-2027?.tsrc=rss"
   },
   {
-   "title": "QQQ Beat SPY In Five Years Despite 35% Fall",
-   "link": "https://www.trefis.com/stock/qqq/articles/635532/1-million-in-qqq-five-years-ago-what-is-it-worth-now-2/2026-12-18?.tsrc=rss"
+   "title": "US Stock Indices End Week Higher Amid Rebound In AI Trade— ANT, BB, MSFT, NKE In Focus",
+   "link": "https://stocktwits.com/news-articles/markets/equity/us-stock-indices-end-week-higher-amid-rebound-in-ai-trade-ant-bb-msft-nke-in-focus/cNdIQ0SRa5v?.tsrc=rss"
   },
   {
-   "title": "The Fed’s Hammack Sees “a Few More” Rate Hikes in 2027",
-   "link": "https://247wallst.com/investing/2026/12/18/the-feds-hammack-sees-a-few-more-rate-hikes-in-2027/?.tsrc=rss"
+   "title": "$140 Billion of Stock Buying Could Be Coming Before Year-End, JPMorgan Says",
+   "link": "https://247wallst.com/investing/2026/12/18/140-billion-of-stock-buying-could-be-coming-before-year-end-jpmorgan-says/?.tsrc=rss"
   },
   {
-   "title": "CleanSpark sells $372 million in bitcoin to fund Texas AI data centers",
-   "link": "https://finance.yahoo.com/video/cleanspark-sells-372-million-bitcoin-190000725.html?.tsrc=rss"
+   "title": "Bitcoin trades above $47k as custody risks reshape crypto market",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-trades-above-47k-custody-062606052.html?.tsrc=rss"
   },
   {
-   "title": "Sector Update: Financial Stocks Advance Friday Afternoon",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-advance-friday-185708760.html?.tsrc=rss"
+   "title": "Citi Slashes Strategy Price Target By More Than Half As AI Quantum Fears Weigh On Bitcoin’s 2027 Outlook",
+   "link": "https://stocktwits.com/news-articles/markets/equity/citi-slashes-strategy-price-target-by-more-than-half-as-ai-quantum-fears-weigh-on-bitcoin-s-2027-outlook/cNdIizWRa5x?.tsrc=rss"
   },
   {
-   "title": "Bitcoin developers unveil \"Waystone\" quantum defense plan",
-   "link": "http://videos.coindesk.com/previews/M8DWB3fl?.tsrc=rss"
+   "title": "Dave Portnoy Dumped His Bitcoin at a Loss Just Before the 2020-21 Bull Run — Had He Held On, It Would Be Worth $8 Million Today",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/dave-portnoy-dumped-bitcoin-loss-023004752.html?.tsrc=rss"
   },
   {
-   "title": "Bitcoin developer revises quantum defense, new plan dubbed Waystone",
-   "link": "https://finance.yahoo.com/video/bitcoin-developer-revises-quantum-defense-180000472.html?.tsrc=rss"
+   "title": "Why the Faster Ethereum Timeline Applies to One Elliptic Curve, Not Every Asset",
+   "link": "https://unchainedcrypto.com/why-the-faster-ethereum-timeline-applies-to-one-elliptic-curve-not-every-asset/?.tsrc=rss"
   },
   {
-   "title": "Your broker could hold Bitcoin, but not protect it like stocks",
-   "link": "https://www.thestreet.com/crypto/policy/your-broker-could-hold-bitcoin-but-not-protect-it-like-stocks?.tsrc=rss"
+   "title": "Weekly Wrap: Bitcoin Posts Another Losing Week",
+   "link": "https://www.cryptoprowl.com/releases/weekly-wrap-bitcoin-posts-another-losing-week-8458?.tsrc=rss"
   },
   {
-   "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
-   "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach?.tsrc=rss"
+   "title": "Bitcoin Is Having a Brutal December. What Usually Happens to BTC in January After a December Loss?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/18/bitcoin-is-having-a-brutal-december-what-usually-happens-to-btc-in-january-after-a-december-loss/?.tsrc=rss"
   },
   {
-   "title": "Robinhood Wants AI Chatbots to Pick Up the Slack From Crypto",
-   "link": "https://finance.yahoo.com/m/ce16cd93-b9d0-3994-aabd-de0206fd7063/robinhood-wants-ai-chatbots.html?.tsrc=rss"
+   "title": "Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett",
+   "link": "https://www.fool.com/investing/2026/12/18/bitcoin-crashes-because-ai-exposed-this-major-flaw-assessing-portfolio-dogs-and-lasting-lessons-from-warren-buffett/?.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-18 soir",
+ "news_slot": "2026-12-19 matin",
  "errors": {},
  "equity": 200.0,
- "updated": 1797645756
+ "updated": 1797666441
 }
