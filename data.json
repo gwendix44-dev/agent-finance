@@ -9,12 +9,12 @@
   "IMAE.AS": 1797611400,
   "URTH": 1797627600,
   "VGK": 1797627600,
-  "BTC-EUR": 1797815700
+  "BTC-EUR": 1797838200
  },
  "prices": {
   "SPY": {
    "name": "S&P 500 (SPY)",
-   "eur": 680.4733652742317,
+   "eur": 680.7642870036927,
    "t": 1797627900
   },
   "CW8.PA": {
@@ -29,18 +29,18 @@
   },
   "URTH": {
    "name": "MSCI World (URTH, US)",
-   "eur": 183.08671304869935,
+   "eur": 183.1649878290502,
    "t": 1797627900
   },
   "VGK": {
    "name": "Europe (VGK, US)",
-   "eur": 77.29101331574584,
+   "eur": 77.32405742358766,
    "t": 1797627900
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 42967.30078125,
-   "t": 1797816000
+   "eur": 43078.28125,
+   "t": 1797838500
   }
  },
  "done": {},
@@ -359,9 +359,17 @@
   [
    1797816244,
    200.0
+  ],
+  [
+   1797838779,
+   200.0
   ]
  ],
  "news": [
+  {
+   "title": "SPY Holders Pay About $687.4 Million a Year in Fees. SPYM Tracks the Same S&P 500 for Less Than a Quarter of SPY’s Rate",
+   "link": "https://247wallst.com/investing/etf/2026/12/20/spy-holders-pay-about-687-4-million-a-year-in-fees-spym-tracks-the-same-sp-500-for-less-than-a-quarter-of-spys-rate/?.tsrc=rss"
+  },
   {
    "title": "Steve Liesman Says Americans Feel Better Than Any Time Since February. Retirees With $1 Million Should Watch One Number Instead",
    "link": "https://247wallst.com/investing/2026/12/20/steve-liesman-says-americans-feel-better-than-any-time-since-february-retirees-with-1-million-should-watch-one-number-instead/?.tsrc=rss"
@@ -375,36 +383,32 @@
    "link": "https://247wallst.com/investing/2026/12/20/chip-stocks-are-the-cheapest-vs-the-market-in-30-years/?.tsrc=rss"
   },
   {
-   "title": "Paychex Pays Retirees a 4.3% Yield and Has Raised Its Dividend 164% in 10 Years. Here’s What $1,000 Became",
-   "link": "https://247wallst.com/investing/2026/12/20/paychex-pays-retirees-a-4-3-yield-and-has-raised-its-dividend-164-in-10-years-heres-what-1000-became/?.tsrc=rss"
+   "title": "Can CleanSpark (CLSK) Trade At A Premium On Sales Alone?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cleanspark-clsk-trade-premium-sales-070755502.html?.tsrc=rss"
   },
   {
-   "title": "Prediction: This 1 Vanguard ETF Will Outperform the S&P 500 for the Next Decade",
-   "link": "https://www.fool.com/investing/2026/12/20/prediction-this-1-vanguard-etf-will-outperform-the-s-and-p-500-for-the-next-decade/?.tsrc=rss"
+   "title": "Ethereum Could Keep Beating Bitcoin, Says Van De Poppe — UNI Is His ‘Straightforward’ Trade",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/altcoin-outlook-ethereum-outperforming-bitcoin-uni-straightforward-trade/cNdfzmcRa34?.tsrc=rss"
   },
   {
-   "title": "‘$100 From 1965 Is Now a Little Over 6 Million’: Wes Moss on Why Berkshire Is Beating the S&P 4-to-1 Without Buffett",
-   "link": "https://247wallst.com/personal-finance/2026/12/20/100-from-1965-is-now-a-little-over-6-million-wes-moss-on-why-berkshire-is-beating-the-sp-4-to-1-without-buffett/?.tsrc=rss"
+   "title": "Dollar Retraces Its 2018 Path, and That Year Ended With a Pullback",
+   "link": "https://beincrypto.com/dollar-index-2018-path-december-pullback/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
   },
   {
-   "title": "3 Things to Know About Twenty One Capital's Q3",
-   "link": "https://www.fool.com/earnings/takeaways/2026/12/20/twenty-one-capital-3-key-takeaways-for-long-term-investors/?.tsrc=rss"
+   "title": "Bitcoin falls below $46,000 as ETF outflows, security fears weigh",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-46-000-044044620.html?.tsrc=rss"
   },
   {
-   "title": "BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points",
-   "link": "https://beincrypto.com/bitgo-beats-coinbase-top-crypto-custodian/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+   "title": "A Suspected $4.97 Million Bridge Drain Just Sent TAC to Its Lowest Price Ever",
+   "link": "https://beincrypto.com/tac-bridge-exploit-token-record-low/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
   },
   {
-   "title": "XRP, Stellar and Chainlink Have New Financial-Market Catalysts. Which Could Gain the Most in 2027?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/20/xrp-stellar-and-chainlink-have-new-financial-market-catalysts-which-could-gain-the-most-in-2027/?.tsrc=rss"
-  },
-  {
-   "title": "How a Ledger Bug Let Attackers Derive Bitcoin Private Keys From Reused Addresses",
-   "link": "https://unchainedcrypto.com/how-a-ledger-bug-let-attackers-derive-bitcoin-private-keys-from-reused-addresses/?.tsrc=rss"
+   "title": "Michael Saylor Says Bitcoin’s Biggest Quantum Test May Be Satoshi’s Untouched $50B Fortune — Cracking His Keys Could Take 270 Years",
+   "link": "https://stocktwits.com/news-articles/markets/equity/michael-saylor-bitcoin-quantum-threat-satoshi-50-billion/cNdftA6Radq?.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-20 soir",
+ "news_slot": "2026-12-21 matin",
  "errors": {},
  "equity": 200.0,
- "updated": 1797816244
+ "updated": 1797838779
 }
