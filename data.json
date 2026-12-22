@@ -5,42 +5,42 @@
  "log": [],
  "last": {
   "SPY": 1797886800,
-  "CW8.PA": 1797870600,
-  "IMAE.AS": 1797870600,
+  "CW8.PA": 1797939156,
+  "IMAE.AS": 1797939268,
   "URTH": 1797886800,
   "VGK": 1797886800,
-  "BTC-EUR": 1797912600
+  "BTC-EUR": 1797939600
  },
  "prices": {
   "SPY": {
    "name": "S&P 500 (SPY)",
-   "eur": 684.226351723925,
+   "eur": 683.7143247766794,
    "t": 1797887100
   },
   "CW8.PA": {
    "name": "MSCI World (CW8)",
-   "eur": 709.1199951171875,
-   "t": 1797870900
+   "eur": 709.02001953125,
+   "t": 1797939456
   },
   "IMAE.AS": {
    "name": "MSCI Europe (IMAE)",
-   "eur": 105.62999725341797,
-   "t": 1797870900
+   "eur": 106.05500030517578,
+   "t": 1797939568
   },
   "URTH": {
    "name": "MSCI World (URTH, US)",
-   "eur": 184.50764406574223,
+   "eur": 184.3695715032102,
    "t": 1797887100
   },
   "VGK": {
    "name": "Europe (VGK, US)",
-   "eur": 78.14331434308694,
+   "eur": 78.08483737477093,
    "t": 1797887100
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 42882.8515625,
-   "t": 1797912900
+   "eur": 42452.03125,
+   "t": 1797939900
   }
  },
  "done": {},
@@ -375,52 +375,56 @@
   [
    1797913011,
    200.0
+  ],
+  [
+   1797940196,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "SPY Holders Pay About $687.4 Million a Year in Fees. SPYM Tracks the Same S&P 500 for Less Than a Quarter of SPY’s Rate",
-   "link": "https://247wallst.com/investing/etf/2026/12/20/spy-holders-pay-about-687-4-million-a-year-in-fees-spym-tracks-the-same-sp-500-for-less-than-a-quarter-of-spys-rate/?.tsrc=rss"
+   "title": "SDY Rose 4.3% As Stocks Fell. Crashes Were Different",
+   "link": "https://www.trefis.com/stock/sdy/articles/637342/sdy-rose-4-3-while-the-s-p-500-fell-11-6-in-2008-it-fell-as-far/2026-12-22?.tsrc=rss"
   },
   {
-   "title": "Steve Liesman Says Americans Feel Better Than Any Time Since February. Retirees With $1 Million Should Watch One Number Instead",
-   "link": "https://247wallst.com/investing/2026/12/20/steve-liesman-says-americans-feel-better-than-any-time-since-february-retirees-with-1-million-should-watch-one-number-instead/?.tsrc=rss"
+   "title": "Bitmine's Tom Lee Says the Crypto Market Sell-Off Is \"Largely Behind Us.\" Here's Why He's Right.",
+   "link": "https://www.fool.com/investing/2026/12/22/bitmine-s-tom-lee-says-the-crypto-market-sell-off-is-largely-behind-us-here-s-why-he-s-right/?.tsrc=rss"
   },
   {
-   "title": "He Moves His $1.2 Million 401(k) to Cash at 61 After a Hedge Fund Trader Sees Signs of 1929. That Billionaire Made His Fortune Doing the Opposite",
-   "link": "https://247wallst.com/personal-finance/2026/12/20/he-moves-his-1-2-million-401k-to-cash-at-61-after-a-hedge-fund-trader-sees-signs-of-1929-that-billionaire-made-his-fortune-doing-the-opposite/?.tsrc=rss"
+   "title": "Will Strategy Keep Spending More on Buybacks Than Bitcoin as BTC Trades Below $50,000?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/22/will-strategy-keep-spending-more-on-buybacks-than-bitcoin-as-btc-trades-below-50000/?.tsrc=rss"
   },
   {
-   "title": "Chip Stocks Are the Cheapest vs. the Market in 30 Years",
-   "link": "https://247wallst.com/investing/2026/12/20/chip-stocks-are-the-cheapest-vs-the-market-in-30-years/?.tsrc=rss"
+   "title": "Sam Altman wants to work with cryptographers after AI rattled Bitcoin investors",
+   "link": "https://www.thestreet.com/crypto/markets/sam-altman-wants-to-work-with-cryptographers-after-ai-rattled-bitcoin-investors?.tsrc=rss"
   },
   {
-   "title": "Can CleanSpark (CLSK) Trade At A Premium On Sales Alone?",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/cleanspark-clsk-trade-premium-sales-070755502.html?.tsrc=rss"
+   "title": "IBIT Is Half Off. Bitcoin Usually Fell Further First",
+   "link": "https://www.trefis.com/stock/ibit/articles/637346/bitcoin-at-half-off-lower-a-year-later-5-of-7-times-where-ibit-stands/2026-12-22?.tsrc=rss"
   },
   {
-   "title": "Ethereum Could Keep Beating Bitcoin, Says Van De Poppe — UNI Is His ‘Straightforward’ Trade",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/altcoin-outlook-ethereum-outperforming-bitcoin-uni-straightforward-trade/cNdfzmcRa34?.tsrc=rss"
+   "title": "Bitcoin Treasury Strategy Backfires? South Korea’s Bitmax Plans $26M BTC Exit",
+   "link": "https://www.ccn.com/news/crypto/bitmax-bitcoin-treasury-26m-btc-exit/?.tsrc=rss"
   },
   {
-   "title": "Dollar Retraces Its 2018 Path, and That Year Ended With a Pullback",
-   "link": "https://beincrypto.com/dollar-index-2018-path-december-pullback/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+   "title": "Bitcoin Faces Holiday Liquidity Squeeze As Network Fees Sink To 2020 Lows, ETF Outflows Top $900M",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-holiday-liquidity-squeeze-network-fees-sink-2020-lows-etf-outflows/cNdhfdpRa4l?.tsrc=rss"
   },
   {
-   "title": "Bitcoin falls below $46,000 as ETF outflows, security fears weigh",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-46-000-044044620.html?.tsrc=rss"
+   "title": "Michael Saylor Rejects Forced Bitcoin Migration as $255B Faces Quantum Threat",
+   "link": "https://www.ccn.com/news/crypto/michael-saylor-rejects-bitcoin-migration-255b-faces-quantum-threat/?.tsrc=rss"
   },
   {
-   "title": "A Suspected $4.97 Million Bridge Drain Just Sent TAC to Its Lowest Price Ever",
-   "link": "https://beincrypto.com/tac-bridge-exploit-token-record-low/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+   "title": "KEEL, CIFR, CORZ, GEMI, CLSK, RIOT — Keefe Bruyette Turns Cautious On Crypto Stocks, Slashes Price Targets As Quantum Fears Cloud 2027 Outlook",
+   "link": "https://stocktwits.com/news-articles/markets/equity/keel-cifr-corz-gemi-clsk-riot-keefe-bruyette-quantum-ai-btc/cNdhJltRa4X?.tsrc=rss"
   },
   {
-   "title": "Michael Saylor Says Bitcoin’s Biggest Quantum Test May Be Satoshi’s Untouched $50B Fortune — Cracking His Keys Could Take 270 Years",
-   "link": "https://stocktwits.com/news-articles/markets/equity/michael-saylor-bitcoin-quantum-threat-satoshi-50-billion/cNdftA6Radq?.tsrc=rss"
+   "title": "Bitcoin's Quantum Fix Takes 4 Steps, Grayscale Says. The Last May Be Hardest",
+   "link": "https://beincrypto.com/grayscale-bitcoin-quantum-four-steps/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-21 matin",
+ "news_slot": "2026-12-22 matin",
  "errors": {},
  "equity": 200.0,
- "updated": 1797913011
+ "updated": 1797940196
 }
