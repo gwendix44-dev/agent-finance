@@ -5,42 +5,42 @@
  "log": [],
  "last": {
   "SPY": 1797973200,
-  "CW8.PA": 1797957000,
-  "IMAE.AS": 1797957000,
+  "CW8.PA": 1798022232,
+  "IMAE.AS": 1798022183,
   "URTH": 1797973200,
   "VGK": 1797973200,
-  "BTC-EUR": 1797996600
+  "BTC-EUR": 1798022700
  },
  "prices": {
   "SPY": {
    "name": "S&P 500 (SPY)",
-   "eur": 681.4073674919578,
+   "eur": 681.9175049639657,
    "t": 1797973500
   },
   "CW8.PA": {
    "name": "MSCI World (CW8)",
-   "eur": 707.5399780273438,
-   "t": 1797957300
+   "eur": 711.489990234375,
+   "t": 1798022532
   },
   "IMAE.AS": {
    "name": "MSCI Europe (IMAE)",
-   "eur": 106.2249984741211,
-   "t": 1797957300
+   "eur": 107.06999969482422,
+   "t": 1798022483
   },
   "URTH": {
    "name": "MSCI World (URTH, US)",
-   "eur": 184.06507681465695,
+   "eur": 184.20287763315525,
    "t": 1797973500
   },
   "VGK": {
    "name": "Europe (VGK, US)",
-   "eur": 78.56709725561136,
+   "eur": 78.62591672585646,
    "t": 1797973500
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 44051.83984375,
-   "t": 1797996900
+   "eur": 44194.109375,
+   "t": 1798023000
   }
  },
  "done": {},
@@ -391,52 +391,56 @@
   [
    1797996916,
    200.0
+  ],
+  [
+   1798023197,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "SDY Rose 4.3% As Stocks Fell. Crashes Were Different",
-   "link": "https://www.trefis.com/stock/sdy/articles/637342/sdy-rose-4-3-while-the-s-p-500-fell-11-6-in-2008-it-fell-as-far/2026-12-22?.tsrc=rss"
+   "title": "S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data — NVDA, SPCX, BAC, INFQ, COHR In Focus",
+   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-on-chip-export-jitters-while-futures-gain-ahead-of-pce-data-nvda-spcx-bac-infq-cohr-in-focus/cNdKPEBRaIi?.tsrc=rss"
   },
   {
-   "title": "Bitmine's Tom Lee Says the Crypto Market Sell-Off Is \"Largely Behind Us.\" Here's Why He's Right.",
-   "link": "https://www.fool.com/investing/2026/12/22/bitmine-s-tom-lee-says-the-crypto-market-sell-off-is-largely-behind-us-here-s-why-he-s-right/?.tsrc=rss"
+   "title": "Zcash Tops $840 as Bitcoin and Crypto Rally After Anthropic Posts Cryptography Notes",
+   "link": "https://unchainedcrypto.com/zcash-tops-840-as-bitcoin-and-crypto-rally-after-anthropic-posts-cryptography-notes/?.tsrc=rss"
   },
   {
-   "title": "Will Strategy Keep Spending More on Buybacks Than Bitcoin as BTC Trades Below $50,000?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/22/will-strategy-keep-spending-more-on-buybacks-than-bitcoin-as-btc-trades-below-50000/?.tsrc=rss"
+   "title": "Bitcoin Crowd Optimism Preceded 7% Corrections in 2026 — Here’s What Analysts Found",
+   "link": "https://www.ccn.com/news/crypto/bitcoin-crowd-sentiment-price-corrections-2026/?.tsrc=rss"
   },
   {
-   "title": "Sam Altman wants to work with cryptographers after AI rattled Bitcoin investors",
-   "link": "https://www.thestreet.com/crypto/markets/sam-altman-wants-to-work-with-cryptographers-after-ai-rattled-bitcoin-investors?.tsrc=rss"
+   "title": "Trump on chip-export controls; PCE data ahead - what’s moving markets",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/trump-chip-export-controls-pce-092823125.html?.tsrc=rss"
   },
   {
-   "title": "IBIT Is Half Off. Bitcoin Usually Fell Further First",
-   "link": "https://www.trefis.com/stock/ibit/articles/637346/bitcoin-at-half-off-lower-a-year-later-5-of-7-times-where-ibit-stands/2026-12-22?.tsrc=rss"
+   "title": "Why Ethereum Could be Gaining Relative Ground on Bitcoin",
+   "link": "https://beincrypto.com/ethereum-outperforms-bitcoin-quantum-fears-etf-flows/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
   },
   {
-   "title": "Bitcoin Treasury Strategy Backfires? South Korea’s Bitmax Plans $26M BTC Exit",
-   "link": "https://www.ccn.com/news/crypto/bitmax-bitcoin-treasury-26m-btc-exit/?.tsrc=rss"
+   "title": "Bitcoin Rallies After Anthropic Research on Quantum Threat",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rallies-anthropic-research-quantum-055708069.html?.tsrc=rss"
   },
   {
-   "title": "Bitcoin Faces Holiday Liquidity Squeeze As Network Fees Sink To 2020 Lows, ETF Outflows Top $900M",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-holiday-liquidity-squeeze-network-fees-sink-2020-lows-etf-outflows/cNdhfdpRa4l?.tsrc=rss"
+   "title": "Hyperliquid ETFs Haven't Seen a Buying Streak Like This Since Launch Season",
+   "link": "https://beincrypto.com/hyperliquid-etfs-longest-inflow-streak-june/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
   },
   {
-   "title": "Michael Saylor Rejects Forced Bitcoin Migration as $255B Faces Quantum Threat",
-   "link": "https://www.ccn.com/news/crypto/michael-saylor-rejects-bitcoin-migration-255b-faces-quantum-threat/?.tsrc=rss"
+   "title": "Bitmax sells all 551.5 BTC in two days at half its cost, and its stock hits limit up again",
+   "link": "https://99bitcoins.com/news/bitmax-sells-551-5-btc-treasury-loss/?.tsrc=rss"
   },
   {
-   "title": "KEEL, CIFR, CORZ, GEMI, CLSK, RIOT — Keefe Bruyette Turns Cautious On Crypto Stocks, Slashes Price Targets As Quantum Fears Cloud 2027 Outlook",
-   "link": "https://stocktwits.com/news-articles/markets/equity/keel-cifr-corz-gemi-clsk-riot-keefe-bruyette-quantum-ai-btc/cNdhJltRa4X?.tsrc=rss"
+   "title": "Can Bitcoin Survive An AI-Dominated World? ARK’s Brett Winton Says It Could Emerge Stronger",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/ark-brett-winton-bitcoin-ai-superintelligence-cathie-wood/cNdKWHbRae2?.tsrc=rss"
   },
   {
-   "title": "Bitcoin's Quantum Fix Takes 4 Steps, Grayscale Says. The Last May Be Hardest",
-   "link": "https://beincrypto.com/grayscale-bitcoin-quantum-four-steps/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+   "title": "Wall Street Is Betting On A Big 2027 For Stocks – Mike McGlone Says Bitcoin Is Sending A Warning",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/wall-street-is-betting-on-stocks-rally-2027-mike-bitcoin-is-sending-a-warning/cNdKQ42RaIw?.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-22 matin",
+ "news_slot": "2026-12-23 matin",
  "errors": {},
  "equity": 200.0,
- "updated": 1797996916
+ "updated": 1798023197
 }
