@@ -4,18 +4,18 @@
  "trades": [],
  "log": [],
  "last": {
-  "SPY": 1798047300,
+  "SPY": 1798059600,
   "CW8.PA": 1798043400,
   "IMAE.AS": 1798043400,
-  "URTH": 1798047300,
-  "VGK": 1798047300,
-  "BTC-EUR": 1798047300
+  "URTH": 1798059600,
+  "VGK": 1798059600,
+  "BTC-EUR": 1798063800
  },
  "prices": {
   "SPY": {
    "name": "S&P 500 (SPY)",
-   "eur": 684.6564433910141,
-   "t": 1798047600
+   "eur": 687.8030697066996,
+   "t": 1798059900
   },
   "CW8.PA": {
    "name": "MSCI World (CW8)",
@@ -29,18 +29,18 @@
   },
   "URTH": {
    "name": "MSCI World (URTH, US)",
-   "eur": 185.00089278108845,
-   "t": 1798047600
+   "eur": 185.71731471722327,
+   "t": 1798059900
   },
   "VGK": {
    "name": "Europe (VGK, US)",
-   "eur": 79.04996928239133,
-   "t": 1798047600
+   "eur": 79.2653602835554,
+   "t": 1798059900
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 43980.01953125,
-   "t": 1798047600
+   "eur": 44210.58984375,
+   "t": 1798064100
   }
  },
  "done": {},
@@ -399,52 +399,56 @@
   [
    1798047806,
    200.0
+  ],
+  [
+   1798064174,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data — NVDA, SPCX, BAC, INFQ, COHR In Focus",
-   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-on-chip-export-jitters-while-futures-gain-ahead-of-pce-data-nvda-spcx-bac-infq-cohr-in-focus/cNdKPEBRaIi?.tsrc=rss"
+   "title": "IRA, Roth Or Brokerage: Which To Tap First In Retirement?",
+   "link": "https://www.trefis.com/stock/spy/articles/638136/ira-roth-or-brokerage-which-to-tap-first-in-retirement/2026-12-23?.tsrc=rss"
   },
   {
-   "title": "Zcash Tops $840 as Bitcoin and Crypto Rally After Anthropic Posts Cryptography Notes",
-   "link": "https://unchainedcrypto.com/zcash-tops-840-as-bitcoin-and-crypto-rally-after-anthropic-posts-cryptography-notes/?.tsrc=rss"
+   "title": "KB Home Stock Is Back at 2023 Prices After Earnings. Is It Time to Buy the Dip?",
+   "link": "https://247wallst.com/investing/2026/12/23/kb-home-stock-is-back-at-2023-prices-after-earnings-is-it-time-to-buy-the-dip/?.tsrc=rss"
   },
   {
-   "title": "Bitcoin Crowd Optimism Preceded 7% Corrections in 2026 — Here’s What Analysts Found",
-   "link": "https://www.ccn.com/news/crypto/bitcoin-crowd-sentiment-price-corrections-2026/?.tsrc=rss"
+   "title": "This Paint Company Turned a $1,000 Investment Into More Than $21,000 in 20 Years",
+   "link": "https://247wallst.com/investing/2026/12/23/this-paint-company-turned-a-1000-investment-into-more-than-21000-in-20-years/?.tsrc=rss"
   },
   {
-   "title": "Trump on chip-export controls; PCE data ahead - what’s moving markets",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/trump-chip-export-controls-pce-092823125.html?.tsrc=rss"
+   "title": "Peter Schiff warns Saylor’s company of bankruptcy",
+   "link": "https://www.thestreet.com/crypto/markets/peter-schiff-warns-saylors-company-of-bankruptcy?.tsrc=rss"
   },
   {
-   "title": "Why Ethereum Could be Gaining Relative Ground on Bitcoin",
-   "link": "https://beincrypto.com/ethereum-outperforms-bitcoin-quantum-fears-etf-flows/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+   "title": "Bitcoin Is Recovering. Why Is Crypto Market Sentiment Still in Extreme Fear?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/23/bitcoin-is-recovering-why-is-crypto-market-sentiment-still-in-extreme-fear/?.tsrc=rss"
   },
   {
-   "title": "Bitcoin Rallies After Anthropic Research on Quantum Threat",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rallies-anthropic-research-quantum-055708069.html?.tsrc=rss"
+   "title": "Charles Schwab Calls XRP a “Show-Me Story.” What Would Change Its View?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/23/charles-schwab-calls-xrp-a-show-me-story-what-would-change-its-view/?.tsrc=rss"
   },
   {
-   "title": "Hyperliquid ETFs Haven't Seen a Buying Streak Like This Since Launch Season",
-   "link": "https://beincrypto.com/hyperliquid-etfs-longest-inflow-streak-june/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+   "title": "Zcash co-founder says Bitcoin must adapt to quantum threat or risk going obsolete",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/zcash-co-founder-says-bitcoin-212621070.html?.tsrc=rss"
   },
   {
-   "title": "Bitmax sells all 551.5 BTC in two days at half its cost, and its stock hits limit up again",
-   "link": "https://99bitcoins.com/news/bitmax-sells-551-5-btc-treasury-loss/?.tsrc=rss"
+   "title": "Bitcoin bulls face a $9 billion options expiry on Christmas Day",
+   "link": "https://www.thestreet.com/crypto/markets/bitcoin-bulls-face-a-9-billion-options-expiry-on-christmas-day?.tsrc=rss"
   },
   {
-   "title": "Can Bitcoin Survive An AI-Dominated World? ARK’s Brett Winton Says It Could Emerge Stronger",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/ark-brett-winton-bitcoin-ai-superintelligence-cathie-wood/cNdKWHbRae2?.tsrc=rss"
+   "title": "Sector Update: Financial Stocks Advance Late Afternoon",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-advance-afternoon-210350847.html?.tsrc=rss"
   },
   {
-   "title": "Wall Street Is Betting On A Big 2027 For Stocks – Mike McGlone Says Bitcoin Is Sending A Warning",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/wall-street-is-betting-on-stocks-rally-2027-mike-bitcoin-is-sending-a-warning/cNdKQ42RaIw?.tsrc=rss"
+   "title": "Morgan Stanley names two rivals beating Bitcoin on one big threat",
+   "link": "https://www.thestreet.com/crypto/markets/morgan-stanley-names-two-rivals-beating-bitcoin-on-one-big-threat?.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-23 matin",
+ "news_slot": "2026-12-23 soir",
  "errors": {},
  "equity": 200.0,
- "updated": 1798047806
+ "updated": 1798064174
 }
