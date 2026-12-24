@@ -4,18 +4,18 @@
  "trades": [],
  "log": [],
  "last": {
-  "SPY": 1798130400,
+  "SPY": 1798135200,
   "CW8.PA": 1798117200,
   "IMAE.AS": 1798117200,
-  "URTH": 1798130400,
-  "VGK": 1798130400,
-  "BTC-EUR": 1798130400
+  "URTH": 1798135200,
+  "VGK": 1798135200,
+  "BTC-EUR": 1798148100
  },
  "prices": {
   "SPY": {
    "name": "S&P 500 (SPY)",
-   "eur": 690.3217641064684,
-   "t": 1798130700
+   "eur": 690.8991871940733,
+   "t": 1798135500
   },
   "CW8.PA": {
    "name": "MSCI World (CW8)",
@@ -29,18 +29,18 @@
   },
   "URTH": {
    "name": "MSCI World (URTH, US)",
-   "eur": 186.5462481349337,
-   "t": 1798130700
+   "eur": 186.6679307766205,
+   "t": 1798135500
   },
   "VGK": {
    "name": "Europe (VGK, US)",
-   "eur": 79.90137245506449,
-   "t": 1798130700
+   "eur": 79.95117709292043,
+   "t": 1798135500
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 46434.01171875,
-   "t": 1798130700
+   "eur": 45231.26953125,
+   "t": 1798148400
   }
  },
  "done": {},
@@ -415,52 +415,56 @@
   [
    1798130966,
    200.0
+  ],
+  [
+   1798148577,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "IRA, Roth Or Brokerage: Which To Tap First In Retirement?",
-   "link": "https://www.trefis.com/stock/spy/articles/638136/ira-roth-or-brokerage-which-to-tap-first-in-retirement/2026-12-23?.tsrc=rss"
+   "title": "Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip?",
+   "link": "https://247wallst.com/investing/2026/12/24/halliburton-stock-is-up-7-days-in-a-row-and-still-29-off-its-high-buy-the-dip/?.tsrc=rss"
   },
   {
-   "title": "Why Is Intercontinental Exchange (ICE) Accepting USDC As Futures Margin?",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/why-intercontinental-exchange-ice-accepting-080946483.html?.tsrc=rss"
+   "title": "Is 0.1 Bitcoin Enough? Here’s What a Tenth of BTC Could Be Worth in 2030",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/24/is-0-1-bitcoin-enough-heres-what-a-tenth-of-btc-could-be-worth-in-2030/?.tsrc=rss"
   },
   {
-   "title": "Coinbase Just Erased $720 Billion From Its Stablecoin Forecast. Can Bitcoin Cope?",
-   "link": "https://beincrypto.com/coinbase-stablecoin-forecast-cut-bitcoin-demand/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+   "title": "CZ: AI, quantum will kill a Bitcoin that never changes",
+   "link": "https://www.thestreet.com/crypto/markets/cz-ai-quantum-will-kill-a-bitcoin-that-never-changes?.tsrc=rss"
   },
   {
-   "title": "Worldcoin Rallies, Outpaces Bitcoin — Sam Altman’s 5 Principles For A New US AI Safety Agency And Eightco’s Massive WLD Bet Draw Attention",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/why-is-worldcoin-rising-wld-eightco-sam-altman/cNdkZB9Ra7Y?.tsrc=rss"
+   "title": "You could have predicted crypto's 2026 perfectly and still lost half your money",
+   "link": "https://finance.yahoo.com/video/could-predicted-cryptos-2026-perfectly-203000262.html?.tsrc=rss"
   },
   {
-   "title": "Bitcoin holds near $47,600 as quantum-security push expands to banks",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-holds-near-47-600-064129909.html?.tsrc=rss"
+   "title": "TeraWulf (WULF) Stock Could Be Overvalued As $5.25B AI Bond Deal Lands",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/terawulf-wulf-stock-could-overvalued-201732471.html?.tsrc=rss"
   },
   {
-   "title": "Bitcoin’s Santa Rally Faces A Hurdle – Coinbase Premium Turns Negative Again As Traders Dump At A Loss",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-santa-rally-2026-coinbase-premium-us-demand/cNdkk94Ra7m?.tsrc=rss"
+   "title": "The future is becoming bitcoin's biggest challenge",
+   "link": "https://finance.yahoo.com/video/future-becoming-bitcoins-biggest-challenge-200000781.html?.tsrc=rss"
   },
   {
-   "title": "How Rare Could Owning One Whole Bitcoin Eventually Become?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/23/how-rare-could-owning-one-whole-bitcoin-eventually-become/?.tsrc=rss"
+   "title": "Inside Russia’s $480 Million Dark Web Bitcoin Economy",
+   "link": "https://beincrypto.com/russia-dark-web-bitcoin-480-million-investigation/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
   },
   {
-   "title": "Two-thirds of crypto ETFs earn less than it costs to run them",
-   "link": "https://www.thestreet.com/crypto/investing/two-thirds-of-crypto-etfs-earn-less-than-it-costs-to-run-them?.tsrc=rss"
+   "title": "Bitcoin Whales Resume Buying as Price Battles for $50,000, While ETF Demand Lags",
+   "link": "https://www.cryptoprowl.com/releases/bitcoin-whales-resume-buying-as-price-battles-for-50000-while-etf-demand-lags-8538?.tsrc=rss"
   },
   {
-   "title": "Does Donald Trump Actually Support XRP?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/23/does-donald-trump-actually-support-xrp/?.tsrc=rss"
+   "title": "Every $1,000 Bitcoin Move Now Shifts Strategy's Holdings by $855 Million",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/every-1-000-bitcoin-move-191731522.html?.tsrc=rss"
   },
   {
-   "title": "Did Tesla Really Sell 75% of Its Bitcoin?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/23/did-tesla-really-sell-75-of-its-bitcoin/?.tsrc=rss"
+   "title": "Coinbase Stock Climbs Past $100, but Nearly Half Its Revenue Isn't Trading",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/coinbase-stock-climbs-past-100-191716458.html?.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-24 matin",
+ "news_slot": "2026-12-24 soir",
  "errors": {},
  "equity": 200.0,
- "updated": 1798130966
+ "updated": 1798148577
 }
