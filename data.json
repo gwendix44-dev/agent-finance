@@ -9,7 +9,7 @@
   "IMAE.AS": 1798117200,
   "URTH": 1798135200,
   "VGK": 1798135200,
-  "BTC-EUR": 1798214100
+  "BTC-EUR": 1798233000
  },
  "prices": {
   "SPY": {
@@ -39,8 +39,8 @@
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 46244.890625,
-   "t": 1798214400
+   "eur": 46256.109375,
+   "t": 1798233300
   }
  },
  "done": {},
@@ -431,52 +431,56 @@
   [
    1798214409,
    200.0
+  ],
+  [
+   1798233385,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus",
-   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH?.tsrc=rss"
+   "title": "5 Stocks That Historically Rally After Christmas",
+   "link": "https://beincrypto.com/5-stocks-post-christmas-rally-2027-outlook/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
   },
   {
-   "title": "The Best ETF to Give a Grandchild for Christmas: VT Owns 10,206 Stocks Worldwide for 0.06%",
-   "link": "https://247wallst.com/investing/etf/2026/12/24/the-best-etf-to-give-a-grandchild-for-christmas-vt-owns-10206-stocks-worldwide-for-0-06/?.tsrc=rss"
+   "title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
+   "link": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/?.tsrc=rss"
   },
   {
-   "title": "Bitcoin Has Never Done This Before. Could This Be the Biggest \"Buy\" Signal Ever?",
-   "link": "https://www.fool.com/investing/2026/12/25/bitcoin-has-never-done-this-before-could-this-be-the-biggest-buy-signal-ever/?.tsrc=rss"
+   "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+   "link": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/?.tsrc=rss"
   },
   {
-   "title": "Bitcoin nears $50k as crypto extends Christmas rebound",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-nears-50k-crypto-extends-080318114.html?.tsrc=rss"
+   "title": "They Quit Work at 38 in 1991 With $500,000. Thirty Years of Retirement Later, They Still Had About $1 Million",
+   "link": "https://247wallst.com/personal-finance/2026/12/25/they-quit-work-at-38-in-1991-with-500000-thirty-years-of-retirement-later-they-still-had-about-1-million/?.tsrc=rss"
   },
   {
-   "title": "Bitcoin Reclaims $50,000 in Long-Awaited Santa Rally: Is $56,000 Next?",
-   "link": "https://beincrypto.com/bitcoin-price-santa-rally-50000/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+   "title": "Buy the Dip? Lam Research Is 59% Off Its High at 15 Times Forward Earnings",
+   "link": "https://247wallst.com/investing/2026/12/25/buy-the-dip-lam-research-is-59-off-its-high-at-15-times-forward-earnings/?.tsrc=rss"
   },
   {
-   "title": "Bitcoin Is About to Do Something It Has Never Done. Can 2027 Fix It?",
-   "link": "https://beincrypto.com/bitcoin-price-breaking-yearly-pattern/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+   "title": "Two-Thirds of US Crypto ETFs Earn Too Little to Break Even",
+   "link": "https://www.cryptoprowl.com/releases/two-thirds-of-us-crypto-etfs-earn-too-little-to-break-even-8542?.tsrc=rss"
   },
   {
-   "title": "1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen",
-   "link": "https://www.fool.com/investing/2026/12/24/1-top-cryptocurrency-to-buy-with-roughly-130-upside-over-the-next-year-according-to-td-cowen/?.tsrc=rss"
+   "title": "Metaplanet’s Major Shareholder Cuts Stake Below 10% after Selling 18.8M Shares",
+   "link": "https://www.cryptoprowl.com/releases/metaplanets-major-shareholder-cuts-stake-below-10-after-selling-188m-shares-8541?.tsrc=rss"
   },
   {
-   "title": "What Happens to Bitcoin After a Long Dollar Index Streak Ends?",
-   "link": "https://beincrypto.com/dollar-index-streak-ends-bitcoin-history/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+   "title": "China Moves to Expand Bitcoin Mining Ban to Hardware Makers, Repair Firms",
+   "link": "https://www.cryptoprowl.com/releases/china-moves-to-expand-bitcoin-mining-ban-to-hardware-makers-repair-firms-8540?.tsrc=rss"
   },
   {
-   "title": "Bitcoin’s Worst Nightmare: Satoshi’s Return and a $52 Billion Paradox",
-   "link": "https://beincrypto.com/satoshi-bitcoin-52-billion-paradox/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+   "title": "'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls",
+   "link": "https://www.fool.com/investing/2026/12/25/shark-tank-star-kevin-o-leary-just-issued-a-blunt-warning-to-the-bitcoin-bulls/?.tsrc=rss"
   },
   {
-   "title": "How Two Bitcoin Address Types Could Revive the Fight Over Satoshi’s Coins",
-   "link": "https://unchainedcrypto.com/how-two-bitcoin-address-types-could-revive-the-fight-over-satoshis-coins/?.tsrc=rss"
+   "title": "Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/25/bitcoin-has-lost-nearly-half-its-value-in-2026-what-could-2027-look-like/?.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-25 matin",
+ "news_slot": "2026-12-25 soir",
  "errors": {},
  "equity": 200.0,
- "updated": 1798214409
+ "updated": 1798233385
 }
