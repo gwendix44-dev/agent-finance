@@ -9,12 +9,12 @@
   "IMAE.AS": 1798117200,
   "URTH": 1798135200,
   "VGK": 1798135200,
-  "BTC-EUR": 1798163100
+  "BTC-EUR": 1798187700
  },
  "prices": {
   "SPY": {
    "name": "S&P 500 (SPY)",
-   "eur": 691.2691275800237,
+   "eur": 690.3813823842668,
    "t": 1798135500
   },
   "CW8.PA": {
@@ -29,18 +29,18 @@
   },
   "URTH": {
    "name": "MSCI World (URTH, US)",
-   "eur": 186.7678816922331,
+   "eur": 186.52802968224327,
    "t": 1798135500
   },
   "VGK": {
    "name": "Europe (VGK, US)",
-   "eur": 79.99398676741296,
+   "eur": 79.89125647813935,
    "t": 1798135500
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 46210.6484375,
-   "t": 1798163400
+   "eur": 46540.37109375,
+   "t": 1798188000
   }
  },
  "done": {},
@@ -423,52 +423,56 @@
   [
    1798163694,
    200.0
+  ],
+  [
+   1798188148,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip?",
-   "link": "https://247wallst.com/investing/2026/12/24/halliburton-stock-is-up-7-days-in-a-row-and-still-29-off-its-high-buy-the-dip/?.tsrc=rss"
+   "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus",
+   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH?.tsrc=rss"
   },
   {
-   "title": "Is 0.1 Bitcoin Enough? Here’s What a Tenth of BTC Could Be Worth in 2030",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/24/is-0-1-bitcoin-enough-heres-what-a-tenth-of-btc-could-be-worth-in-2030/?.tsrc=rss"
+   "title": "The Best ETF to Give a Grandchild for Christmas: VT Owns 10,206 Stocks Worldwide for 0.06%",
+   "link": "https://247wallst.com/investing/etf/2026/12/24/the-best-etf-to-give-a-grandchild-for-christmas-vt-owns-10206-stocks-worldwide-for-0-06/?.tsrc=rss"
   },
   {
-   "title": "CZ: AI, quantum will kill a Bitcoin that never changes",
-   "link": "https://www.thestreet.com/crypto/markets/cz-ai-quantum-will-kill-a-bitcoin-that-never-changes?.tsrc=rss"
+   "title": "Bitcoin Has Never Done This Before. Could This Be the Biggest \"Buy\" Signal Ever?",
+   "link": "https://www.fool.com/investing/2026/12/25/bitcoin-has-never-done-this-before-could-this-be-the-biggest-buy-signal-ever/?.tsrc=rss"
   },
   {
-   "title": "You could have predicted crypto's 2026 perfectly and still lost half your money",
-   "link": "https://finance.yahoo.com/video/could-predicted-cryptos-2026-perfectly-203000262.html?.tsrc=rss"
+   "title": "Bitcoin nears $50k as crypto extends Christmas rebound",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-nears-50k-crypto-extends-080318114.html?.tsrc=rss"
   },
   {
-   "title": "TeraWulf (WULF) Stock Could Be Overvalued As $5.25B AI Bond Deal Lands",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/terawulf-wulf-stock-could-overvalued-201732471.html?.tsrc=rss"
+   "title": "Bitcoin Reclaims $50,000 in Long-Awaited Santa Rally: Is $56,000 Next?",
+   "link": "https://beincrypto.com/bitcoin-price-santa-rally-50000/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
   },
   {
-   "title": "The future is becoming bitcoin's biggest challenge",
-   "link": "https://finance.yahoo.com/video/future-becoming-bitcoins-biggest-challenge-200000781.html?.tsrc=rss"
+   "title": "Bitcoin Is About to Do Something It Has Never Done. Can 2027 Fix It?",
+   "link": "https://beincrypto.com/bitcoin-price-breaking-yearly-pattern/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
   },
   {
-   "title": "Inside Russia’s $480 Million Dark Web Bitcoin Economy",
-   "link": "https://beincrypto.com/russia-dark-web-bitcoin-480-million-investigation/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+   "title": "1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen",
+   "link": "https://www.fool.com/investing/2026/12/24/1-top-cryptocurrency-to-buy-with-roughly-130-upside-over-the-next-year-according-to-td-cowen/?.tsrc=rss"
   },
   {
-   "title": "Bitcoin Whales Resume Buying as Price Battles for $50,000, While ETF Demand Lags",
-   "link": "https://www.cryptoprowl.com/releases/bitcoin-whales-resume-buying-as-price-battles-for-50000-while-etf-demand-lags-8538?.tsrc=rss"
+   "title": "What Happens to Bitcoin After a Long Dollar Index Streak Ends?",
+   "link": "https://beincrypto.com/dollar-index-streak-ends-bitcoin-history/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
   },
   {
-   "title": "Every $1,000 Bitcoin Move Now Shifts Strategy's Holdings by $855 Million",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/every-1-000-bitcoin-move-191731522.html?.tsrc=rss"
+   "title": "Bitcoin’s Worst Nightmare: Satoshi’s Return and a $52 Billion Paradox",
+   "link": "https://beincrypto.com/satoshi-bitcoin-52-billion-paradox/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
   },
   {
-   "title": "Coinbase Stock Climbs Past $100, but Nearly Half Its Revenue Isn't Trading",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/coinbase-stock-climbs-past-100-191716458.html?.tsrc=rss"
+   "title": "How Two Bitcoin Address Types Could Revive the Fight Over Satoshi’s Coins",
+   "link": "https://unchainedcrypto.com/how-two-bitcoin-address-types-could-revive-the-fight-over-satoshis-coins/?.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-24 soir",
+ "news_slot": "2026-12-25 matin",
  "errors": {},
  "equity": 200.0,
- "updated": 1798163694
+ "updated": 1798188148
 }
