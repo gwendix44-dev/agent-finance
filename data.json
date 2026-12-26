@@ -9,7 +9,7 @@
   "IMAE.AS": 1798117200,
   "URTH": 1798135200,
   "VGK": 1798135200,
-  "BTC-EUR": 1798247700
+  "BTC-EUR": 1798270200
  },
  "prices": {
   "SPY": {
@@ -39,8 +39,8 @@
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 46662.28125,
-   "t": 1798248000
+   "eur": 45806.71875,
+   "t": 1798270500
   }
  },
  "done": {},
@@ -439,12 +439,20 @@
   [
    1798248165,
    200.0
+  ],
+  [
+   1798270543,
+   200.0
   ]
  ],
  "news": [
   {
    "title": "5 Stocks That Historically Rally After Christmas",
    "link": "https://beincrypto.com/5-stocks-post-christmas-rally-2027-outlook/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+  },
+  {
+   "title": "Harry Markowitz Would Win a Nobel Prize for the Math of Investing. For His Own Retirement Account, He Skipped the Math and Split It 50/50",
+   "link": "https://247wallst.com/personal-finance/2026/12/25/harry-markowitz-would-win-a-nobel-prize-for-the-math-of-investing-for-his-own-retirement-account-he-skipped-the-math-and-split-it-50-50/?.tsrc=rss"
   },
   {
    "title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
@@ -463,6 +471,10 @@
    "link": "https://247wallst.com/investing/2026/12/25/buy-the-dip-lam-research-is-59-off-its-high-at-15-times-forward-earnings/?.tsrc=rss"
   },
   {
+   "title": "Is ‘Cryptography War Mode’ the Wrong Way to Warn Crypto Users About AI Attacks?",
+   "link": "https://unchainedcrypto.com/is-cryptography-war-mode-the-wrong-way-to-warn-crypto-users-about-ai-attacks/?.tsrc=rss"
+  },
+  {
    "title": "Two-Thirds of US Crypto ETFs Earn Too Little to Break Even",
    "link": "https://www.cryptoprowl.com/releases/two-thirds-of-us-crypto-etfs-earn-too-little-to-break-even-8542?.tsrc=rss"
   },
@@ -473,18 +485,10 @@
   {
    "title": "China Moves to Expand Bitcoin Mining Ban to Hardware Makers, Repair Firms",
    "link": "https://www.cryptoprowl.com/releases/china-moves-to-expand-bitcoin-mining-ban-to-hardware-makers-repair-firms-8540?.tsrc=rss"
-  },
-  {
-   "title": "'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls",
-   "link": "https://www.fool.com/investing/2026/12/25/shark-tank-star-kevin-o-leary-just-issued-a-blunt-warning-to-the-bitcoin-bulls/?.tsrc=rss"
-  },
-  {
-   "title": "Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/25/bitcoin-has-lost-nearly-half-its-value-in-2026-what-could-2027-look-like/?.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-25 soir",
+ "news_slot": "2026-12-26 matin",
  "errors": {},
  "equity": 200.0,
- "updated": 1798248165
+ "updated": 1798270543
 }
