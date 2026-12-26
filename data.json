@@ -9,7 +9,7 @@
   "IMAE.AS": 1798117200,
   "URTH": 1798135200,
   "VGK": 1798135200,
-  "BTC-EUR": 1798294800
+  "BTC-EUR": 1798311300
  },
  "prices": {
   "SPY": {
@@ -39,8 +39,8 @@
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 46090.0,
-   "t": 1798295100
+   "eur": 46344.859375,
+   "t": 1798311600
   }
  },
  "done": {},
@@ -447,52 +447,56 @@
   [
    1798295212,
    200.0
+  ],
+  [
+   1798311711,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "5 Stocks That Historically Rally After Christmas",
-   "link": "https://beincrypto.com/5-stocks-post-christmas-rally-2027-outlook/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+   "title": "Regional Bank Stocks Just Hit Their Weakest Point vs. the S&P 500 in KRE’s 20-Year History",
+   "link": "https://247wallst.com/investing/2026/12/26/regional-bank-stocks-just-hit-their-weakest-point-vs-the-sp-500-in-kres-20-year-history/?.tsrc=rss"
   },
   {
-   "title": "Harry Markowitz Would Win a Nobel Prize for the Math of Investing. For His Own Retirement Account, He Skipped the Math and Split It 50/50",
-   "link": "https://247wallst.com/personal-finance/2026/12/25/harry-markowitz-would-win-a-nobel-prize-for-the-math-of-investing-for-his-own-retirement-account-he-skipped-the-math-and-split-it-50-50/?.tsrc=rss"
+   "title": "41% of S&P 500 Stocks Couldn’t Beat Treasury Bills This Year",
+   "link": "https://247wallst.com/investing/2026/12/26/41-of-sp-500-stocks-couldnt-beat-treasury-bills-this-year/?.tsrc=rss"
   },
   {
-   "title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
-   "link": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/?.tsrc=rss"
+   "title": "Wall Street Loves Disney Again. History Shows What Happens After Blockbuster Rallies.",
+   "link": "https://247wallst.com/investing/2026/12/26/wall-street-loves-disney-again-history-shows-what-happens-after-blockbuster-rallies/?.tsrc=rss"
   },
   {
-   "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
-   "link": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/?.tsrc=rss"
+   "title": "Nvidia Is Down 24% and the Rest of the S&P 500 Is Finally Winning",
+   "link": "https://247wallst.com/investing/2026/12/26/nvidia-is-down-24-and-the-rest-of-the-sp-500-is-finally-winning/?.tsrc=rss"
   },
   {
-   "title": "They Quit Work at 38 in 1991 With $500,000. Thirty Years of Retirement Later, They Still Had About $1 Million",
-   "link": "https://247wallst.com/personal-finance/2026/12/25/they-quit-work-at-38-in-1991-with-500000-thirty-years-of-retirement-later-they-still-had-about-1-million/?.tsrc=rss"
+   "title": "China plans another drastic Bitcoin move after 5 years",
+   "link": "https://www.thestreet.com/crypto/markets/china-plans-another-drastic-bitcoin-move-after-5-years?.tsrc=rss"
   },
   {
-   "title": "Buy the Dip? Lam Research Is 59% Off Its High at 15 Times Forward Earnings",
-   "link": "https://247wallst.com/investing/2026/12/25/buy-the-dip-lam-research-is-59-off-its-high-at-15-times-forward-earnings/?.tsrc=rss"
+   "title": "Has Holding Ethereum Instead of Bitcoin Been Worth the Extra Risk?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/26/has-holding-ethereum-instead-of-bitcoin-been-worth-the-extra-risk/?.tsrc=rss"
   },
   {
-   "title": "Is ‘Cryptography War Mode’ the Wrong Way to Warn Crypto Users About AI Attacks?",
-   "link": "https://unchainedcrypto.com/is-cryptography-war-mode-the-wrong-way-to-warn-crypto-users-about-ai-attacks/?.tsrc=rss"
+   "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+   "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below?.tsrc=rss"
   },
   {
-   "title": "Two-Thirds of US Crypto ETFs Earn Too Little to Break Even",
-   "link": "https://www.cryptoprowl.com/releases/two-thirds-of-us-crypto-etfs-earn-too-little-to-break-even-8542?.tsrc=rss"
+   "title": "Analysts See 69% Upside for Coinbase Stock by 2027",
+   "link": "https://247wallst.com/investing/2026/12/26/analysts-see-69-upside-for-coinbase-stock-by-2027/?.tsrc=rss"
   },
   {
-   "title": "Metaplanet’s Major Shareholder Cuts Stake Below 10% after Selling 18.8M Shares",
-   "link": "https://www.cryptoprowl.com/releases/metaplanets-major-shareholder-cuts-stake-below-10-after-selling-188m-shares-8541?.tsrc=rss"
+   "title": "US spot bitcoin ETFs head for first year of net outflows after $7.45 billion exit",
+   "link": "https://cryptonews.com/news/us-spot-bitcoin-etfs-first-annual-net-outflow-2026/?.tsrc=rss"
   },
   {
-   "title": "China Moves to Expand Bitcoin Mining Ban to Hardware Makers, Repair Firms",
-   "link": "https://www.cryptoprowl.com/releases/china-moves-to-expand-bitcoin-mining-ban-to-hardware-makers-repair-firms-8540?.tsrc=rss"
+   "title": "How Reliable Is Bitcoin Options Max Pain for Predicting BTC’s Price?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/26/how-reliable-is-bitcoin-options-max-pain-for-predicting-btcs-price/?.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-26 matin",
+ "news_slot": "2026-12-26 soir",
  "errors": {},
  "equity": 200.0,
- "updated": 1798295212
+ "updated": 1798311711
 }
