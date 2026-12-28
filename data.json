@@ -4,43 +4,43 @@
  "trades": [],
  "log": [],
  "last": {
-  "SPY": 1798135200,
-  "CW8.PA": 1798459009,
-  "IMAE.AS": 1798459318,
-  "URTH": 1798135200,
-  "VGK": 1798135200,
-  "BTC-EUR": 1798459800
+  "SPY": 1798491600,
+  "CW8.PA": 1798475400,
+  "IMAE.AS": 1798475400,
+  "URTH": 1798491600,
+  "VGK": 1798491600,
+  "BTC-EUR": 1798497600
  },
  "prices": {
   "SPY": {
    "name": "S&P 500 (SPY)",
-   "eur": 693.1185949216509,
-   "t": 1798135500
+   "eur": 691.8278673944287,
+   "t": 1798491900
   },
   "CW8.PA": {
    "name": "MSCI World (CW8)",
-   "eur": 716.9600219726562,
-   "t": 1798459309
+   "eur": 719.02001953125,
+   "t": 1798475700
   },
   "IMAE.AS": {
    "name": "MSCI Europe (IMAE)",
-   "eur": 107.625,
-   "t": 1798459618
+   "eur": 108.27999877929688,
+   "t": 1798475700
   },
   "URTH": {
    "name": "MSCI World (URTH, US)",
-   "eur": 187.26757288900896,
-   "t": 1798135500
+   "eur": 186.74986508277436,
+   "t": 1798491900
   },
   "VGK": {
    "name": "Europe (VGK, US)",
-   "eur": 80.20800799322818,
-   "t": 1798135500
+   "eur": 79.82557114958857,
+   "t": 1798491900
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 45139.4296875,
-   "t": 1798460100
+   "eur": 45593.41015625,
+   "t": 1798497900
   }
  },
  "done": {},
@@ -483,52 +483,56 @@
   [
    1798460254,
    200.0
+  ],
+  [
+   1798497953,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "Retail Therapy: Consumer ETFs Diverge As EVGO, GM And Albertsons Rally — ELF, HAS And SIG Drag",
-   "link": "https://stocktwits.com/news-articles/markets/equity/retail-therapy-consumer-etf-diverge-evgo-gm-albertsons-rally-elf-has-sig-stocks-drag/cNdMiHGRa9S?.tsrc=rss"
+   "title": "Home Depot or Lowe’s? $1,000 in the Smaller Rival Came Out More Than $300 Ahead Over the Past Decade",
+   "link": "https://247wallst.com/investing/2026/12/28/home-depot-or-lowes-1000-in-the-smaller-rival-came-out-more-than-300-ahead-over-the-past-decade/?.tsrc=rss"
   },
   {
-   "title": "US launches 'precision strike' against Cuba, stock futures fall",
-   "link": "https://finance.yahoo.com/markets/article/us-launches-precision-strike-against-cuba-stock-futures-fall-121307193.html?.tsrc=rss"
+   "title": "What Does The Cuba Strike Mean For Stocks In 7 Days? In 5 Years?",
+   "link": "https://www.trefis.com/stock/spy/articles/639233/what-does-the-cuba-strike-mean-for-stocks-in-7-days-in-5-years/2026-12-28?.tsrc=rss"
   },
   {
-   "title": "Wall Street Futures Decline Premarket Monday as US Strike on Cuba Fuels Geopolitical Tensions",
-   "link": "https://finance.yahoo.com/markets/articles/wall-street-futures-decline-premarket-120022997.html?.tsrc=rss"
+   "title": "Retired With $1 Million? What The Cuba Strike Could Do To Your Savings",
+   "link": "https://www.trefis.com/stock/spy/articles/639222/retired-with-1-million-what-the-cuba-strike-could-do-to-your-savings/2026-12-28?.tsrc=rss"
   },
   {
-   "title": "Bitcoin Falls Below $48K After Trump Announces US Strike on Cuba — How Low Can It Go?",
-   "link": "https://www.ccn.com/news/crypto/bitcoin-falls-below-trump-announces-us-strike-cuba-low-go/?.tsrc=rss"
+   "title": "US Attacks Cuba: 5 Things Investors Must Know",
+   "link": "https://www.trefis.com/stock/rcl/articles/638817/us-attacks-cuba-5-things-investors-must-know/2026-12-28?.tsrc=rss"
   },
   {
-   "title": "$1.66 Billion Bitcoin Transfer Tied to Mt. Gox Shows No Sign of a Sale So Far",
-   "link": "https://unchainedcrypto.com/1-66-billion-bitcoin-transfer-tied-to-mt-gox-shows-no-sign-of-a-sale-so-far/?.tsrc=rss"
+   "title": "Underdog coin outperforms Bitcoin in 2026",
+   "link": "https://www.thestreet.com/crypto/markets/underdog-coin-outperforms-bitcoin-in-2026?.tsrc=rss"
   },
   {
-   "title": "Down 45% for the Year, Is Bitcoin a Buy Right Now?",
-   "link": "https://www.fool.com/investing/2026/12/28/down-45-for-the-year-is-bitcoin-a-buy-right-now/?.tsrc=rss"
+   "title": "Stock Market Today, Dec. 28: Stocks Slip as Tensions with Cuba and New AI Chip Export Curbs Weigh on Tech",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/?.tsrc=rss"
   },
   {
-   "title": "Bitcoin Fell Nearly 4% Last Time America Rescued the Yen, and That Level Is Close",
-   "link": "https://beincrypto.com/bitcoin-fell-america-rescued-yen/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+   "title": "If the Crypto Market Doubles in Value, What Could XRP, Bitcoin and Ethereum Be Worth?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/28/if-the-crypto-market-doubles-in-value-what-could-xrp-bitcoin-and-ethereum-be-worth/?.tsrc=rss"
   },
   {
-   "title": "Coinbase, Robinhood And Circle Stocks Give Back Christmas Gains As Bitcoin Slides Below $50K Amid US Strikes On Cuba",
-   "link": "https://stocktwits.com/news-articles/markets/equity/bitcoin-stocks-erase-christmas-gains-50k-us-strikes-cuba/cNdM0NORa9m?.tsrc=rss"
+   "title": "Economist who called 2008 crash says 'ride Bitcoin down to zero'",
+   "link": "https://www.thestreet.com/crypto/markets/economist-who-called-2008-crash-says-ride-bitcoin-down-to-zero?.tsrc=rss"
   },
   {
-   "title": "Should You Buy Bitcoin While It's Under $50,000?",
-   "link": "https://www.fool.com/investing/2026/12/28/should-you-buy-bitcoin-while-it-s-under-usd50-000/?.tsrc=rss"
+   "title": "Sector Update: Financial Stocks Edge Lower Late Afternoon",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-edge-lower-205737325.html?.tsrc=rss"
   },
   {
-   "title": "Is Mt. Gox About to Dump Its Bitcoin? Where the 34,358 BTC Went",
-   "link": "https://beincrypto.com/mt-gox-bitcoin-transfer-new-wallets/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+   "title": "Bitcoin Mining Difficulty Drops 5.9%, Set for First Annual Decline Since 2009",
+   "link": "https://www.cryptoprowl.com/releases/bitcoin-mining-difficulty-drops-59-set-for-first-annual-decline-since-2009-8548?.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-28 matin",
+ "news_slot": "2026-12-28 soir",
  "errors": {},
  "equity": 200.0,
- "updated": 1798460254
+ "updated": 1798497953
 }
