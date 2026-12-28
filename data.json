@@ -5,42 +5,42 @@
  "log": [],
  "last": {
   "SPY": 1798135200,
-  "CW8.PA": 1798117200,
-  "IMAE.AS": 1798117200,
+  "CW8.PA": 1798459009,
+  "IMAE.AS": 1798459318,
   "URTH": 1798135200,
   "VGK": 1798135200,
-  "BTC-EUR": 1798428000
+  "BTC-EUR": 1798459800
  },
  "prices": {
   "SPY": {
    "name": "S&P 500 (SPY)",
-   "eur": 692.0088863246921,
+   "eur": 693.1185949216509,
    "t": 1798135500
   },
   "CW8.PA": {
    "name": "MSCI World (CW8)",
-   "eur": 717.2100219726562,
-   "t": 1798117500
+   "eur": 716.9600219726562,
+   "t": 1798459309
   },
   "IMAE.AS": {
    "name": "MSCI Europe (IMAE)",
-   "eur": 107.88999938964844,
-   "t": 1798117500
+   "eur": 107.625,
+   "t": 1798459618
   },
   "URTH": {
    "name": "MSCI World (URTH, US)",
-   "eur": 186.96775055400144,
+   "eur": 187.26757288900896,
    "t": 1798135500
   },
   "VGK": {
    "name": "Europe (VGK, US)",
-   "eur": 80.07959199534966,
+   "eur": 80.20800799322818,
    "t": 1798135500
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 45433.6015625,
-   "t": 1798428300
+   "eur": 45139.4296875,
+   "t": 1798460100
   }
  },
  "done": {},
@@ -479,52 +479,56 @@
   [
    1798428466,
    200.0
+  ],
+  [
+   1798460254,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "If a Recession Is Coming, History Says This Is the Single Best Investing Move to Make Right Now",
-   "link": "https://www.fool.com/investing/2026/12/26/if-a-recession-is-coming-history-says-this-is-the-single-best-investing-move-to-make-right-now/?.tsrc=rss"
+   "title": "Retail Therapy: Consumer ETFs Diverge As EVGO, GM And Albertsons Rally — ELF, HAS And SIG Drag",
+   "link": "https://stocktwits.com/news-articles/markets/equity/retail-therapy-consumer-etf-diverge-evgo-gm-albertsons-rally-elf-has-sig-stocks-drag/cNdMiHGRa9S?.tsrc=rss"
   },
   {
-   "title": "Greg Abel’s First Year Running Berkshire Hathaway Has Turned $1,000 Into More Than $1,100, Well Ahead of the S&P 500",
-   "link": "https://247wallst.com/investing/2026/12/27/greg-abels-first-year-running-berkshire-hathaway-has-turned-1000-into-more-than-1100-well-ahead-of-the-sp-500/?.tsrc=rss"
+   "title": "US launches 'precision strike' against Cuba, stock futures fall",
+   "link": "https://finance.yahoo.com/markets/article/us-launches-precision-strike-against-cuba-stock-futures-fall-121307193.html?.tsrc=rss"
   },
   {
-   "title": "Jim Cramer Says Reinvesting Dividends Is Where ‘Some Big Money Can Be Made’",
-   "link": "https://247wallst.com/investing/2026/12/27/jim-cramer-says-reinvesting-dividends-is-where-some-big-money-can-be-made/?.tsrc=rss"
+   "title": "Wall Street Futures Decline Premarket Monday as US Strike on Cuba Fuels Geopolitical Tensions",
+   "link": "https://finance.yahoo.com/markets/articles/wall-street-futures-decline-premarket-120022997.html?.tsrc=rss"
   },
   {
-   "title": "He Lets an AI Chatbot Talk Him Into Moving His $900,000 401(k) to Cash. Two Years Later He’s $130,000 Behind and Still Waiting for the Market Crash",
-   "link": "https://247wallst.com/personal-finance/2026/12/27/he-lets-an-ai-chatbot-talk-him-into-moving-his-900000-401k-to-cash-two-years-later-hes-130000-behind-and-still-waiting-for-the-market-crash/?.tsrc=rss"
+   "title": "Bitcoin Falls Below $48K After Trump Announces US Strike on Cuba — How Low Can It Go?",
+   "link": "https://www.ccn.com/news/crypto/bitcoin-falls-below-trump-announces-us-strike-cuba-low-go/?.tsrc=rss"
   },
   {
-   "title": "XRP could post worst-ever Q4 loss",
-   "link": "https://www.thestreet.com/crypto/markets/xrp-could-post-worst-ever-q4-loss?.tsrc=rss"
+   "title": "$1.66 Billion Bitcoin Transfer Tied to Mt. Gox Shows No Sign of a Sale So Far",
+   "link": "https://unchainedcrypto.com/1-66-billion-bitcoin-transfer-tied-to-mt-gox-shows-no-sign-of-a-sale-so-far/?.tsrc=rss"
   },
   {
-   "title": "Trump's index-style stocks won as his namesake brand lost $3 billion: Chart of the Day",
-   "link": "https://finance.yahoo.com/markets/article/trumps-index-style-stocks-won-as-his-namesake-brand-lost-3-billion-chart-of-the-day-140000459.html?.tsrc=rss"
+   "title": "Down 45% for the Year, Is Bitcoin a Buy Right Now?",
+   "link": "https://www.fool.com/investing/2026/12/28/down-45-for-the-year-is-bitcoin-a-buy-right-now/?.tsrc=rss"
   },
   {
-   "title": "Bit Digital Q3: What Investors Should Know",
-   "link": "https://www.fool.com/earnings/takeaways/2026/12/27/bit-digital-3-key-takeaways-for-long-term-investors/?.tsrc=rss"
+   "title": "Bitcoin Fell Nearly 4% Last Time America Rescued the Yen, and That Level Is Close",
+   "link": "https://beincrypto.com/bitcoin-fell-america-rescued-yen/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
   },
   {
-   "title": "Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/27/bitcoin-is-down-nearly-19-in-a-month-why-are-ethereum-and-dogecoin-holding-up-better-than-btc/?.tsrc=rss"
+   "title": "Coinbase, Robinhood And Circle Stocks Give Back Christmas Gains As Bitcoin Slides Below $50K Amid US Strikes On Cuba",
+   "link": "https://stocktwits.com/news-articles/markets/equity/bitcoin-stocks-erase-christmas-gains-50k-us-strikes-cuba/cNdM0NORa9m?.tsrc=rss"
   },
   {
-   "title": "Bitcoin Was A Smoother Ride Than Chip Stocks For Nearly Half Of 2026 — But Chips Made The Money",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-was-a-smoother-ride-than-chip-stocks-for-nearly-half-of-2026-but-chips-made-the-money/cNdAgQbRaBs?.tsrc=rss"
+   "title": "Should You Buy Bitcoin While It's Under $50,000?",
+   "link": "https://www.fool.com/investing/2026/12/28/should-you-buy-bitcoin-while-it-s-under-usd50-000/?.tsrc=rss"
   },
   {
-   "title": "US M2 Money Supply Hits Record $23.6 Trillion. Will It Move Bitcoin?",
-   "link": "https://beincrypto.com/us-m2-record-bitcoin-price-impact/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+   "title": "Is Mt. Gox About to Dump Its Bitcoin? Where the 34,358 BTC Went",
+   "link": "https://beincrypto.com/mt-gox-bitcoin-transfer-new-wallets/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-27 soir",
+ "news_slot": "2026-12-28 matin",
  "errors": {},
  "equity": 200.0,
- "updated": 1798428466
+ "updated": 1798460254
 }
