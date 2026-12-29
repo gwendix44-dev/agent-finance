@@ -5,11 +5,11 @@
  "log": [],
  "last": {
   "SPY": 1798491600,
-  "CW8.PA": 1798475400,
-  "IMAE.AS": 1798475400,
+  "CW8.PA": 1798548198,
+  "IMAE.AS": 1798548128,
   "URTH": 1798491600,
   "VGK": 1798491600,
-  "BTC-EUR": 1798518000
+  "BTC-EUR": 1798548600
  },
  "prices": {
   "SPY": {
@@ -19,13 +19,13 @@
   },
   "CW8.PA": {
    "name": "MSCI World (CW8)",
-   "eur": 719.02001953125,
-   "t": 1798475700
+   "eur": 720.0,
+   "t": 1798548498
   },
   "IMAE.AS": {
    "name": "MSCI Europe (IMAE)",
-   "eur": 108.27999877929688,
-   "t": 1798475700
+   "eur": 108.0250015258789,
+   "t": 1798548428
   },
   "URTH": {
    "name": "MSCI World (URTH, US)",
@@ -39,8 +39,8 @@
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 46092.19140625,
-   "t": 1798518300
+   "eur": 45318.0390625,
+   "t": 1798548900
   }
  },
  "done": {},
@@ -491,52 +491,56 @@
   [
    1798518436,
    200.0
+  ],
+  [
+   1798549116,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "Home Depot or Lowe’s? $1,000 in the Smaller Rival Came Out More Than $300 Ahead Over the Past Decade",
-   "link": "https://247wallst.com/investing/2026/12/28/home-depot-or-lowes-1000-in-the-smaller-rival-came-out-more-than-300-ahead-over-the-past-decade/?.tsrc=rss"
+   "title": "Selling $500,000 Of Nvidia: Is Waiting Until January Worth $2,700?",
+   "link": "https://www.trefis.com/stock/nvda/articles/638569/selling-500-000-of-nvidia-is-waiting-until-january-worth-2-700/2026-12-29?.tsrc=rss"
   },
   {
-   "title": "What Does The Cuba Strike Mean For Stocks In 7 Days? In 5 Years?",
-   "link": "https://www.trefis.com/stock/spy/articles/639233/what-does-the-cuba-strike-mean-for-stocks-in-7-days-in-5-years/2026-12-28?.tsrc=rss"
+   "title": "America's Trade Gap Hit A Record $163 Billion. Should You Sell Your S&P 500 Fund?",
+   "link": "https://www.trefis.com/stock/spy/articles/639481/america-s-trade-gap-hit-a-record-163-billion-should-you-sell-your-s-p-500-fund/2026-12-29?.tsrc=rss"
   },
   {
-   "title": "Retired With $1 Million? What The Cuba Strike Could Do To Your Savings",
-   "link": "https://www.trefis.com/stock/spy/articles/639222/retired-with-1-million-what-the-cuba-strike-could-do-to-your-savings/2026-12-28?.tsrc=rss"
+   "title": "Wall Street Sees a Fifth Straight Up Year for the S&P 500. The Last Fifth Year Was 2007",
+   "link": "https://247wallst.com/investing/2026/12/29/wall-street-sees-a-fifth-straight-up-year-for-the-sp-500-the-last-fifth-year-was-2007/?.tsrc=rss"
   },
   {
-   "title": "US Attacks Cuba: 5 Things Investors Must Know",
-   "link": "https://www.trefis.com/stock/rcl/articles/638817/us-attacks-cuba-5-things-investors-must-know/2026-12-28?.tsrc=rss"
+   "title": "Only 1 In 4 Adults Exercises Enough. Could AI Make Our Minds Lazy Too?",
+   "link": "https://www.trefis.com/stock/spy/articles/638866/only-1-in-4-adults-exercises-enough-could-ai-make-our-minds-lazy-too/2026-12-29?.tsrc=rss"
   },
   {
-   "title": "Underdog coin outperforms Bitcoin in 2026",
-   "link": "https://www.thestreet.com/crypto/markets/underdog-coin-outperforms-bitcoin-in-2026?.tsrc=rss"
+   "title": "Morgan Stanley Sees the S&P 500 Hitting 8,700 as the Bull Market Enters Its Next Phase",
+   "link": "https://247wallst.com/investing/2026/12/29/morgan-stanley-sees-the-sp-500-hitting-8700-as-the-bull-market-enters-its-next-phase/?.tsrc=rss"
   },
   {
-   "title": "Stock Market Today, Dec. 28: Stocks Slip as Tensions with Cuba and New AI Chip Export Curbs Weigh on Tech",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/?.tsrc=rss"
+   "title": "Wall Street Futures Lean Lower Amid Higher Bond Yields",
+   "link": "https://finance.yahoo.com/markets/articles/wall-street-futures-lean-lower-121651299.html?.tsrc=rss"
   },
   {
-   "title": "If the Crypto Market Doubles in Value, What Could XRP, Bitcoin and Ethereum Be Worth?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/28/if-the-crypto-market-doubles-in-value-what-could-xrp-bitcoin-and-ethereum-be-worth/?.tsrc=rss"
+   "title": "$100,000 In Bitcoin Fund GBTC Costs $1,250 A Year Extra. Leaving May Now Be Free Of Tax",
+   "link": "https://www.trefis.com/stock/gbtc/articles/639486/100-000-in-bitcoin-fund-gbtc-costs-1-250-a-year-extra-leaving-may-now-be-free-of-tax/2026-12-29?.tsrc=rss"
   },
   {
-   "title": "Economist who called 2008 crash says 'ride Bitcoin down to zero'",
-   "link": "https://www.thestreet.com/crypto/markets/economist-who-called-2008-crash-says-ride-bitcoin-down-to-zero?.tsrc=rss"
+   "title": "Bitcoin’s ‘Lost Decade’ May Already Be Half Over — Why Benjamin Cowen Is Buying Despite $35K Risk",
+   "link": "https://www.ccn.com/news/crypto/bitcoin-benjamin-cowen-lost-decade-already-half-over/?.tsrc=rss"
   },
   {
-   "title": "Sector Update: Financial Stocks Edge Lower Late Afternoon",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-edge-lower-205737325.html?.tsrc=rss"
+   "title": "AI could bust the encryption that guards bank accounts within 5 years, experts say. Protect your money now",
+   "link": "https://finance.yahoo.com/technology/ai/articles/ai-could-bust-encryption-guards-113000054.html?.tsrc=rss"
   },
   {
-   "title": "Bitcoin Mining Difficulty Drops 5.9%, Set for First Annual Decline Since 2009",
-   "link": "https://www.cryptoprowl.com/releases/bitcoin-mining-difficulty-drops-59-set-for-first-annual-decline-since-2009-8548?.tsrc=rss"
+   "title": "Bitcoin’s 2026 Price Prediction Misses — Here’s How Its Biggest Bulls Got It Wrong",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-s-2026-price-prediction-misses-here-s-how-its-biggest-bulls-got-it-wrong/cNdwoYBRaOX?.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-28 soir",
+ "news_slot": "2026-12-29 matin",
  "errors": {},
  "equity": 200.0,
- "updated": 1798518436
+ "updated": 1798549116
 }
