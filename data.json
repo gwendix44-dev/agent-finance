@@ -4,43 +4,43 @@
  "trades": [],
  "log": [],
  "last": {
-  "SPY": 1798491600,
-  "CW8.PA": 1798548198,
-  "IMAE.AS": 1798548128,
-  "URTH": 1798491600,
-  "VGK": 1798491600,
-  "BTC-EUR": 1798548600
+  "SPY": 1798576500,
+  "CW8.PA": 1798561800,
+  "IMAE.AS": 1798561800,
+  "URTH": 1798576500,
+  "VGK": 1798576500,
+  "BTC-EUR": 1798576500
  },
  "prices": {
   "SPY": {
    "name": "S&P 500 (SPY)",
-   "eur": 692.2710357084516,
-   "t": 1798491900
+   "eur": 692.7359136191457,
+   "t": 1798576800
   },
   "CW8.PA": {
    "name": "MSCI World (CW8)",
-   "eur": 720.0,
-   "t": 1798548498
+   "eur": 719.9600219726562,
+   "t": 1798562100
   },
   "IMAE.AS": {
    "name": "MSCI Europe (IMAE)",
-   "eur": 108.0250015258789,
-   "t": 1798548428
+   "eur": 108.06999969482422,
+   "t": 1798562100
   },
   "URTH": {
    "name": "MSCI World (URTH, US)",
-   "eur": 186.86949256058097,
-   "t": 1798491900
+   "eur": 186.95786223179857,
+   "t": 1798576800
   },
   "VGK": {
    "name": "Europe (VGK, US)",
-   "eur": 79.87670549304238,
-   "t": 1798491900
+   "eur": 79.7356309357896,
+   "t": 1798576800
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 45318.0390625,
-   "t": 1798548900
+   "eur": 45079.609375,
+   "t": 1798576800
   }
  },
  "done": {},
@@ -495,52 +495,56 @@
   [
    1798549116,
    200.0
+  ],
+  [
+   1798576974,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "Selling $500,000 Of Nvidia: Is Waiting Until January Worth $2,700?",
-   "link": "https://www.trefis.com/stock/nvda/articles/638569/selling-500-000-of-nvidia-is-waiting-until-january-worth-2-700/2026-12-29?.tsrc=rss"
+   "title": "How Long Can a Comeback Take? $1,000 in Harley-Davidson From 2006 Is Still Worth Less Than $800 After a More Than 50% Rally This Year",
+   "link": "https://247wallst.com/investing/2026/12/29/how-long-can-a-comeback-take-1000-in-harley-davidson-from-2006-is-still-worth-less-than-800-after-a-more-than-50-rally-this-year/?.tsrc=rss"
   },
   {
-   "title": "America's Trade Gap Hit A Record $163 Billion. Should You Sell Your S&P 500 Fund?",
-   "link": "https://www.trefis.com/stock/spy/articles/639481/america-s-trade-gap-hit-a-record-163-billion-should-you-sell-your-s-p-500-fund/2026-12-29?.tsrc=rss"
+   "title": "Microsoft Turned $1,000 Into More Than $7,300 in 10 Years Before Counting Dividends",
+   "link": "https://247wallst.com/investing/2026/12/29/microsoft-turned-1000-into-more-than-7300-in-10-years-before-counting-dividends/?.tsrc=rss"
   },
   {
-   "title": "Wall Street Sees a Fifth Straight Up Year for the S&P 500. The Last Fifth Year Was 2007",
-   "link": "https://247wallst.com/investing/2026/12/29/wall-street-sees-a-fifth-straight-up-year-for-the-sp-500-the-last-fifth-year-was-2007/?.tsrc=rss"
+   "title": "Southwest Airlines Has Gone Nowhere in a Decade. $1,000 Invested in 2016 Is Still Worth About $1,000",
+   "link": "https://247wallst.com/investing/2026/12/29/southwest-airlines-has-gone-nowhere-in-a-decade-1000-invested-in-2016-is-still-worth-about-1000/?.tsrc=rss"
   },
   {
-   "title": "Only 1 In 4 Adults Exercises Enough. Could AI Make Our Minds Lazy Too?",
-   "link": "https://www.trefis.com/stock/spy/articles/638866/only-1-in-4-adults-exercises-enough-could-ai-make-our-minds-lazy-too/2026-12-29?.tsrc=rss"
+   "title": "The World’s Biggest Bitcoin ETF Has Given Up All Its Gains. Is It Time to Buy, or Is the Quantum Risk Too Great?",
+   "link": "https://www.fool.com/investing/2026/12/29/the-world-s-biggest-bitcoin-etf-has-given-up-all-its-gains-is-it-time-to-buy-or-is-the-quantum-risk-too-great/?.tsrc=rss"
   },
   {
-   "title": "Morgan Stanley Sees the S&P 500 Hitting 8,700 as the Bull Market Enters Its Next Phase",
-   "link": "https://247wallst.com/investing/2026/12/29/morgan-stanley-sees-the-sp-500-hitting-8700-as-the-bull-market-enters-its-next-phase/?.tsrc=rss"
+   "title": "Analyst sees Bitcoin hitting $80K in 2027 but there's a catch",
+   "link": "https://www.thestreet.com/crypto/investing/analyst-sees-bitcoin-hitting-80k-in-2027-but-theres-a-catch?.tsrc=rss"
   },
   {
-   "title": "Wall Street Futures Lean Lower Amid Higher Bond Yields",
-   "link": "https://finance.yahoo.com/markets/articles/wall-street-futures-lean-lower-121651299.html?.tsrc=rss"
+   "title": "Coinbase's Estimated $86 Million Theft Is A Small Bill",
+   "link": "https://www.trefis.com/stock/coin/articles/639754/coinbase-s-estimated-86-million-theft-is-a-small-bill/2026-12-29?.tsrc=rss"
   },
   {
-   "title": "$100,000 In Bitcoin Fund GBTC Costs $1,250 A Year Extra. Leaving May Now Be Free Of Tax",
-   "link": "https://www.trefis.com/stock/gbtc/articles/639486/100-000-in-bitcoin-fund-gbtc-costs-1-250-a-year-extra-leaving-may-now-be-free-of-tax/2026-12-29?.tsrc=rss"
+   "title": "Saylor’s Strategy Spent 10 Times More Buying Back Preferred Stock Than Buying Bitcoin",
+   "link": "https://247wallst.com/investing/2026/12/29/saylors-strategy-spent-10-times-more-buying-back-preferred-stock-than-buying-bitcoin/?.tsrc=rss"
   },
   {
-   "title": "Bitcoin’s ‘Lost Decade’ May Already Be Half Over — Why Benjamin Cowen Is Buying Despite $35K Risk",
-   "link": "https://www.ccn.com/news/crypto/bitcoin-benjamin-cowen-lost-decade-already-half-over/?.tsrc=rss"
+   "title": "Could 5 Ethereum or 10,000 XRP Eventually Become a Six-Figure Holding?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/29/could-5-ethereum-or-10000-xrp-eventually-become-a-six-figure-holding/?.tsrc=rss"
   },
   {
-   "title": "AI could bust the encryption that guards bank accounts within 5 years, experts say. Protect your money now",
-   "link": "https://finance.yahoo.com/technology/ai/articles/ai-could-bust-encryption-guards-113000054.html?.tsrc=rss"
+   "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
+   "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve?.tsrc=rss"
   },
   {
-   "title": "Bitcoin’s 2026 Price Prediction Misses — Here’s How Its Biggest Bulls Got It Wrong",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-s-2026-price-prediction-misses-here-s-how-its-biggest-bulls-got-it-wrong/cNdwoYBRaOX?.tsrc=rss"
+   "title": "HIVE Digital Technologies joins Russell 2000 and Russell 3000 indexes, marking major milestone",
+   "link": "https://finance.yahoo.com/video/hive-digital-technologies-joins-russell-190024592.html?.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-29 matin",
+ "news_slot": "2026-12-29 soir",
  "errors": {},
  "equity": 200.0,
- "updated": 1798549116
+ "updated": 1798576974
 }
