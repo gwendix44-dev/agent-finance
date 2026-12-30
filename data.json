@@ -4,43 +4,43 @@
  "trades": [],
  "log": [],
  "last": {
-  "SPY": 1798648200,
-  "CW8.PA": 1798647300,
-  "IMAE.AS": 1798647600,
-  "URTH": 1798648200,
-  "VGK": 1798648200,
-  "BTC-EUR": 1798648200
+  "SPY": 1798664400,
+  "CW8.PA": 1798648200,
+  "IMAE.AS": 1798648200,
+  "URTH": 1798664400,
+  "VGK": 1798664400,
+  "BTC-EUR": 1798669200
  },
  "prices": {
   "SPY": {
    "name": "S&P 500 (SPY)",
-   "eur": 690.3630841611024,
-   "t": 1798648500
+   "eur": 688.1681679790829,
+   "t": 1798664700
   },
   "CW8.PA": {
    "name": "MSCI World (CW8)",
-   "eur": 719.1199951171875,
-   "t": 1798647600
+   "eur": 719.6900024414062,
+   "t": 1798648500
   },
   "IMAE.AS": {
    "name": "MSCI Europe (IMAE)",
-   "eur": 108.15499877929688,
-   "t": 1798647900
+   "eur": 108.27999877929688,
+   "t": 1798648500
   },
   "URTH": {
    "name": "MSCI World (URTH, US)",
-   "eur": 186.4584769649183,
-   "t": 1798648500
+   "eur": 185.90473380591862,
+   "t": 1798664700
   },
   "VGK": {
    "name": "Europe (VGK, US)",
-   "eur": 79.7174796135694,
-   "t": 1798648500
+   "eur": 79.47403745586519,
+   "t": 1798664700
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 46019.19140625,
-   "t": 1798648500
+   "eur": 46877.76953125,
+   "t": 1798669500
   }
  },
  "done": {},
@@ -511,52 +511,56 @@
   [
    1798648607,
    200.0
+  ],
+  [
+   1798669741,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "Jim Cramer Sees Weeks of ‘Purgatory’ for Stocks After Death Cross Hits S&P 500 and Dow",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-sees-weeks-purgatory-033136820.html?.tsrc=rss"
+   "title": "The 10-Year Treasury Yield Is Above 5% and Morgan Stanley Has a Warning for Stock Investors",
+   "link": "https://247wallst.com/investing/2026/12/30/the-10-year-treasury-yield-is-above-5-and-morgan-stanley-has-a-warning-for-stock-investors/?.tsrc=rss"
   },
   {
-   "title": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini —  NVDA, GOOG, SBUX, SPCX, COIN In Focus",
-   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-most-in-a-week-after-cyberattack-targets-google-s-gemini-nvda-goog-sbux-spcx-coin-in-focus/cNdDIwbRafX?.tsrc=rss"
+   "title": "Baidu Stock Trades for Less Than Its Net Cash and Investments. Buy the Dip?",
+   "link": "https://247wallst.com/investing/2026/12/30/baidu-stock-trades-for-less-than-its-net-cash-and-investments-buy-the-dip/?.tsrc=rss"
   },
   {
-   "title": "The S&P 500 Curse? 2026’s New Members Are Down 6% on Average",
-   "link": "https://247wallst.com/investing/2026/12/29/the-sp-500-curse-2026s-new-members-are-down-6-on-average/?.tsrc=rss"
+   "title": "The S&P 500 Is Ending 2026 5% Below Its Record. Should You Sell Before 2027?",
+   "link": "https://www.trefis.com/stock/spy/articles/639884/the-s-p-500-is-ending-2026-5-below-its-record-should-you-sell-before-2027/2026-12-30?.tsrc=rss"
   },
   {
-   "title": "Bitcoin slips as Treasury yields top 5%, ETF outflows return",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slips-treasury-yields-top-071339742.html?.tsrc=rss"
+   "title": "Goldman Is Cutting Memory Stocks With One Hand and Calling Micron a Buy With the Other",
+   "link": "https://247wallst.com/investing/2026/12/30/goldman-is-cutting-memory-stocks-with-one-hand-and-calling-micron-a-buy-with-the-other/?.tsrc=rss"
   },
   {
-   "title": "Satoshi Nakamoto’s Bitcoin Fortune May Be $1B Bigger Than Estimated, Coinbase Exec Says",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/satoshi-nakamoto-s-bitcoin-fortune-may-be-1b-bigger-than-estimated-coinbase-exec-says/cNdy8yPRafr?.tsrc=rss"
+   "title": "Borrowing Mistakes Are Rarest Around 53. How Do You Stay Sharp?",
+   "link": "https://www.trefis.com/stock/spy/articles/638875/money-mistakes-are-rarest-at-53-how-do-you-stay-sharp/2026-12-30?.tsrc=rss"
   },
   {
-   "title": "Bitcoin’s Coinbase Discount Just Hit Its Longest Streak On Record— Are US Buyers Finally Coming Back?",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-s-coinbase-discount-just-hit-its-longest-streak-ever-are-us-buyers-finally-coming-back/cNdyNRORafF?.tsrc=rss"
+   "title": "ZEC Climbs Toward $1000 on ETF Inflows and Post-Quantum Upgrades",
+   "link": "https://www.cryptoprowl.com/releases/zec-climbs-toward-1000-on-etf-inflows-and-post-quantum-upgrades-8579?.tsrc=rss"
   },
   {
-   "title": "Argo Blockchain Cuts First-Half Loss but Flags Reliance on Controlling Shareholder Support",
-   "link": "https://www.cryptoprowl.com/releases/argo-blockchain-cuts-first-half-loss-but-flags-reliance-on-controlling-shareholder-support-8566?.tsrc=rss"
+   "title": "Have Ripple’s Biggest Partnership Announcements Historically Lifted XRP’s Price?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/30/have-ripples-biggest-partnership-announcements-historically-lifted-xrps-price/?.tsrc=rss"
   },
   {
-   "title": "Metaplanet Starts a Waitlist for Its Bitcoin-Back Credit Card",
-   "link": "https://unchainedcrypto.com/metaplanet-starts-a-waitlist-for-its-bitcoin-back-credit-card/?.tsrc=rss"
+   "title": "Coinbase director reveals Satoshi's real net worth",
+   "link": "https://www.thestreet.com/crypto/markets/coinbase-director-reveals-satoshis-real-net-worth?.tsrc=rss"
   },
   {
-   "title": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge",
-   "link": "https://www.thestreet.com/investing/stocks/ionic-digital-ai-stock-with-nvidia-ties-pares-11-plunge?.tsrc=rss"
+   "title": "Sector Update: Financial Stocks Retreat Late Afternoon",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-retreat-afternoon-210447100.html?.tsrc=rss"
   },
   {
-   "title": "If you invested $1,000 in XRP last year, here's what it's worth now",
-   "link": "https://www.thestreet.com/crypto/investing/if-you-invested-1000-in-xrp-last-year-heres-what-its-worth-now?.tsrc=rss"
+   "title": "Tokenized Stocks Surge Nearly Eightfold as Crypto Enters a Second Era, Blockworks Co-Founder Says",
+   "link": "https://www.cryptoprowl.com/releases/tokenized-stocks-surge-nearly-eightfold-as-crypto-enters-a-second-era-blockworks-co-founder-says-8576?.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-30 matin",
+ "news_slot": "2026-12-30 soir",
  "errors": {},
  "equity": 200.0,
- "updated": 1798648607
+ "updated": 1798669741
 }
