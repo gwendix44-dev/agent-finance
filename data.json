@@ -5,42 +5,42 @@
  "log": [],
  "last": {
   "SPY": 1798664400,
-  "CW8.PA": 1798648200,
-  "IMAE.AS": 1798648200,
+  "CW8.PA": 1798712351,
+  "IMAE.AS": 1798712283,
   "URTH": 1798664400,
   "VGK": 1798664400,
-  "BTC-EUR": 1798685400
+  "BTC-EUR": 1798712700
  },
  "prices": {
   "SPY": {
    "name": "S&P 500 (SPY)",
-   "eur": 688.2411416566895,
+   "eur": 688.532958820627,
    "t": 1798664700
   },
   "CW8.PA": {
    "name": "MSCI World (CW8)",
-   "eur": 719.6900024414062,
-   "t": 1798648500
+   "eur": 715.8900146484375,
+   "t": 1798712651
   },
   "IMAE.AS": {
    "name": "MSCI Europe (IMAE)",
-   "eur": 108.27999877929688,
-   "t": 1798648500
+   "eur": 107.9000015258789,
+   "t": 1798712583
   },
   "URTH": {
    "name": "MSCI World (URTH, US)",
-   "eur": 185.9244472317083,
+   "eur": 186.00327998612227,
    "t": 1798664700
   },
   "VGK": {
    "name": "Europe (VGK, US)",
-   "eur": 79.48246492033864,
+   "eur": 79.5161658226706,
    "t": 1798664700
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 48136.671875,
-   "t": 1798685700
+   "eur": 47899.98828125,
+   "t": 1798713000
   }
  },
  "done": {},
@@ -519,52 +519,56 @@
   [
    1798685954,
    200.0
+  ],
+  [
+   1798713253,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "The 10-Year Treasury Yield Is Above 5% and Morgan Stanley Has a Warning for Stock Investors",
-   "link": "https://247wallst.com/investing/2026/12/30/the-10-year-treasury-yield-is-above-5-and-morgan-stanley-has-a-warning-for-stock-investors/?.tsrc=rss"
+   "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus",
+   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-for-third-session-amid-broader-tech-weakness-while-fed-minutes-reveal-lingering-inflation-ant-uber-intc-nvda-spcx-in-focus/cNdzimRRaXP?.tsrc=rss"
   },
   {
-   "title": "Baidu Stock Trades for Less Than Its Net Cash and Investments. Buy the Dip?",
-   "link": "https://247wallst.com/investing/2026/12/30/baidu-stock-trades-for-less-than-its-net-cash-and-investments-buy-the-dip/?.tsrc=rss"
+   "title": "Bitcoin Heads Into 2027 Facing Its First Back-To-Back Annual Losses — Why This Year Was So Brutal",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-2027-back-to-back-annual-losses-brutal-2026-year/cN3bc6PRaXU?.tsrc=rss"
   },
   {
-   "title": "The S&P 500 Is Ending 2026 5% Below Its Record. Should You Sell Before 2027?",
-   "link": "https://www.trefis.com/stock/spy/articles/639884/the-s-p-500-is-ending-2026-5-below-its-record-should-you-sell-before-2027/2026-12-30?.tsrc=rss"
+   "title": "Is Wall Street Done With Bitcoin? $7.4 Billion Left ETFs in 2026, With One Catch",
+   "link": "https://beincrypto.com/wall-street-bitcoin-etf-outflows-2026/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
   },
   {
-   "title": "Goldman Is Cutting Memory Stocks With One Hand and Calling Micron a Buy With the Other",
-   "link": "https://247wallst.com/investing/2026/12/30/goldman-is-cutting-memory-stocks-with-one-hand-and-calling-micron-a-buy-with-the-other/?.tsrc=rss"
+   "title": "Coinbase CEO Sees Bitcoin At $400,000 By 2030 — Now His Own Strategist Warns The Rally Could Take Years",
+   "link": "https://stocktwits.com/news-articles/markets/equity/coinbase-ceo-sees-bitcoin-at-400-000-by-2030-now-his-own-strategist-warns-the-rally-could-take-years/cN3bRaZRaXH?.tsrc=rss"
   },
   {
-   "title": "Borrowing Mistakes Are Rarest Around 53. How Do You Stay Sharp?",
-   "link": "https://www.trefis.com/stock/spy/articles/638875/money-mistakes-are-rarest-at-53-how-do-you-stay-sharp/2026-12-30?.tsrc=rss"
+   "title": "Riot Platforms (RIOT) Stock Looks Overvalued On Extended Credit Line News",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/riot-platforms-riot-stock-looks-090737881.html?.tsrc=rss"
   },
   {
-   "title": "ZEC Climbs Toward $1000 on ETF Inflows and Post-Quantum Upgrades",
-   "link": "https://www.cryptoprowl.com/releases/zec-climbs-toward-1000-on-etf-inflows-and-post-quantum-upgrades-8579?.tsrc=rss"
+   "title": "Bitcoin Was The ‘Biggest Loser’ Of 2026, Says Early Uber Investor Jason Calacanis — Doesn't See Another Record High Ever Again",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-was-the-biggest-loser-of-2026-says-early-uber-investor-jason-calacanis/cN3G60DRaXs?.tsrc=rss"
   },
   {
-   "title": "Have Ripple’s Biggest Partnership Announcements Historically Lifted XRP’s Price?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/30/have-ripples-biggest-partnership-announcements-historically-lifted-xrps-price/?.tsrc=rss"
+   "title": "Meet 2026's 3 Biggest Crypto Winners and the 3 That Crashed Hardest",
+   "link": "https://beincrypto.com/top-crypto-gainers-losers-2026/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
   },
   {
-   "title": "Coinbase director reveals Satoshi's real net worth",
-   "link": "https://www.thestreet.com/crypto/markets/coinbase-director-reveals-satoshis-real-net-worth?.tsrc=rss"
+   "title": "Take Out Hyperliquid And Zcash, And Crypto’s 2026 Winners Look Very Different, Grayscale Data Shows",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/hyperliquid-zcash-crypto-2026-winners-grayscale/cN3GzBaRaXY?.tsrc=rss"
   },
   {
-   "title": "Sector Update: Financial Stocks Retreat Late Afternoon",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-retreat-afternoon-210447100.html?.tsrc=rss"
+   "title": "Bitcoin tops $51,000 as quantum-security compromise fuels year-end rally",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-tops-51-000-quantum-070259379.html?.tsrc=rss"
   },
   {
-   "title": "Tokenized Stocks Surge Nearly Eightfold as Crypto Enters a Second Era, Blockworks Co-Founder Says",
-   "link": "https://www.cryptoprowl.com/releases/tokenized-stocks-surge-nearly-eightfold-as-crypto-enters-a-second-era-blockworks-co-founder-says-8576?.tsrc=rss"
+   "title": "The Zacks Analyst Blog Highlights IBIT, FBTC,BTC and MSBT",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/zacks-analyst-blog-highlights-ibit-063700608.html?.tsrc=rss"
   }
  ],
- "news_slot": "2026-12-30 soir",
+ "news_slot": "2026-12-31 matin",
  "errors": {},
  "equity": 200.0,
- "updated": 1798685954
+ "updated": 1798713253
 }
