@@ -9,7 +9,7 @@
   "IMAE.AS": 1798722000,
   "URTH": 1798750800,
   "VGK": 1798750800,
-  "BTC-EUR": 1798806600
+  "BTC-EUR": 1798835100
  },
  "prices": {
   "SPY": {
@@ -39,8 +39,8 @@
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 46932.19921875,
-   "t": 1798806900
+   "eur": 46406.828125,
+   "t": 1798835400
   }
  },
  "done": {},
@@ -539,52 +539,56 @@
   [
    1798807169,
    200.0
+  ],
+  [
+   1798835481,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "Roth Conversions: Your Tax Bracket Is Only A Start",
-   "link": "https://www.trefis.com/stock/spy/articles/640824/roth-conversion-sweet-spot-medicare-costs-more-above-218-000/2026-12-31?.tsrc=rss"
+   "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+   "link": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/?.tsrc=rss"
   },
   {
-   "title": "When Will Bitcoin Recover? Two Reports Point to the Same Month",
-   "link": "https://beincrypto.com/bitcoin-bottom-zone-recovery-months-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+   "title": "“Safe” Treasury Bonds Lost More Than Cathie Wood’s ARK Fund Over 5 Years",
+   "link": "https://247wallst.com/investing/2027/01/01/safe-treasury-bonds-lost-more-than-cathie-woods-ark-fund-over-5-years/?.tsrc=rss"
   },
   {
-   "title": "Bitcoin Is Struggling To Hold $50,000. But The 'Godfather Of Crypto' Says It Could Hit $1 Million By 2037.",
-   "link": "https://www.ibtimes.com/michael-terpin-bitcoin-million-2037-3811386?.tsrc=rss"
+   "title": "Five Brothers’ College Fund Was 20,000 Beanie Babies. Their Dad Spent About $100,000 on Them. Years After the Crash, They Were Still in the Garage",
+   "link": "https://247wallst.com/personal-finance/2027/01/01/five-brothers-college-fund-was-20000-beanie-babies-their-dad-spent-about-100000-on-them-years-after-the-crash-they-were-still-in-the-garage/?.tsrc=rss"
   },
   {
-   "title": "Bitcoin vs. Ethereum vs. XRP: What $100 Invested Every New Year Since 2018 Is Worth Today",
-   "link": "https://www.ccn.com/news/crypto/bitcoin-ethereum-xrp-100-invested-new-year-since-2018-today/?.tsrc=rss"
+   "title": "Ten Winning Years in a Row Have Turned $1,000 in Eli Lilly Into More Than $18,000",
+   "link": "https://247wallst.com/investing/2027/01/01/ten-winning-years-in-a-row-have-turned-1000-in-eli-lilly-into-more-than-18000/?.tsrc=rss"
   },
   {
-   "title": "Bitcoin pinned below $50k as 2027 heralds more rate pain",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-pinned-below-50k-2027-092226352.html?.tsrc=rss"
+   "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+   "link": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/?.tsrc=rss"
   },
   {
-   "title": "Bitcoin Fell 44% in 2026. Here's What a Crypto Winter Means for Coinbase in 2027.",
-   "link": "https://www.fool.com/investing/2027/01/01/bitcoin-fell-44-in-2026-here-s-what-a-crypto-winter-means-for-coinbase-in-2027/?.tsrc=rss"
+   "title": "Prediction: Could Cardano Return to 20 Cents Before February?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/prediction-could-cardano-return-to-20-cents-before-february/?.tsrc=rss"
   },
   {
-   "title": "Bitcoin and Ethereum in January 2027: 4 Dates to Watch",
-   "link": "https://beincrypto.com/january-2027-dates-bitcoin-ethereum/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+   "title": "Gemini Predicts Where Solana Could Be by the End of January",
+   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/gemini-predicts-where-solana-could-be-by-the-end-of-january/?.tsrc=rss"
   },
   {
-   "title": "Could AI Crack Bitcoin's Oldest Mystery in 2027? Franklin Crypto Says Yes",
-   "link": "https://beincrypto.com/franklin-crypto-ai-unmask-satoshi-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+   "title": "Shiba Inu’s RSI Is Below 35: Here’s What History Suggests Happens Next",
+   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/shiba-inus-rsi-is-below-35-heres-what-history-suggests-happens-next/?.tsrc=rss"
   },
   {
-   "title": "Is Bitcoin Too Cheap to Ignore at $49,300?",
-   "link": "https://www.fool.com/investing/2026/12/31/is-bitcoin-too-cheap-to-ignore-at-usd49300/?.tsrc=rss"
+   "title": "Bitcoin Starts 2027 Below $50K as ETFs Post Record $7.29B Annual Outflows",
+   "link": "https://www.cryptoprowl.com/releases/bitcoin-starts-2027-below-50k-as-etfs-post-record-729b-annual-outflows-8595?.tsrc=rss"
   },
   {
-   "title": "Peter Schiff Tells Bitcoin Holders to Stop Hoping but His Own Pick Fell Just as Far",
-   "link": "https://beincrypto.com/peter-schiff-bitcoin-silver-crash/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+   "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+   "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026?.tsrc=rss"
   }
  ],
- "news_slot": "2027-01-01 matin",
+ "news_slot": "2027-01-01 soir",
  "errors": {},
  "equity": 200.0,
- "updated": 1798807169
+ "updated": 1798835481
 }
