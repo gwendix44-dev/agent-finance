@@ -9,7 +9,7 @@
   "IMAE.AS": 1798722000,
   "URTH": 1798750800,
   "VGK": 1798750800,
-  "BTC-EUR": 1798853400
+  "BTC-EUR": 1798878000
  },
  "prices": {
   "SPY": {
@@ -39,8 +39,8 @@
   },
   "BTC-EUR": {
    "name": "Bitcoin",
-   "eur": 44770.9609375,
-   "t": 1798853700
+   "eur": 44475.26171875,
+   "t": 1798878300
   }
  },
  "done": {},
@@ -547,52 +547,56 @@
   [
    1798853712,
    200.0
+  ],
+  [
+   1798878535,
+   200.0
   ]
  ],
  "news": [
   {
-   "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
-   "link": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/?.tsrc=rss"
+   "title": "Laugh at the Shoes All You Want. $1,000 in Crocs a Decade Ago Is Now Worth More Than $17,000",
+   "link": "https://247wallst.com/investing/2027/01/01/laugh-at-the-shoes-all-you-want-1000-in-crocs-a-decade-ago-is-now-worth-more-than-17000/?.tsrc=rss"
   },
   {
-   "title": "“Safe” Treasury Bonds Lost More Than Cathie Wood’s ARK Fund Over 5 Years",
-   "link": "https://247wallst.com/investing/2027/01/01/safe-treasury-bonds-lost-more-than-cathie-woods-ark-fund-over-5-years/?.tsrc=rss"
+   "title": "You’re About to Pull Out Your W-2s. $1,000 in H&R Block Five Years Ago Has More Than Doubled",
+   "link": "https://247wallst.com/investing/2027/01/01/youre-about-to-pull-out-your-w-2s-1000-in-hr-block-five-years-ago-has-more-than-doubled/?.tsrc=rss"
   },
   {
-   "title": "Five Brothers’ College Fund Was 20,000 Beanie Babies. Their Dad Spent About $100,000 on Them. Years After the Crash, They Were Still in the Garage",
-   "link": "https://247wallst.com/personal-finance/2027/01/01/five-brothers-college-fund-was-20000-beanie-babies-their-dad-spent-about-100000-on-them-years-after-the-crash-they-were-still-in-the-garage/?.tsrc=rss"
+   "title": "Peter Schiff Says Bitcoin's New Year's Plunge Is An 'Ominous Start' To 2027, Warns BTC Could Be Headed For 'Another Disastrous Year'",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/peter-schiff-bitcoin-new-year-plunge-2027-btc-another-disastrous-year/cAuXs76RaWW?.tsrc=rss"
   },
   {
-   "title": "Ten Winning Years in a Row Have Turned $1,000 in Eli Lilly Into More Than $18,000",
-   "link": "https://247wallst.com/investing/2027/01/01/ten-winning-years-in-a-row-have-turned-1000-in-eli-lilly-into-more-than-18000/?.tsrc=rss"
+   "title": "TeraWulf (WULF) Fell While It Turned A Profit",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/terawulf-wulf-fell-while-turned-031203919.html?.tsrc=rss"
   },
   {
-   "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
-   "link": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/?.tsrc=rss"
+   "title": "Could $5,000 in Avalanche or Solana Become $25,000 by 2030?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/could-5000-in-avalanche-or-solana-become-25000-by-2030/?.tsrc=rss"
   },
   {
-   "title": "Prediction: Could Cardano Return to 20 Cents Before February?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/prediction-could-cardano-return-to-20-cents-before-february/?.tsrc=rss"
+   "title": "Crypto’s Brutal 2026 Had Some Unlikely Winners — These 5 Coins Defied the Rout, With One Surging Nearly 1,900%",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/crypto-brutal-2026-had-unlikely-013006426.html?.tsrc=rss"
   },
   {
-   "title": "Gemini Predicts Where Solana Could Be by the End of January",
-   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/gemini-predicts-where-solana-could-be-by-the-end-of-january/?.tsrc=rss"
+   "title": "What Could 50,000 Dogecoin Be Worth by 2032?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/what-could-50000-dogecoin-be-worth-by-2032/?.tsrc=rss"
   },
   {
-   "title": "Shiba Inu’s RSI Is Below 35: Here’s What History Suggests Happens Next",
-   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/shiba-inus-rsi-is-below-35-heres-what-history-suggests-happens-next/?.tsrc=rss"
+   "title": "Is Quantum Computing the 'Big Bad Wolf' Threatening Bitcoin and Cybersecurity? D-Wave CEO Says It's 'Actually the Solution'",
+   "link": "https://finance.yahoo.com/technology/ai/articles/quantum-computing-big-bad-wolf-000106101.html?.tsrc=rss"
   },
   {
-   "title": "Bitcoin Starts 2027 Below $50K as ETFs Post Record $7.29B Annual Outflows",
-   "link": "https://www.cryptoprowl.com/releases/bitcoin-starts-2027-below-50k-as-etfs-post-record-729b-annual-outflows-8595?.tsrc=rss"
+   "title": "US-Israel Strikes on Iran Wipe Out Bitcoin’s New Year Recovery",
+   "link": "https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
   },
   {
-   "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
-   "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026?.tsrc=rss"
+   "title": "Prediction: Could Hyperliquid Reach a New All-Time High in 2027?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/prediction-could-hyperliquid-reach-a-new-all-time-high-in-2027/?.tsrc=rss"
   }
  ],
- "news_slot": "2027-01-01 soir",
+ "news_slot": "2027-01-02 matin",
  "errors": {},
  "equity": 200.0,
- "updated": 1798853712
+ "updated": 1798878535
 }
